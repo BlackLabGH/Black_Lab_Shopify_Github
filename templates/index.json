@@ -145,12 +145,12 @@
         "heading_nRnNfQ": {
           "type": "heading",
           "settings": {
-            "text": "<h5><em><strong>ENDS &nbsp;11/29</strong></em></h5>",
+            "text": "<h5><em><strong>ENDS &nbsp;11/30</strong></em></h5>",
             "hide_spacer_lines": true,
             "size": 120,
             "heading_highlight_type": "highlight",
             "highlight_color": "rgba(0,0,0,0)",
-            "highlight_text_color": "#F20505"
+            "highlight_text_color": "#f20505"
           }
         },
         "subheading_MbVcwH": {
@@ -1131,7 +1131,7 @@
             "size": 110,
             "heading_highlight_type": "highlight-color",
             "highlight_color": "#d43747",
-            "highlight_text_color": "#F7F7F7"
+            "highlight_text_color": "#f7f7f7"
           }
         },
         "text_LtFABq": {
