@@ -30,7 +30,7 @@
           "settings": {
             "subheading": "none",
             "show_rating": true,
-            "show_rating_count": false,
+            "show_rating_count": true,
             "padding_bottom": 24
           }
         },
@@ -315,65 +315,6 @@
         "width": "wrapper",
         "padding_top": 30,
         "padding_bottom": 60
-      }
-    },
-    "section_text_4gHUfN": {
-      "type": "section-text",
-      "blocks": {
-        "subheading_DPCtW4": {
-          "type": "subheading",
-          "settings": {
-            "text": "<p>Customize Your Comfort</p>",
-            "size": 100,
-            "margin_bottom": 8
-          }
-        },
-        "heading_8MmTa3": {
-          "type": "heading",
-          "settings": {
-            "text": "<p>Tough Comfort with Style</p>",
-            "size": 100,
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#000000"
-          }
-        },
-        "text_NnAc4w": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
-            "size": 100
-          }
-        },
-        "button_AGpE4m": {
-          "type": "button",
-          "disabled": true,
-          "settings": {
-            "button_text": "Read More",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small"
-          }
-        }
-      },
-      "block_order": [
-        "subheading_DPCtW4",
-        "heading_8MmTa3",
-        "text_NnAc4w",
-        "button_AGpE4m"
-      ],
-      "disabled": true,
-      "name": "Text",
-      "settings": {
-        "show_spacer_lines": true,
-        "text_position": "center",
-        "bg_color_secondary": false,
-        "text_color": "text-dark",
-        "width": "wrapper--narrow",
-        "padding_top": 20,
-        "padding_bottom": 10
       }
     },
     "section_icons_row_WU8nbw": {
@@ -1239,7 +1180,6 @@
   },
   "order": [
     "main",
-    "section_text_4gHUfN",
     "section_icons_row_WU8nbw",
     "section_image_with_text_cyKWFM",
     "section_image_with_text_KxLCFW",
