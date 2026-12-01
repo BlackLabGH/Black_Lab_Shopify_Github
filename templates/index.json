@@ -190,6 +190,7 @@
         "text_RnB7U6",
         "button_98dYqm"
       ],
+      "disabled": true,
       "name": "Banner image",
       "settings": {
         "height": "six-fifty-height",
@@ -436,7 +437,6 @@
         "text_mEfJYj",
         "button_cwKNee"
       ],
-      "disabled": true,
       "name": "Banner image",
       "settings": {
         "height": "six-fifty-height",
