@@ -55,7 +55,7 @@
           "type": "form",
           "settings": {
             "show_labels": true,
-            "show_quantity": false,
+            "show_quantity": true,
             "show_payment_button": false,
             "show_stock_message": false,
             "enable_subscriptions_selectors": false,
