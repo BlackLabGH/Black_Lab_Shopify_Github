@@ -34,7 +34,7 @@
     "button_style": "square",
     "button_size": 80,
     "button_letter_spacing": 0,
-    "button_caps": false,
+    "button_caps": true,
     "primary_buttons_color": "#373535",
     "secondary_buttons_color": "#caa876",
     "content_alignment": "center",
