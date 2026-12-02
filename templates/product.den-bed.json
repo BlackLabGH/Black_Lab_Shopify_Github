@@ -42,7 +42,7 @@
           "type": "form",
           "settings": {
             "show_labels": true,
-            "show_quantity": false,
+            "show_quantity": true,
             "show_payment_button": false,
             "show_stock_message": false,
             "enable_subscriptions_selectors": false,
@@ -1007,7 +1007,7 @@
             "desktop_offset": 0,
             "mobile_offset": 0,
             "spacing": 15,
-            "background_color": "#F7F7F7",
+            "background_color": "#f7f7f7",
             "text_color": "#373535",
             "border_color": "#d3d3d3",
             "button_color": "#373535",
