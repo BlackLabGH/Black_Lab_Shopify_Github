@@ -12,6 +12,17 @@
     "section_banner_image_YekjwR": {
       "type": "section-banner-image",
       "blocks": {
+        "heading_Kyib64": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Sleep</p>",
+            "hide_spacer_lines": false,
+            "size": 180,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000000"
+          }
+        },
         "button_FyWy44": {
           "type": "button",
           "disabled": true,
@@ -30,6 +41,7 @@
         }
       },
       "block_order": [
+        "heading_Kyib64",
         "button_FyWy44"
       ],
       "settings": {
@@ -316,16 +328,6 @@
             "margin_bottom": 16
           }
         },
-        "heading_E4eQeg": {
-          "type": "heading",
-          "settings": {
-            "text": "<p>Sleep</p>",
-            "size": 190,
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#000000"
-          }
-        },
         "text_WK8Dqm": {
           "type": "text",
           "settings": {
@@ -347,7 +349,6 @@
       },
       "block_order": [
         "subheading_it9Y8X",
-        "heading_E4eQeg",
         "text_WK8Dqm",
         "button_YXL67L"
       ],
