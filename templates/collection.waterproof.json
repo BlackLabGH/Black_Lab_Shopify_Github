@@ -9,35 +9,41 @@
  */
 {
   "sections": {
-    "1764187387b45563ee": {
-      "type": "_blocks",
+    "section_banner_image_YekjwR": {
+      "type": "section-banner-image",
       "blocks": {
-        "ai_gen_block_0dd5106_g9XQtY": {
-          "type": "ai_gen_block_0dd5106",
+        "button_FyWy44": {
+          "type": "button",
+          "disabled": true,
           "settings": {
-            "aspect_ratio": 1.5,
-            "show_labels": true,
-            "before_label": "Before",
-            "after_label": "After",
-            "label_font_size": 14,
-            "label_position_vertical": 20,
-            "label_position_horizontal": 20,
-            "label_bg_color": "#ffffff",
-            "label_text_color": "#000000",
-            "initial_position": 50,
-            "handle_size": 50,
-            "slider_color": "#ffffff",
-            "handle_arrow_color": "#000000",
-            "show_rounded_corners": true
-          },
-          "blocks": {}
+            "button_1_text": "Shop All",
+            "button_1_link": "shopify://collections/all",
+            "button_1_color": "btn--white",
+            "button_1_style": "btn--solid-border",
+            "button_1_size": "btn--small",
+            "button_2_text": "",
+            "button_2_link": "",
+            "button_2_color": "btn--black",
+            "button_2_style": "btn--solid",
+            "button_2_size": "btn--small"
+          }
         }
       },
       "block_order": [
-        "ai_gen_block_0dd5106_g9XQtY"
+        "button_FyWy44"
       ],
-      "disabled": true,
-      "settings": {}
+      "settings": {
+        "height": "four-fifty-height",
+        "enable_mobile_height": true,
+        "mobile_height": "four-fifty-height-mobile",
+        "image": "shopify://shop_images/ChatGPT_Image_Jun_18_2026_08_19_41_AM.png",
+        "overlay_opacity": 0,
+        "enable_zoom_animation": true,
+        "text_width": "normal",
+        "text_position": "left",
+        "mobile_layout": "layout-overlay",
+        "text_color": "text-light"
+      }
     },
     "section_text_6WHtY7": {
       "type": "section-text",
@@ -90,6 +96,7 @@
     },
     "section_image_with_text_8LhTdc": {
       "type": "section-image-with-text",
+      "disabled": true,
       "settings": {
         "section_height": "five-fifty-height",
         "layout": "inline",
@@ -302,6 +309,7 @@
       "blocks": {
         "subheading_it9Y8X": {
           "type": "subheading",
+          "disabled": true,
           "settings": {
             "text": "<p>TOUGHER. GREENER. CLEANER.</p>",
             "size": 100,
@@ -311,8 +319,8 @@
         "heading_E4eQeg": {
           "type": "heading",
           "settings": {
-            "text": "<p><strong>Toughness is just the beginning.</strong></p>",
-            "size": 100,
+            "text": "<p>Sleep</p>",
+            "size": 190,
             "heading_highlight_type": "italics",
             "highlight_color": "#d43747",
             "highlight_text_color": "#000000"
@@ -321,7 +329,7 @@
         "text_WK8Dqm": {
           "type": "text",
           "settings": {
-            "text": "<p>Most “tough” pet brands focus on function alone — toughness for toughness’s sake. But dogs aren’t problems to be solved. They’re trail mates, co-pilots, backyard guardians, and kitchen-floor loafers. Our gear is built for real dogs, real messes, and real memories. We’re lifelong dog lovers, product designers, and adventurers who know firsthand: life with a dog is a glorious mess — from post-hike mud to rainy day naps. That’s why our durability goes beyond problem chewers. It’s designed for comfort. It’s a promise for every dog.</p>",
+            "text": "<p>Restful sleep starts with the right foundation, and our customizable dog beds let you add bolsters, covers, and upgrades whenever your pup is ready.</p>",
             "size": 100
           }
         },
@@ -343,7 +351,6 @@
         "text_WK8Dqm",
         "button_YXL67L"
       ],
-      "disabled": true,
       "settings": {
         "show_spacer_lines": true,
         "text_position": "left",
@@ -819,7 +826,7 @@
     }
   },
   "order": [
-    "1764187387b45563ee",
+    "section_banner_image_YekjwR",
     "section_text_6WHtY7",
     "section_image_with_text_8LhTdc",
     "section_grid_KPywhh",
