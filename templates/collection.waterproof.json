@@ -335,6 +335,13 @@
             "size": 100
           }
         },
+        "text_jfwfW4": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Upgrade anytime: Easily add bolsters, liners, and new covers as your dog grows.&nbsp;</li><li>Deeper, healthier sleep: Supportive cushioning built for total comfort and joint relief.&nbsp;</li><li>Refresh instead of replace: Swap out individual parts over the years rather than buying a new bed.</li></ul>",
+            "size": 100
+          }
+        },
         "button_YXL67L": {
           "type": "button",
           "disabled": true,
@@ -350,6 +357,7 @@
       "block_order": [
         "subheading_it9Y8X",
         "text_WK8Dqm",
+        "text_jfwfW4",
         "button_YXL67L"
       ],
       "settings": {
