@@ -39,55 +39,6 @@
       "disabled": true,
       "settings": {}
     },
-    "section_text_6WHtY7": {
-      "type": "section-text",
-      "blocks": {
-        "heading_aezcgi": {
-          "type": "heading",
-          "settings": {
-            "text": "<p><strong>The World’s Most Adaptable Dog Bed</strong></p>",
-            "size": 100,
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#000000"
-          }
-        },
-        "text_JJMH46": {
-          "type": "text",
-          "settings": {
-            "text": "<p>A modular system that grows from rugged utility to plush luxury.</p><h5>Purchase as a set <em>OR</em> upgrade over time</h5>",
-            "size": 100
-          }
-        },
-        "button_DiPQa4": {
-          "type": "button",
-          "disabled": true,
-          "settings": {
-            "button_text": "Read More",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small"
-          }
-        }
-      },
-      "block_order": [
-        "heading_aezcgi",
-        "text_JJMH46",
-        "button_DiPQa4"
-      ],
-      "disabled": true,
-      "name": "Text",
-      "settings": {
-        "show_spacer_lines": false,
-        "text_position": "left",
-        "bg_color_secondary": true,
-        "text_color": "text-dark",
-        "width": "wrapper",
-        "padding_top": 10,
-        "padding_bottom": 0
-      }
-    },
     "section_image_with_text_8LhTdc": {
       "type": "section-image-with-text",
       "settings": {
@@ -194,6 +145,54 @@
         "section_width": "wrapper",
         "padding_top": 20,
         "padding_bottom": 20
+      }
+    },
+    "section_text_6WHtY7": {
+      "type": "section-text",
+      "blocks": {
+        "heading_aezcgi": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Their Space. Elevated.</h2>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000000"
+          }
+        },
+        "text_JJMH46": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A smarter approach to crate and kennel comfort. Built for everyday use, easy cleaning, and a more comfortable place to rest.</p>",
+            "size": 100
+          }
+        },
+        "button_DiPQa4": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "heading_aezcgi",
+        "text_JJMH46",
+        "button_DiPQa4"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": true,
+        "text_color": "text-dark",
+        "width": "wrapper",
+        "padding_top": 10,
+        "padding_bottom": 0
       }
     },
     "hero": {
@@ -814,10 +813,10 @@
   },
   "order": [
     "1764187387b45563ee",
-    "section_text_6WHtY7",
     "section_image_with_text_8LhTdc",
     "section_grid_KPywhh",
     "section_image_with_text_GpXrQy",
+    "section_text_6WHtY7",
     "hero",
     "section_image_3JLyBm",
     "a87e0473-86d0-4651-bd21-b41fd25f6963",
