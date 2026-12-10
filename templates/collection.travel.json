@@ -11,6 +11,7 @@
   "sections": {
     "section_image_with_text_8UNREf": {
       "type": "section-image-with-text",
+      "disabled": true,
       "settings": {
         "section_height": "three-fifty-height",
         "layout": "inline",
@@ -37,6 +38,55 @@
         "section_width": "wrapper",
         "padding_top": 20,
         "padding_bottom": 20
+      }
+    },
+    "section_banner_image_iLiiLb": {
+      "type": "section-banner-image",
+      "blocks": {
+        "subheading_Npcybz": {
+          "type": "subheading",
+          "settings": {
+            "text": "",
+            "size": 100
+          }
+        },
+        "heading_8TyLFG": {
+          "type": "heading",
+          "settings": {
+            "text": "",
+            "hide_spacer_lines": false,
+            "size": 180,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_z78zy7": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_Npcybz",
+        "heading_8TyLFG",
+        "text_z78zy7"
+      ],
+      "name": "Banner image",
+      "settings": {
+        "height": "six-fifty-height",
+        "enable_mobile_height": false,
+        "mobile_height": "four-fifty-height-mobile",
+        "image": "shopify://shop_images/Travel_Bed_Hero.png",
+        "image_mobile": "shopify://shop_images/travel_hero_mobile.png",
+        "overlay_opacity": 10,
+        "enable_zoom_animation": true,
+        "text_width": "normal",
+        "text_position": "left",
+        "mobile_layout": "layout-overlay",
+        "text_color": "text-light"
       }
     },
     "hero": {
@@ -114,24 +164,35 @@
     "c7b0468d-d453-4c10-8625-fc7b70b82dfe": {
       "type": "section-text",
       "blocks": {
+        "heading_QW7TD6": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Comfort Goes Everywhere.</h2>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000000"
+          }
+        },
         "eb59541e-09a8-46fe-8857-794349c20f25": {
           "type": "text",
           "settings": {
-            "text": "<p>Our durable travel ready dog beds merge style, comfort, and versatility for dogs that love the road.</p>",
-            "size": 155
+            "text": "<p>From everyday adventures to weekends away, bring the comfort of home wherever life takes you and your dog.</p>",
+            "size": 100
           }
         }
       },
       "block_order": [
+        "heading_QW7TD6",
         "eb59541e-09a8-46fe-8857-794349c20f25"
       ],
       "settings": {
-        "show_spacer_lines": true,
-        "text_position": "center",
-        "bg_color_secondary": true,
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": false,
         "text_color": "text-dark",
         "width": "wrapper",
-        "padding_top": 20,
+        "padding_top": 30,
         "padding_bottom": 20
       }
     },
@@ -404,6 +465,7 @@
   },
   "order": [
     "section_image_with_text_8UNREf",
+    "section_banner_image_iLiiLb",
     "hero",
     "section_icons_row_aniKWU",
     "c7b0468d-d453-4c10-8625-fc7b70b82dfe",
