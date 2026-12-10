@@ -11,6 +11,7 @@
   "sections": {
     "section_image_with_text_GpXrQy": {
       "type": "section-image-with-text",
+      "disabled": true,
       "settings": {
         "section_height": "four-fifty-height",
         "layout": "inline",
@@ -37,6 +38,101 @@
         "section_width": "wrapper",
         "padding_top": 20,
         "padding_bottom": 20
+      }
+    },
+    "section_banner_image_bXeVjf": {
+      "type": "section-banner-image",
+      "blocks": {
+        "subheading_AwfJUX": {
+          "type": "subheading",
+          "settings": {
+            "text": "",
+            "size": 100
+          }
+        },
+        "heading_Xm3LaT": {
+          "type": "heading",
+          "settings": {
+            "text": "",
+            "hide_spacer_lines": false,
+            "size": 180,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_UU8jYC": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_AwfJUX",
+        "heading_Xm3LaT",
+        "text_UU8jYC"
+      ],
+      "name": "Banner image",
+      "settings": {
+        "height": "five-fifty-height",
+        "enable_mobile_height": false,
+        "mobile_height": "four-fifty-height-mobile",
+        "image": "shopify://shop_images/Untitled_Design_9_copy_3.png",
+        "image_mobile": "shopify://shop_images/mobile.png",
+        "overlay_opacity": 10,
+        "enable_zoom_animation": true,
+        "text_width": "normal",
+        "text_position": "left",
+        "mobile_layout": "layout-overlay",
+        "text_color": "text-light"
+      }
+    },
+    "section_text_3FWqBX": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_Cpf8ME": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_QGRKRC": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Make It Their Own.</h2>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_pbbHb9": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Refresh, customize, or elevate their comfort with interchangeable covers, pillows, and bolsters. Change what you want. Keep what you love.</p>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_Cpf8ME",
+        "heading_QGRKRC",
+        "text_pbbHb9"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper",
+        "padding_top": 30,
+        "padding_bottom": 60
       }
     },
     "hero": {
@@ -593,6 +689,8 @@
   },
   "order": [
     "section_image_with_text_GpXrQy",
+    "section_banner_image_bXeVjf",
+    "section_text_3FWqBX",
     "hero",
     "a87e0473-86d0-4651-bd21-b41fd25f6963",
     "subcollections",
