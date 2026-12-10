@@ -373,6 +373,37 @@
     },
     "main": {
       "type": "collection",
+      "blocks": {
+        "promo_JtAxeG": {
+          "type": "promo",
+          "disabled": true,
+          "settings": {
+            "collection": "",
+            "position": 1,
+            "width": "auto",
+            "title": "<h3><strong>Invest in a better bed. Replace less.</strong></h3><p>More upfront, designed to cost less over time.</p><p>✓ Waterproof at the core.</p><p>✓ Durable for everyday life.</p><p>✓ Fresher between washes.</p><p>✓ Lasting orthopedic comfort.</p><p>✓ Replace only what you need.</p><p>✓ Upgrade when you're ready.</p><h5></h5><h5><strong>Your dog keeps their favorite spot.</strong></h5>",
+            "heading_highlight_type": "circle",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#5E5C61",
+            "heading_size": 100,
+            "content": "",
+            "text_size": 100,
+            "text_color": "text-dark",
+            "text_position": "top-left",
+            "layout": "stacked",
+            "overlay_opacity": 10,
+            "bg_color": "#F7F7F7",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "promo_JtAxeG"
+      ],
       "settings": {
         "show_breadcrumbs": true,
         "enable_sorting": true,
