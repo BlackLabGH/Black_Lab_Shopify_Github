@@ -15,8 +15,8 @@
         "heading_Kyib64": {
           "type": "heading",
           "settings": {
-            "text": "<p><em>Good&nbsp;</em></p><p><em>Sleep</em></p>",
-            "hide_spacer_lines": false,
+            "text": "",
+            "hide_spacer_lines": true,
             "size": 180,
             "heading_highlight_type": "highlight-color",
             "highlight_color": "#d43747",
@@ -328,10 +328,20 @@
             "margin_bottom": 16
           }
         },
+        "heading_mDqMXz": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Better Rest. Cleaner Living.</h2>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000000"
+          }
+        },
         "text_WK8Dqm": {
           "type": "text",
           "settings": {
-            "text": "<p>Waterproof at the core. Tough on the outside. Designed to stay cleaner, fresher and more comfortable for longer.</p>",
+            "text": "<p>Waterproof at the core. Cleaner between washes. Built for years. Discover customizable orthopedic comfort designed for life with dogs.</p>",
             "size": 100
           }
         },
@@ -357,12 +367,13 @@
       },
       "block_order": [
         "subheading_it9Y8X",
+        "heading_mDqMXz",
         "text_WK8Dqm",
         "text_jfwfW4",
         "button_YXL67L"
       ],
       "settings": {
-        "show_spacer_lines": true,
+        "show_spacer_lines": false,
         "text_position": "left",
         "bg_color_secondary": false,
         "text_color": "text-dark",
