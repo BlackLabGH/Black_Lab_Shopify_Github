@@ -15,12 +15,12 @@
         "heading_Kyib64": {
           "type": "heading",
           "settings": {
-            "text": "<p><em>Sleep</em></p>",
+            "text": "<p><em>Good&nbsp;</em></p><p><em>Sleep</em></p>",
             "hide_spacer_lines": false,
             "size": 180,
             "heading_highlight_type": "highlight-color",
             "highlight_color": "#d43747",
-            "highlight_text_color": "#373535"
+            "highlight_text_color": "#FFFFFF"
           }
         },
         "button_FyWy44": {
