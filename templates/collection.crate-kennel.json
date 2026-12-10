@@ -187,6 +187,7 @@
         "enable_mobile_height": false,
         "mobile_height": "four-fifty-height-mobile",
         "image": "shopify://shop_images/Crate_Hero.png",
+        "image_mobile": "shopify://shop_images/crate_hero_mobile.png",
         "overlay_opacity": 10,
         "enable_zoom_animation": true,
         "text_width": "normal",
