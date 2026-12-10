@@ -80,7 +80,7 @@
         "enable_mobile_height": false,
         "mobile_height": "four-fifty-height-mobile",
         "image": "shopify://shop_images/Untitled_Design_9_copy_3.png",
-        "image_mobile": "shopify://shop_images/mobile.png",
+        "image_mobile": "shopify://shop_images/mobile_copy.png",
         "overlay_opacity": 10,
         "enable_zoom_animation": true,
         "text_width": "normal",
