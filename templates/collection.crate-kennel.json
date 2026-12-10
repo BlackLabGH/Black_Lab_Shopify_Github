@@ -41,14 +41,14 @@
     },
     "section_image_with_text_8LhTdc": {
       "type": "section-image-with-text",
+      "disabled": true,
       "settings": {
         "section_height": "five-fifty-height",
         "layout": "inline",
         "image_location": "left",
-        "image_width": "standard",
-        "image": "shopify://shop_images/signature_bed_layers.png",
-        "subheading": "Crate-Friendly Dog Beds",
-        "title": "<p>Designed to fit standard wire frame crates</p>",
+        "image_width": "wide",
+        "subheading": "",
+        "title": "",
         "heading_highlight_type": "highlight-color",
         "highlight_color": "#373535",
         "highlight_text_color": "#caa876",
@@ -147,6 +147,54 @@
         "padding_bottom": 20
       }
     },
+    "section_banner_image_M9W79Q": {
+      "type": "section-banner-image",
+      "blocks": {
+        "subheading_BYVqtU": {
+          "type": "subheading",
+          "settings": {
+            "text": "",
+            "size": 100
+          }
+        },
+        "heading_7FjHiq": {
+          "type": "heading",
+          "settings": {
+            "text": "",
+            "hide_spacer_lines": false,
+            "size": 180,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_MU9jJP": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_BYVqtU",
+        "heading_7FjHiq",
+        "text_MU9jJP"
+      ],
+      "name": "Banner image",
+      "settings": {
+        "height": "five-fifty-height",
+        "enable_mobile_height": false,
+        "mobile_height": "four-fifty-height-mobile",
+        "image": "shopify://shop_images/Crate_Hero.png",
+        "overlay_opacity": 10,
+        "enable_zoom_animation": true,
+        "text_width": "normal",
+        "text_position": "left",
+        "mobile_layout": "layout-overlay",
+        "text_color": "text-light"
+      }
+    },
     "section_text_6WHtY7": {
       "type": "section-text",
       "blocks": {
@@ -188,10 +236,10 @@
       "settings": {
         "show_spacer_lines": false,
         "text_position": "left",
-        "bg_color_secondary": true,
+        "bg_color_secondary": false,
         "text_color": "text-dark",
         "width": "wrapper",
-        "padding_top": 10,
+        "padding_top": 30,
         "padding_bottom": 0
       }
     },
@@ -816,6 +864,7 @@
     "section_image_with_text_8LhTdc",
     "section_grid_KPywhh",
     "section_image_with_text_GpXrQy",
+    "section_banner_image_M9W79Q",
     "section_text_6WHtY7",
     "hero",
     "section_image_3JLyBm",
