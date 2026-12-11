@@ -520,6 +520,71 @@
         "padding_bottom": 10
       }
     },
+    "section_icons_row_aUHT9H": {
+      "type": "section-icons-row",
+      "blocks": {
+        "text_kGeM49": {
+          "type": "text",
+          "settings": {
+            "icon_name": "none",
+            "title": "",
+            "text": "<p><strong>Adaptable</strong></p>"
+          }
+        },
+        "text_9gGyyV": {
+          "type": "text",
+          "settings": {
+            "icon_name": "none",
+            "title": "",
+            "text": "<p><strong>Changeable</strong></p>"
+          }
+        },
+        "text_3Y9PN3": {
+          "type": "text",
+          "settings": {
+            "icon_name": "none",
+            "title": "",
+            "text": "<p><strong>Upgradeable</strong></p>"
+          }
+        },
+        "text_egQ6Vg": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "icon_name": "truck",
+            "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
+            "title": "",
+            "text": "<p><strong>1 yr warranty</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_kGeM49",
+        "text_9gGyyV",
+        "text_3Y9PN3",
+        "text_egQ6Vg"
+      ],
+      "name": "Icons row",
+      "settings": {
+        "alignment": "inline-center",
+        "columns": 3,
+        "icons_width": 40,
+        "heading": "",
+        "subheading": "",
+        "enable_extra_spacing": false,
+        "bg_color": "#000000",
+        "text_color": "#FFFFFF",
+        "box_color": "#000000",
+        "button_text": "",
+        "button_link": "",
+        "button_color": "btn--black",
+        "button_style": "btn--solid",
+        "button_size": "btn--small",
+        "enable_slider_mobile": false,
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
     "comparison_table_xrQgpb": {
       "type": "comparison-table",
       "blocks": {
@@ -1064,122 +1129,6 @@
         "padding_bottom": 10
       }
     },
-    "section_grid_8U7YFL": {
-      "type": "section-grid",
-      "blocks": {
-        "image_rhYzXD": {
-          "type": "image",
-          "settings": {
-            "width": "25",
-            "image": "shopify://shop_images/slate_bolster_dog_bed_modular_add-on.png",
-            "overlay_opacity": 0,
-            "text_position": "bottom-left",
-            "subheading": "",
-            "title": "",
-            "text": "",
-            "button_1_text": "",
-            "button_1_link": "https://blacklabbrands.com/collections/core-dog-beds/products/the-beast-ultratough-orthopedic-dog-bed?variant=50904622268731",
-            "button_2_text": "Bolster add-on",
-            "button_2_link": "https://blacklabbrands.com/collections/core-dog-beds/products/the-beast-ultratough-orthopedic-dog-bed?variant=50904622268731",
-            "text_color": "text-dark"
-          }
-        },
-        "image_CJ8Dmy": {
-          "type": "image",
-          "settings": {
-            "width": "25",
-            "image": "shopify://shop_images/Add-on_Headrest_Pillow.png",
-            "overlay_opacity": 0,
-            "text_position": "bottom-left",
-            "subheading": "",
-            "title": "",
-            "text": "",
-            "button_1_text": "",
-            "button_1_link": "https://blacklabbrands.com/products/the-beast-ultratough-orthopedic-dog-bed?variant=50682405126459",
-            "button_2_text": "Pillow add-on",
-            "button_2_link": "https://blacklabbrands.com/products/the-beast-ultratough-orthopedic-dog-bed?variant=50682405126459",
-            "text_color": "text-dark"
-          }
-        },
-        "image_TkLCy3": {
-          "type": "image",
-          "settings": {
-            "width": "25",
-            "image": "shopify://shop_images/covers.png",
-            "overlay_opacity": 0,
-            "text_position": "bottom-left",
-            "subheading": "",
-            "title": "",
-            "text": "",
-            "button_1_text": "",
-            "button_1_link": "https://blacklabbrands.com/products/the-beast-ultratough-orthopedic-dog-bed?variant=50469877776699",
-            "button_2_text": "Extra covers",
-            "button_2_link": "https://blacklabbrands.com/products/the-beast-ultratough-orthopedic-dog-bed?variant=50469877776699",
-            "text_color": "text-dark"
-          }
-        },
-        "image_ft3RdL": {
-          "type": "image",
-          "settings": {
-            "width": "25",
-            "image": "shopify://shop_images/MattressLiner.png",
-            "overlay_opacity": 0,
-            "text_position": "bottom-left",
-            "subheading": "",
-            "title": "",
-            "text": "",
-            "button_1_text": "",
-            "button_1_link": "https://blacklabbrands.com/collections/core-dog-beds/products/the-beast-ultratough-orthopedic-dog-bed?variant=50469877809467",
-            "button_2_text": "Quilted mattress topper",
-            "button_2_link": "https://blacklabbrands.com/products/the-beast-ultratough-orthopedic-dog-bed?variant=50469877809467",
-            "text_color": "text-dark"
-          }
-        },
-        "image_gjXqXC": {
-          "type": "image",
-          "disabled": true,
-          "settings": {
-            "width": "25",
-            "image": "shopify://shop_images/Slate_Gray_Microsuede_Signature_Dog_Bed_1.png",
-            "overlay_opacity": 0,
-            "text_position": "bottom-left",
-            "subheading": "",
-            "title": "",
-            "text": "",
-            "button_1_text": "",
-            "button_1_link": "https://blacklabbrands.com/collections/core-dog-beds/products/the-beast-ultratough-orthopedic-dog-bed?variant=50469877809467",
-            "button_2_text": "Faux Fur",
-            "button_2_link": "https://blacklabbrands.com/products/the-beast-ultratough-orthopedic-dog-bed?variant=50469877809467",
-            "text_color": "text-dark"
-          }
-        }
-      },
-      "block_order": [
-        "image_rhYzXD",
-        "image_CJ8Dmy",
-        "image_TkLCy3",
-        "image_ft3RdL",
-        "image_gjXqXC"
-      ],
-      "disabled": true,
-      "name": "Grid",
-      "settings": {
-        "height": "250",
-        "heading_size": 100,
-        "button_1_color": "btn--black",
-        "button_1_style": "btn--text",
-        "button_1_size": "btn--large",
-        "button_2_color": "btn--black",
-        "button_2_style": "btn--text",
-        "button_2_size": "btn--small",
-        "bg_color_secondary": true,
-        "enable_slider_mobile": true,
-        "width": "wrapper",
-        "add_gutter": true,
-        "padding_top": 10,
-        "padding_bottom": 10
-      }
-    },
     "section_banner_image_qMkpBY": {
       "type": "section-banner-image",
       "blocks": {
@@ -1340,43 +1289,6 @@
         "width": "wrapper--full",
         "add_gutter": false,
         "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
-    "section_text_AzddhD": {
-      "type": "section-text",
-      "blocks": {
-        "heading_QrL8ak": {
-          "type": "heading",
-          "settings": {
-            "text": "<p>Our Beds Protect What Matters Most.</p>",
-            "size": 100,
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#000"
-          }
-        },
-        "text_wdyYLk": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Most dog beds leave the foam exposed to moisture, odors, and everyday wear. </p><p>Our Signature beds are designed to protect the part you don't want to replace.</p>",
-            "size": 100
-          }
-        }
-      },
-      "block_order": [
-        "heading_QrL8ak",
-        "text_wdyYLk"
-      ],
-      "disabled": true,
-      "name": "Text",
-      "settings": {
-        "show_spacer_lines": false,
-        "text_position": "center",
-        "bg_color_secondary": false,
-        "text_color": "text-dark",
-        "width": "wrapper--narrow",
-        "padding_top": 30,
         "padding_bottom": 0
       }
     },
@@ -1730,6 +1642,7 @@
     "section_icons_row_X6ibNU",
     "section_banner_image_TYHW4c",
     "section_icons_row_JdwDkA",
+    "section_icons_row_aUHT9H",
     "comparison_table_xrQgpb",
     "section_text_APa7Ma",
     "section_grid_8xAd6m",
@@ -1738,10 +1651,8 @@
     "section_text_G4NcFX",
     "section_text_LXQFR8",
     "section_grid_DYipLD",
-    "section_grid_8U7YFL",
     "section_banner_image_qMkpBY",
     "section_grid_D36TtF",
-    "section_text_AzddhD",
     "section_testimonials_NrzmqW",
     "section_collection_U4HQDb",
     "438134f4-207c-4040-aeee-388c681ebe81",
