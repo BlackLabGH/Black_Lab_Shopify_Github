@@ -162,43 +162,10 @@
         "header_text_color": "white",
         "header_gradient": true
       }
-    },
-    "1797001031eb2ecb6b": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_36ca23a_9WwhpE": {
-          "type": "ai_gen_block_36ca23a",
-          "settings": {
-            "desktop_width_percent": 100,
-            "sticky": false,
-            "background_color": "#ffffff",
-            "text_color": "#373535",
-            "border_color": "#d3d3d3",
-            "left_button_label": "",
-            "left_button_anchor": "",
-            "button_color": "#373535",
-            "button_text_color": "#ffffff",
-            "link_1_label": "",
-            "link_1_anchor": "",
-            "link_2_label": "",
-            "link_2_anchor": "",
-            "link_3_label": "",
-            "link_3_anchor": "",
-            "link_4_label": "",
-            "link_4_anchor": ""
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_36ca23a_9WwhpE"
-      ],
-      "settings": {}
     }
   },
   "order": [
     "announcement-bar",
-    "header",
-    "1797001031eb2ecb6b"
+    "header"
   ]
 }

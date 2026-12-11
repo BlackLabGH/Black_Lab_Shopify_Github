@@ -398,6 +398,13 @@
     "section_banner_image_TYHW4c": {
       "type": "section-banner-image",
       "blocks": {
+        "subheading_TaF6dc": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p><strong>One Bed. Endless Possibilities.</strong></p>",
+            "size": 300
+          }
+        },
         "heading_dCLcjk": {
           "type": "heading",
           "settings": {
@@ -433,6 +440,7 @@
         }
       },
       "block_order": [
+        "subheading_TaF6dc",
         "heading_dCLcjk",
         "text_mEfJYj",
         "button_cwKNee"
@@ -1630,6 +1638,93 @@
         "padding_top": 10,
         "padding_bottom": 0
       }
+    },
+    "section_columns_ajtTJg": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_qrnUNH": {
+          "type": "text_block",
+          "settings": {
+            "title": "Use it Multiple Ways",
+            "text": "<p>At Home. Outside. On the Road. In a crate.</p>",
+            "button_text": "Learn More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_NkFBFq": {
+          "type": "text_block",
+          "settings": {
+            "title": "Change the Look",
+            "text": "<p>New Colors. New Feel. Same Bed.</p>",
+            "button_text": "Learn More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_wtq9Vh": {
+          "type": "text_block",
+          "settings": {
+            "title": "Add a title or tagline",
+            "text": "<p>Use this text to describe products, share details on availability and style, etc</p>",
+            "button_text": "Learn More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_3fjKMH": {
+          "type": "text_block",
+          "settings": {
+            "title": "Add a title or tagline",
+            "text": "<p>Use this text to describe products, share details on availability and style, etc</p>",
+            "button_text": "Learn More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_qrnUNH",
+        "text_block_NkFBFq",
+        "text_block_wtq9Vh",
+        "text_block_3fjKMH"
+      ],
+      "disabled": true,
+      "name": "Text columns with images",
+      "settings": {
+        "title": "The dog bed you need, every time your dogs needs change.",
+        "align_text": "text-left",
+        "columns": 3,
+        "show_images": true,
+        "show_borders": false,
+        "equalize_height": true,
+        "desktop_aspect_ratio": 0.8,
+        "mobile_aspect_ratio": 0.8,
+        "heading_size": 120,
+        "text_size": 100,
+        "bg_color_secondary": false,
+        "color_borders": "#000",
+        "layout_mobile": "carousel",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
     }
   },
   "order": [
@@ -1656,6 +1751,7 @@
     "section_testimonials_NrzmqW",
     "section_collection_U4HQDb",
     "438134f4-207c-4040-aeee-388c681ebe81",
-    "907ac558-c8aa-4fa4-b971-dbce2de8219b"
+    "907ac558-c8aa-4fa4-b971-dbce2de8219b",
+    "section_columns_ajtTJg"
   ]
 }
