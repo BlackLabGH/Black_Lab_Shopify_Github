@@ -883,6 +883,37 @@
         "padding_bottom": 20
       }
     },
+    "section_image_with_text_UbYzef": {
+      "type": "section-image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "section_height": "three-fifty-height",
+        "layout": "inline",
+        "image_location": "left",
+        "image_width": "standard",
+        "image": "shopify://shop_images/download.gif",
+        "subheading": "",
+        "title": "<p>Thoughtfully Built. Endlessly Adaptable.</p>",
+        "heading_highlight_type": "circle",
+        "highlight_color": "#d43747",
+        "highlight_text_color": "#000",
+        "heading_size": 130,
+        "content": "<p>Refresh the look, add a pillow or bolster, or replace individual components. Change what you need. Keep the bed they love.</p>",
+        "text_alignment": "left",
+        "button_text": "Choose Your Bed",
+        "button_link": "shopify://collections/core-dog-beds",
+        "button_color": "btn--black",
+        "button_style": "btn--outline",
+        "button_size": "btn--small",
+        "video_link": "",
+        "text_color": "text-dark",
+        "bg_color": "",
+        "gradient": "",
+        "section_width": "wrapper",
+        "padding_top": 0,
+        "padding_bottom": 20
+      }
+    },
     "section_image_with_text_9bNRE4": {
       "type": "section-image-with-text",
       "name": "Image with text",
@@ -1570,80 +1601,6 @@
         "padding_bottom": 0
       }
     },
-    "section_columns_ajtTJg": {
-      "type": "section-columns",
-      "blocks": {
-        "text_block_qrnUNH": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/moisture_protection.png",
-            "title": "Adaptable",
-            "text": "<p>Fully Water Proof. Use it Anywhere.&nbsp;</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_NkFBFq": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/swap_covers.png",
-            "title": "Changeable",
-            "text": "<p>New Colors. New Feel. Same Bed.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_wtq9Vh": {
-          "type": "text_block",
-          "settings": {
-            "title": "Upgradeable",
-            "text": "<p>Add What You Want. Whenever You Want.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        }
-      },
-      "block_order": [
-        "text_block_qrnUNH",
-        "text_block_NkFBFq",
-        "text_block_wtq9Vh"
-      ],
-      "disabled": true,
-      "name": "Text columns with images",
-      "settings": {
-        "title": "The dog bed you need, every time your dogs needs change.",
-        "align_text": "text-left",
-        "columns": 3,
-        "show_images": true,
-        "show_borders": false,
-        "equalize_height": true,
-        "desktop_aspect_ratio": 0.8,
-        "mobile_aspect_ratio": 0.8,
-        "heading_size": 120,
-        "text_size": 100,
-        "bg_color_secondary": false,
-        "color_borders": "#000",
-        "layout_mobile": "carousel",
-        "width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
     "section_promotion_row_Gp3ghg": {
       "type": "section-promotion-row",
       "blocks": {
@@ -1787,6 +1744,7 @@
     "section_text_APa7Ma",
     "section_grid_8xAd6m",
     "section_image_with_text_dTkAeH",
+    "section_image_with_text_UbYzef",
     "section_image_with_text_9bNRE4",
     "section_text_LXQFR8",
     "section_grid_DYipLD",
@@ -1796,7 +1754,6 @@
     "section_collection_U4HQDb",
     "438134f4-207c-4040-aeee-388c681ebe81",
     "907ac558-c8aa-4fa4-b971-dbce2de8219b",
-    "section_columns_ajtTJg",
     "section_promotion_row_Gp3ghg"
   ]
 }
