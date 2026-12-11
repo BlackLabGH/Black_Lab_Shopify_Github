@@ -701,7 +701,7 @@
           "type": "heading",
           "settings": {
             "text": "<p><strong>Built to Last.&nbsp;</strong></p><p><strong>Designed to Adapt.</strong></p>",
-            "size": 100,
+            "size": 130,
             "heading_highlight_type": "italics",
             "highlight_color": "#d43747",
             "highlight_text_color": "#000"
@@ -912,78 +912,6 @@
         "section_width": "wrapper",
         "padding_top": 20,
         "padding_bottom": 20
-      }
-    },
-    "section_text_G4NcFX": {
-      "type": "section-text",
-      "blocks": {
-        "subheading_EXWJPy": {
-          "type": "subheading",
-          "disabled": true,
-          "settings": {
-            "text": "<p><strong>FIND YOUR PERFECT SETUP</strong></p>",
-            "size": 100,
-            "margin_bottom": 16
-          }
-        },
-        "heading_ET7hqi": {
-          "type": "heading",
-          "settings": {
-            "text": "<p>One Foundation. Different Ways to Rest.</p>",
-            "size": 100,
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#000"
-          }
-        },
-        "subheading_Mhimyg": {
-          "type": "subheading",
-          "settings": {
-            "text": "<p>Every Signature bed starts with our Utility all-weather orthopedic waterproof mattress, wrapped in a quilted comfort layer and removable, washable cover.</p>",
-            "size": 170,
-            "margin_bottom": 16
-          }
-        },
-        "button_KPcPV6": {
-          "type": "button",
-          "disabled": true,
-          "settings": {
-            "button_text": "Shop The Perfect Bed",
-            "button_link": "shopify://collections/core-dog-beds",
-            "button_color": "btn--black",
-            "button_style": "btn--outline",
-            "button_size": "btn--small"
-          }
-        },
-        "button_mtyXiT": {
-          "type": "button",
-          "disabled": true,
-          "settings": {
-            "button_text": "Build Your Own",
-            "button_link": "shopify://products/signature-bed-builder",
-            "button_color": "btn--black",
-            "button_style": "btn--outline",
-            "button_size": "btn--small"
-          }
-        }
-      },
-      "block_order": [
-        "subheading_EXWJPy",
-        "heading_ET7hqi",
-        "subheading_Mhimyg",
-        "button_KPcPV6",
-        "button_mtyXiT"
-      ],
-      "disabled": true,
-      "name": "Text",
-      "settings": {
-        "show_spacer_lines": true,
-        "text_position": "center",
-        "bg_color_secondary": false,
-        "text_color": "text-dark",
-        "width": "wrapper--narrow",
-        "padding_top": 30,
-        "padding_bottom": 14
       }
     },
     "section_text_LXQFR8": {
@@ -1715,6 +1643,132 @@
         "padding_top": 60,
         "padding_bottom": 60
       }
+    },
+    "section_promotion_row_Gp3ghg": {
+      "type": "section-promotion-row",
+      "blocks": {
+        "column_tgpc8F": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_Jun_18_2026_08_19_41_AM.png",
+            "subheading": "",
+            "subheading_size": 75,
+            "heading": "<p>Why Black Lab?</p>",
+            "heading_highlight_type": "highlight-color",
+            "highlight_color": "#000000",
+            "highlight_text_color": "#000000",
+            "heading_size": 205,
+            "description": "Keep the bed. Change literally everything about it. Your dog keeps their favorite spot longer.",
+            "description_size": 80,
+            "disclaimer": "",
+            "disclaimer_size": 75,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small",
+            "bg_color": "",
+            "gradient_background": "",
+            "text_color": "#FFFFFF",
+            "overlay_opacity": 55
+          }
+        },
+        "column_jtBxgj": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/moisture_protection.png",
+            "subheading": "",
+            "subheading_size": 75,
+            "heading": "<p>Adaptable</p>",
+            "heading_highlight_type": "underline",
+            "highlight_color": "#ffffff",
+            "highlight_text_color": "#FFFFFF",
+            "heading_size": 205,
+            "description": "Fully Water Proof. Use it Anywhere. ",
+            "description_size": 80,
+            "disclaimer": "",
+            "disclaimer_size": 75,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small",
+            "bg_color": "",
+            "gradient_background": "",
+            "text_color": "#ffffff",
+            "overlay_opacity": 50
+          }
+        },
+        "column_3wm9Cy": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/swap_covers.png",
+            "subheading": "",
+            "subheading_size": 75,
+            "heading": "<p>Changable</p>",
+            "heading_highlight_type": "underline",
+            "highlight_color": "#ffffff",
+            "highlight_text_color": "#FFFFFF",
+            "heading_size": 205,
+            "description": "New Colors. New Feel. Same Bed.",
+            "description_size": 80,
+            "disclaimer": "",
+            "disclaimer_size": 75,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small",
+            "bg_color": "",
+            "gradient_background": "",
+            "text_color": "#ffffff",
+            "overlay_opacity": 50
+          }
+        },
+        "column_DVKzya": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/download.gif",
+            "subheading": "",
+            "subheading_size": 75,
+            "heading": "<p>Upgradable</p>",
+            "heading_highlight_type": "underline",
+            "highlight_color": "#ffffff",
+            "highlight_text_color": "#FFFFFF",
+            "heading_size": 205,
+            "description": "Add What You Want. Whenever You Want.",
+            "description_size": 80,
+            "disclaimer": "",
+            "disclaimer_size": 75,
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small",
+            "bg_color": "",
+            "gradient_background": "",
+            "text_color": "#ffffff",
+            "overlay_opacity": 50
+          }
+        }
+      },
+      "block_order": [
+        "column_tgpc8F",
+        "column_jtBxgj",
+        "column_3wm9Cy",
+        "column_DVKzya"
+      ],
+      "name": "Promotion row",
+      "settings": {
+        "layout": "1",
+        "height": "400",
+        "bg_color": "",
+        "block_style": "default",
+        "enable_slider_mobile": true,
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
     }
   },
   "order": [
@@ -1733,7 +1787,6 @@
     "section_grid_8xAd6m",
     "section_image_with_text_dTkAeH",
     "section_image_with_text_9bNRE4",
-    "section_text_G4NcFX",
     "section_text_LXQFR8",
     "section_grid_DYipLD",
     "section_banner_image_qMkpBY",
@@ -1742,6 +1795,7 @@
     "section_collection_U4HQDb",
     "438134f4-207c-4040-aeee-388c681ebe81",
     "907ac558-c8aa-4fa4-b971-dbce2de8219b",
-    "section_columns_ajtTJg"
+    "section_columns_ajtTJg",
+    "section_promotion_row_Gp3ghg"
   ]
 }
