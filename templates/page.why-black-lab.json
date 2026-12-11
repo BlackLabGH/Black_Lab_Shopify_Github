@@ -208,12 +208,261 @@
         "padding_top": 30,
         "padding_bottom": 60
       }
+    },
+    "section_text_9bUJdH": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_JQMzYr": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_679Pe8": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Life Changes. Their Bed Can Too.</h2>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_dEVzQc": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From changing styles to changing comfort needs, your Black Lab bed is designed to adapt without starting over.</p>",
+            "size": 100
+          }
+        },
+        "button_URNyH7": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_JQMzYr",
+        "heading_679Pe8",
+        "text_dEVzQc",
+        "button_URNyH7"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "section_columns_eyJPNm": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_D4xHDX": {
+          "type": "text_block",
+          "settings": {
+            "title": "Refresh the Look.",
+            "text": "<p>New color. New style. Same favorite bed.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_R4kPGh": {
+          "type": "text_block",
+          "settings": {
+            "title": "Upgrade the Comfort.",
+            "text": "<p>Add a pillow or bolster whenever you're ready.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_PaTUem": {
+          "type": "text_block",
+          "settings": {
+            "title": "Replace Only What You Need.",
+            "text": "<p>Replace a component, not the entire bed.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_D4xHDX",
+        "text_block_R4kPGh",
+        "text_block_PaTUem"
+      ],
+      "name": "Text columns with images",
+      "settings": {
+        "title": "",
+        "align_text": "text-left",
+        "columns": 3,
+        "show_images": true,
+        "show_borders": false,
+        "equalize_height": true,
+        "desktop_aspect_ratio": 0.8,
+        "mobile_aspect_ratio": 0.8,
+        "heading_size": 120,
+        "text_size": 100,
+        "bg_color_secondary": false,
+        "color_borders": "#000",
+        "layout_mobile": "carousel",
+        "width": "wrapper",
+        "padding_top": 30,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_c3RqdR": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_eExNBF": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_wWwQYm": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Waterproof Where It Matters Most.</h2>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_A8dRFY": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Waterproof fabric alone isn't enough. Our heat-welded Fused Core™ construction keeps moisture out of the orthopedic foam, protecting the heart of your dog's bed.</p>",
+            "size": 100
+          }
+        },
+        "button_gewngH": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_eExNBF",
+        "heading_wWwQYm",
+        "text_A8dRFY",
+        "button_gewngH"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "section_columns_GXBx3n": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_yx8EPj": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/sewn_seam.png",
+            "title": "Traditional Sewn Seams",
+            "text": "<p>Moisture can penetrate through stitching, even when the fabric itself is waterproof.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_PhCh9K": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/welded_seam.png",
+            "title": "Black Lab Heat-Welded Seams",
+            "text": "<p>Sealed construction protects the foam from spills, accidents, and everyday moisture.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_yx8EPj",
+        "text_block_PhCh9K"
+      ],
+      "name": "Text columns with images",
+      "settings": {
+        "title": "",
+        "align_text": "text-left",
+        "columns": 3,
+        "show_images": true,
+        "show_borders": false,
+        "equalize_height": true,
+        "desktop_aspect_ratio": 0.8,
+        "mobile_aspect_ratio": 0.8,
+        "heading_size": 120,
+        "text_size": 100,
+        "bg_color_secondary": false,
+        "color_borders": "#000",
+        "layout_mobile": "carousel",
+        "width": "wrapper",
+        "padding_top": 30,
+        "padding_bottom": 60
+      }
     }
   },
   "order": [
     "main",
     "section_text_rNNGjV",
     "section_text_EkViD8",
-    "section_columns_XmAfQw"
+    "section_columns_XmAfQw",
+    "section_text_9bUJdH",
+    "section_columns_eyJPNm",
+    "section_text_c3RqdR",
+    "section_columns_GXBx3n"
   ]
 }
