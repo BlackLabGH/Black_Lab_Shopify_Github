@@ -575,7 +575,7 @@
       "name": "Icons row",
       "settings": {
         "alignment": "inline-center",
-        "columns": 3,
+        "columns": 4,
         "icons_width": 20,
         "heading": "",
         "subheading": "",
