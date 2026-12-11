@@ -576,7 +576,7 @@
       "settings": {
         "alignment": "inline-center",
         "columns": 3,
-        "icons_width": 40,
+        "icons_width": 20,
         "heading": "",
         "subheading": "",
         "enable_extra_spacing": false,
@@ -1645,9 +1645,10 @@
         "text_block_qrnUNH": {
           "type": "text_block",
           "settings": {
-            "title": "Use it Multiple Ways",
-            "text": "<p>At Home. Outside. On the Road. In a crate.</p>",
-            "button_text": "Learn More",
+            "image": "shopify://shop_images/moisture_protection.png",
+            "title": "Adaptable",
+            "text": "<p>Fully Water Proof. Use it Anywhere.&nbsp;</p>",
+            "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
             "button_style": "btn--text",
@@ -1659,9 +1660,10 @@
         "text_block_NkFBFq": {
           "type": "text_block",
           "settings": {
-            "title": "Change the Look",
+            "image": "shopify://shop_images/swap_covers.png",
+            "title": "Changeable",
             "text": "<p>New Colors. New Feel. Same Bed.</p>",
-            "button_text": "Learn More",
+            "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
             "button_style": "btn--text",
@@ -1673,23 +1675,9 @@
         "text_block_wtq9Vh": {
           "type": "text_block",
           "settings": {
-            "title": "Add a title or tagline",
-            "text": "<p>Use this text to describe products, share details on availability and style, etc</p>",
-            "button_text": "Learn More",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_3fjKMH": {
-          "type": "text_block",
-          "settings": {
-            "title": "Add a title or tagline",
-            "text": "<p>Use this text to describe products, share details on availability and style, etc</p>",
-            "button_text": "Learn More",
+            "title": "Upgradeable",
+            "text": "<p>Add What You Want. Whenever You Want.</p>",
+            "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
             "button_style": "btn--text",
@@ -1702,8 +1690,7 @@
       "block_order": [
         "text_block_qrnUNH",
         "text_block_NkFBFq",
-        "text_block_wtq9Vh",
-        "text_block_3fjKMH"
+        "text_block_wtq9Vh"
       ],
       "disabled": true,
       "name": "Text columns with images",
