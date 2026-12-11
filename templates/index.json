@@ -749,7 +749,7 @@
       "settings": {
         "show_spacer_lines": false,
         "text_position": "center",
-        "bg_color_secondary": true,
+        "bg_color_secondary": false,
         "text_color": "text-dark",
         "width": "wrapper--narrow",
         "padding_top": 30,
@@ -844,7 +844,7 @@
         "button_2_color": "btn--black",
         "button_2_style": "btn--text",
         "button_2_size": "btn--small",
-        "bg_color_secondary": false,
+        "bg_color_secondary": true,
         "enable_slider_mobile": true,
         "width": "wrapper",
         "add_gutter": true,
