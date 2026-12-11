@@ -819,7 +819,7 @@
             "text_position": "bottom-left",
             "subheading": "Shop Utility",
             "title": "UTILITY",
-            "text": "Waterproof protection. Easy cleanup.",
+            "text": "Fully Waterproof. Easy cleanup.",
             "button_1_text": "",
             "button_1_link": "shopify://products/orthopedic-mattress",
             "button_2_text": "",
@@ -1758,6 +1758,7 @@
         "column_3wm9Cy",
         "column_DVKzya"
       ],
+      "disabled": true,
       "name": "Promotion row",
       "settings": {
         "layout": "1",
