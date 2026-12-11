@@ -452,6 +452,74 @@
         "text_color": "text-light"
       }
     },
+    "section_icons_row_JdwDkA": {
+      "type": "section-icons-row",
+      "blocks": {
+        "text_gfcMYQ": {
+          "type": "text",
+          "settings": {
+            "icon_name": "truck",
+            "icon_image": "shopify://shop_images/Untitled_Design_9_copy.png",
+            "title": "",
+            "text": "<p><strong>Free shipping for Black List Members I Join Free</strong></p>"
+          }
+        },
+        "text_HwFPDV": {
+          "type": "text",
+          "settings": {
+            "icon_name": "truck",
+            "icon_image": "shopify://shop_images/Untitled_Design_9_copy_2.png",
+            "title": "",
+            "text": "<p><strong>Fast order processing</strong></p>"
+          }
+        },
+        "text_aqniCp": {
+          "type": "text",
+          "settings": {
+            "icon_name": "truck",
+            "icon_image": "shopify://shop_images/Untitled_Design_9_copy_4.png",
+            "title": "",
+            "text": "<p><strong>30-day returns</strong></p>"
+          }
+        },
+        "text_BdMnih": {
+          "type": "text",
+          "settings": {
+            "icon_name": "truck",
+            "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
+            "title": "",
+            "text": "<p><strong>1 yr warranty</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_gfcMYQ",
+        "text_HwFPDV",
+        "text_aqniCp",
+        "text_BdMnih"
+      ],
+      "disabled": true,
+      "name": "Icons row",
+      "settings": {
+        "alignment": "inline-left",
+        "columns": 4,
+        "icons_width": 40,
+        "heading": "",
+        "subheading": "",
+        "enable_extra_spacing": false,
+        "bg_color": "#000000",
+        "text_color": "#FFFFFF",
+        "box_color": "#000000",
+        "button_text": "",
+        "button_link": "",
+        "button_color": "btn--black",
+        "button_style": "btn--solid",
+        "button_size": "btn--small",
+        "enable_slider_mobile": false,
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
+    },
     "comparison_table_xrQgpb": {
       "type": "comparison-table",
       "blocks": {
@@ -548,7 +616,7 @@
         "subheading_ihN9Mf": {
           "type": "subheading",
           "settings": {
-            "text": "<p><em><strong>\"The dog beds you buy when you're done buying dog beds.\"</strong></em></p>",
+            "text": "<p>Keep the bed. Change what you want.</p>",
             "size": 125,
             "margin_bottom": 16
           }
@@ -556,7 +624,7 @@
         "heading_dGQmTy": {
           "type": "heading",
           "settings": {
-            "text": "<p>Our Complete Beds</p>",
+            "text": "<p><strong>Built to Last. Designed to Adapt.</strong></p>",
             "size": 100,
             "heading_highlight_type": "italics",
             "highlight_color": "#d43747",
@@ -566,7 +634,7 @@
         "subheading_byEDNV": {
           "type": "subheading",
           "settings": {
-            "text": "<h4>One waterproof foundation. Your choice of comfort.</h4>",
+            "text": "<p><strong>Refresh the look. Upgrade the comfort. Replace only what you need.</strong></p>",
             "size": 170,
             "margin_bottom": 16
           }
@@ -1462,7 +1530,7 @@
         "highlight_color": "#d43747",
         "highlight_text_color": "#caa876",
         "heading_size": 100,
-        "text": "<h3>These are the beds people switch to after everything else fails.</h3>",
+        "text": "<h3><strong>Built to Last. Designed to Adapt.</strong></h3>",
         "text_size": 100,
         "button_text": "Shop Now",
         "button_color": "btn--black",
@@ -1650,64 +1718,6 @@
         "padding_top": 10,
         "padding_bottom": 0
       }
-    },
-    "section_icons_row_JdwDkA": {
-      "type": "section-icons-row",
-      "blocks": {
-        "text_gfcMYQ": {
-          "type": "text",
-          "settings": {
-            "icon_name": "truck",
-            "icon_image": "shopify://shop_images/1_751f51bd-9b0c-4f18-abaa-a30ab88d0943.png",
-            "title": "",
-            "text": "<p>Free shipping for Black List Members I Join Free</p>"
-          }
-        },
-        "text_MHmArr": {
-          "type": "text",
-          "settings": {
-            "icon_name": "check",
-            "title": "Free Returns",
-            "text": "<p>within 30 days of purchase</p>"
-          }
-        },
-        "text_GRkUyA": {
-          "type": "text",
-          "settings": {
-            "icon_name": "eco-friendly",
-            "title": "1% Donated Annually",
-            "text": "<p>to forest conservation</p>"
-          }
-        }
-      },
-      "block_order": [
-        "text_gfcMYQ",
-        "text_MHmArr",
-        "text_GRkUyA"
-      ],
-      "custom_css": [
-        "p {font-size: 12px;}"
-      ],
-      "name": "Icons row",
-      "settings": {
-        "alignment": "inline-left",
-        "columns": 4,
-        "icons_width": 40,
-        "heading": "",
-        "subheading": "",
-        "enable_extra_spacing": false,
-        "bg_color": "",
-        "text_color": "#333",
-        "box_color": "#FFFFFF",
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--black",
-        "button_style": "btn--solid",
-        "button_size": "btn--small",
-        "enable_slider_mobile": false,
-        "padding_top": 10,
-        "padding_bottom": 10
-      }
     }
   },
   "order": [
@@ -1719,6 +1729,7 @@
     "section_image_with_text_eQ7xYQ",
     "section_icons_row_X6ibNU",
     "section_banner_image_TYHW4c",
+    "section_icons_row_JdwDkA",
     "comparison_table_xrQgpb",
     "section_text_APa7Ma",
     "section_grid_8xAd6m",
@@ -1734,7 +1745,6 @@
     "section_testimonials_NrzmqW",
     "section_collection_U4HQDb",
     "438134f4-207c-4040-aeee-388c681ebe81",
-    "907ac558-c8aa-4fa4-b971-dbce2de8219b",
-    "section_icons_row_JdwDkA"
+    "907ac558-c8aa-4fa4-b971-dbce2de8219b"
   ]
 }
