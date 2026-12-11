@@ -592,8 +592,8 @@
         "button_style": "btn--solid",
         "button_size": "btn--small",
         "enable_slider_mobile": false,
-        "padding_top": 10,
-        "padding_bottom": 10
+        "padding_top": 20,
+        "padding_bottom": 20
       }
     },
     "comparison_table_xrQgpb": {
