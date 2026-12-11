@@ -572,6 +572,9 @@
         "text_3Y9PN3",
         "text_egQ6Vg"
       ],
+      "custom_css": [
+        "@media (max-width: 767px) {.icons-row__slider.grid--mobile {flex-wrap: nowrap; } .icons-row__slider.grid--mobile .icons-row__item.grid__item {flex: 0 0 33.333%; width: 33.333%; min-width: 0; margin: 0; } .icons-row__text {white-space: nowrap; }}"
+      ],
       "name": "Icons row",
       "settings": {
         "alignment": "inline-center",
