@@ -1650,6 +1650,64 @@
         "padding_top": 10,
         "padding_bottom": 0
       }
+    },
+    "section_icons_row_JdwDkA": {
+      "type": "section-icons-row",
+      "blocks": {
+        "text_gfcMYQ": {
+          "type": "text",
+          "settings": {
+            "icon_name": "truck",
+            "icon_image": "shopify://shop_images/1_751f51bd-9b0c-4f18-abaa-a30ab88d0943.png",
+            "title": "",
+            "text": "<p>Free shipping for Black List Members I Join Free</p>"
+          }
+        },
+        "text_MHmArr": {
+          "type": "text",
+          "settings": {
+            "icon_name": "check",
+            "title": "Free Returns",
+            "text": "<p>within 30 days of purchase</p>"
+          }
+        },
+        "text_GRkUyA": {
+          "type": "text",
+          "settings": {
+            "icon_name": "eco-friendly",
+            "title": "1% Donated Annually",
+            "text": "<p>to forest conservation</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_gfcMYQ",
+        "text_MHmArr",
+        "text_GRkUyA"
+      ],
+      "custom_css": [
+        "p {font-size: 12px;}"
+      ],
+      "name": "Icons row",
+      "settings": {
+        "alignment": "inline-left",
+        "columns": 4,
+        "icons_width": 40,
+        "heading": "",
+        "subheading": "",
+        "enable_extra_spacing": false,
+        "bg_color": "",
+        "text_color": "#333",
+        "box_color": "#FFFFFF",
+        "button_text": "",
+        "button_link": "",
+        "button_color": "btn--black",
+        "button_style": "btn--solid",
+        "button_size": "btn--small",
+        "enable_slider_mobile": false,
+        "padding_top": 10,
+        "padding_bottom": 10
+      }
     }
   },
   "order": [
@@ -1676,6 +1734,7 @@
     "section_testimonials_NrzmqW",
     "section_collection_U4HQDb",
     "438134f4-207c-4040-aeee-388c681ebe81",
-    "907ac558-c8aa-4fa4-b971-dbce2de8219b"
+    "907ac558-c8aa-4fa4-b971-dbce2de8219b",
+    "section_icons_row_JdwDkA"
   ]
 }
