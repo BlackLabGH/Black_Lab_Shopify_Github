@@ -273,6 +273,7 @@
         "text_block_D4xHDX": {
           "type": "text_block",
           "settings": {
+            "image": "shopify://shop_images/swap_covers.png",
             "title": "Refresh the Look.",
             "text": "<p>New color. New style. Same favorite bed.</p>",
             "button_text": "",
@@ -453,6 +454,264 @@
         "padding_top": 30,
         "padding_bottom": 60
       }
+    },
+    "section_text_fK7FEQ": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_JFQiEe": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_yrYeet": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Comfortable by Nature. Tough by Design.</h2>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_m7Xggp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Our Eco-Tough fabrics combine everyday comfort, exceptional durability, and built-in odor control. Made for dogs. Designed for your home.</p>",
+            "size": 100
+          }
+        },
+        "button_BLJqjK": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_JFQiEe",
+        "heading_yrYeet",
+        "text_m7Xggp",
+        "button_BLJqjK"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "section_columns_zVn3RR": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_CEhp8A": {
+          "type": "text_block",
+          "settings": {
+            "title": "Engineered for Durability",
+            "text": "<p>Multi-layer construction designed to withstand everyday use.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_RwCrBC": {
+          "type": "text_block",
+          "settings": {
+            "title": "Made to Be Washed.",
+            "text": "<p>Removable, machine-washable covers engineered to withstand repeated washing.&nbsp;</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_CyPPgH": {
+          "type": "text_block",
+          "settings": {
+            "title": "Fresher Between Washes",
+            "text": "<p>Built-in StayFresh™ technology helps control odor.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_CEhp8A",
+        "text_block_RwCrBC",
+        "text_block_CyPPgH"
+      ],
+      "name": "Text columns with images",
+      "settings": {
+        "title": "",
+        "align_text": "text-left",
+        "columns": 3,
+        "show_images": true,
+        "show_borders": false,
+        "equalize_height": true,
+        "desktop_aspect_ratio": 0.8,
+        "mobile_aspect_ratio": 0.8,
+        "heading_size": 120,
+        "text_size": 100,
+        "bg_color_secondary": false,
+        "color_borders": "#000",
+        "layout_mobile": "carousel",
+        "width": "wrapper",
+        "padding_top": 30,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_x4rhYy": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_aHwXRw": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_8tBtdV": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Start Simple. Upgrade Anytime.</h2>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_yNJTLp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>You don't have to buy it all today. Build the bed your dog needs now, and make it even better whenever you're ready.</p>",
+            "size": 100
+          }
+        },
+        "button_DWdLei": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_aHwXRw",
+        "heading_8tBtdV",
+        "text_yNJTLp",
+        "button_DWdLei"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "section_columns_83Pftt": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_k3dyPa": {
+          "type": "text_block",
+          "settings": {
+            "title": "Interchangeable Covers",
+            "text": "<p>A fresh look without a new bed.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_ByViCm": {
+          "type": "text_block",
+          "settings": {
+            "title": "Pillows",
+            "text": "<p>Extra support for dogs who love to rest their heads.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_rVcphF": {
+          "type": "text_block",
+          "settings": {
+            "title": "Bolsters",
+            "text": "<p>Surrounding comfort for dogs who love to nest.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_k3dyPa",
+        "text_block_ByViCm",
+        "text_block_rVcphF"
+      ],
+      "name": "Text columns with images",
+      "settings": {
+        "title": "",
+        "align_text": "text-left",
+        "columns": 3,
+        "show_images": true,
+        "show_borders": false,
+        "equalize_height": true,
+        "desktop_aspect_ratio": 0.8,
+        "mobile_aspect_ratio": 0.8,
+        "heading_size": 120,
+        "text_size": 100,
+        "bg_color_secondary": false,
+        "color_borders": "#000",
+        "layout_mobile": "carousel",
+        "width": "wrapper",
+        "padding_top": 30,
+        "padding_bottom": 60
+      }
     }
   },
   "order": [
@@ -463,6 +722,10 @@
     "section_text_9bUJdH",
     "section_columns_eyJPNm",
     "section_text_c3RqdR",
-    "section_columns_GXBx3n"
+    "section_columns_GXBx3n",
+    "section_text_fK7FEQ",
+    "section_columns_zVn3RR",
+    "section_text_x4rhYy",
+    "section_columns_83Pftt"
   ]
 }
