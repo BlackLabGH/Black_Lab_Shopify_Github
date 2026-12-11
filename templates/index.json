@@ -700,7 +700,7 @@
         "heading_dGQmTy": {
           "type": "heading",
           "settings": {
-            "text": "<p><strong>Built to Last. Designed to Adapt.</strong></p>",
+            "text": "<p><strong>Built to Last.&nbsp;</strong></p><p><strong>Designed to Adapt.</strong></p>",
             "size": 100,
             "heading_highlight_type": "italics",
             "highlight_color": "#d43747",
