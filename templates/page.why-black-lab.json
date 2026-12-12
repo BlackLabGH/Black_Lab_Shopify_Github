@@ -550,7 +550,7 @@
           "type": "text_block",
           "settings": {
             "title": "Fresher Between Washes",
-            "text": "<p>Built-in StayFresh™ technology helps control odor.</p>",
+            "text": "<p>Powered by naturally occurring silver salts, Polygiene® StayFresh provides built-in odor protection for the life of the fabric.</p>",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -766,7 +766,7 @@
       "settings": {
         "show_spacer_lines": false,
         "text_position": "left",
-        "bg_color_secondary": false,
+        "bg_color_secondary": true,
         "text_color": "text-dark",
         "width": "wrapper--full-padded",
         "padding_top": 60,
@@ -775,6 +775,7 @@
     },
     "section_banner_image_LFRAt3": {
       "type": "section-banner-image",
+      "disabled": true,
       "name": "Banner image",
       "settings": {
         "height": "four-fifty-height",
