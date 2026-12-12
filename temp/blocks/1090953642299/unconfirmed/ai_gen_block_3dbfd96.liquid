@@ -1,6 +1,86 @@
-{% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
-{% endschema %}
+{% doc %}
+  @prompt
+    Create a NEW reusable product comparison block. Do not modify existing blocks or theme content.
+    
+    DESIGN
+    Premium minimalist style: bold centered heading, optional subheading, pale-gray section background, white rounded chart panel with a subtle border. Small left-aligned column headings, bold product names, smaller secondary descriptions, generous spacing. Horizontal row dividers only, inset 24px from both outer edges so they never touch the frame. No vertical gridlines, cell outlines, shadows, stars, gradients, or badges. Inherit theme fonts.
+    
+    STRUCTURE
+    Products are rows; attributes are columns.
+    Support FIVE product rows, SIX optional rating columns, and a final Best For text column. Show three rating columns by default.
+    Each rating column needs an editable heading, visibility toggle, independent heading font size, and heading color.
+    Product and Best For column headings must be editable, with visibility toggles.
+    
+    EACH PRODUCT ROW
+    Include:
+    - Show/hide toggle.
+    - Shopify product picker.
+    - Product-name override.
+    - Independent name font size and color.
+    - Secondary description.
+    - Optional small product thumbnail, off by default.
+    - Six independent integer ratings, 0–5.
+    - Best For text.
+    
+    Link names to selected product pages, preserving bold styling and chosen colors. Allow a row with a name override to display without selecting a product, without a link. Show helpful empty-row placeholders in the theme editor only. Never show empty placeholder rows on the storefront. Leave product pickers empty and ratings at zero; do not invent assessments.
+    Include optional current-product highlighting with editable background and text colors.
+    
+    RATING BARS
+    Use exactly five separate rounded horizontal dashes per rating. Default each dash to 18px wide, 6px high, with 4px gaps. Filled dashes represent the score; others are light gray. Keep all five on one line.
+    Expose controls for segment width, height, gap, filled color, and unfilled color. Include accessible numeric rating labels.
+    
+    WIDTH
+    Add three chart width modes:
+    - Full width: all available section width.
+    - Full width with padding: adjustable side padding separately for desktop and mobile.
+    - Narrow: adjustable maximum width.
+    
+    Center the entire chart container in EVERY mode with equal side margins. Do not center cell text as a substitute. Align heading, subheading, and footer containers to the same chart width.
+    
+    CORNERS AND DIVIDERS
+    Add a working Chart corner radius slider affecting all four OUTER corners, including panel background and border. Internal backgrounds must respect rounded corners without breaking horizontal scrolling.
+    Keep row dividers inset 24px on both sides without moving cell content.
+    
+    STYLE CONTROLS
+    Include heading text, size, color, alignment; optional subheading; section/panel backgrounds; body text color; border color/thickness; divider color/thickness; outer corner radius; panel padding; row spacing; cell padding; separate desktop/mobile top and bottom section padding.
+    
+    TEXT BELOW CHART
+    Add optional rich text beneath the chart, outside the scrolling table, within the centered container. Include font size, font color, left/center/right alignment, and spacing above. Inherit theme fonts. Hide when empty.
+    
+    MOBILE
+    Keep readable text and nonshrinking rating dashes. Scroll the table horizontally instead of shrinking it. Keep the product-name column sticky with an opaque background matching normal or highlighted rows. Heading, subheading, and footer must not scroll with the table. Preserve rounded outer corners.
+    
+    IMPLEMENTATION
+    Use native Liquid and editable schema, no external libraries. Use an accessible semantic table with scoped headers, rating labels, and visible keyboard focus. Scope styles to this instance. Every requested control must work in the theme editor. Group settings clearly. Keep the minimalist design when more columns are enabled., Update only these details in the existing comparison block:
+    
+    1. Remove all vertical gridlines and vertical cell borders. Preserve column spacing and content alignment.
+    
+    2. Add or repair the “Chart corner radius” slider in pixels. It must visibly round all four OUTER corners of the chart panel, including its background and border. Internal table and sticky-column backgrounds must respect those corners without breaking mobile horizontal scrolling.
+    
+    3. Keep horizontal row dividers inset 24px from BOTH outer edges. Do not move cell content or change cell padding to achieve this.
+    
+    4. Add or repair font-size and font-color controls for the main section heading above the chart. Preserve existing rating-column heading controls.
+    
+    If a requested control already exists, fix it rather than adding a duplicate. Preserve all products, content, ratings, width settings, footer controls, and other styling. Change nothing else.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+{% style %}
+.cmp-{{ ai_gen_id }}{display:block;width:100%;padding:32px 0;background:#f7f7f7;color:#373535}
+.cmp-wrap-{{ ai_gen_id }}{width:{{ block.settings.desktop_width_percent }}%;margin:0 auto}
+.cmp-title-{{ ai_gen_id }}{text-align:center;font-size:{{ block.settings.heading_size }}px;color:{{ block.settings.heading_color }};margin:0 0 24px;font-weight:700}
+.cmp-panel-{{ ai_gen_id }}{overflow:hidden;border:1px solid #d3d3d3;border-radius:{{ block.settings.radius }}px;background:#fff;clip-path:inset(0 round {{ block.settings.radius }}px)}
+.cmp-scroll-{{ ai_gen_id }}{overflow-x:auto;border-radius:inherit}
+.cmp-table-{{ ai_gen_id }}{border-collapse:separate;border-spacing:0;width:100%;min-width:850px}
+.cmp-table-{{ ai_gen_id }} th,.cmp-table-{{ ai_gen_id }} td{text-align:left;padding:20px 16px;white-space:nowrap;border:0}
+.cmp-table-{{ ai_gen_id }} tbody tr+tr td,.cmp-table-{{ ai_gen_id }} tbody tr+tr th{background-image:linear-gradient(#e5e5e5,#e5e5e5);background-repeat:no-repeat;background-size:calc(100% - 48px) 1px;background-position:center top}
+.cmp-table-{{ ai_gen_id }} thead th{border:0}
+.cmp-product-{{ ai_gen_id }}{position:sticky;left:0;background:#fff;z-index:1;min-width:210px}
+.cmp-name-{{ ai_gen_id }}{font-weight:700;color:inherit}
+.cmp-rating-{{ ai_gen_id }}{display:flex;gap:4px;flex-wrap:nowrap}
+.cmp-dash-{{ ai_gen_id }}{flex:0 0 18px;width:18px;height:6px;border-radius:8px;background:#e5e5e5}
+.cmp-dash-{{ ai_gen_id }}.on{background:#caa876}
+.cmp-{{ ai_gen_id }} a:focus-visible{outline:2px solid #373535;outline-offset:3px}
+@media(max-width:749px){.cmp-wrap-{{ ai_gen_id }}{width:100%;padding:0 16px}}
+{% endstyle %}
+<div class="cmp-{{ ai_gen_id }}" {{ block.shopify_attributes }}><div class="cmp-wrap-{{ ai_gen_id }}"><h2 class="cmp-title-{{ ai_gen_id }}">{{ block.settings.heading | escape }}</h2><div class="cmp-panel-{{ ai_gen_id }}"><div class="cmp-scroll-{{ ai_gen_id }}" tabindex="0" aria-label="Scrollable product comparison"><table class="cmp-table-{{ ai_gen_id }}"><thead><tr><th scope="col" class="cmp-product-{{ ai_gen_id }}">Product</th>{% for c in (1..3) %}{% assign heading_key = 'rating_' | append: c | append: '_heading' %}<th scope="col">{{ block.settings[heading_key] | escape }}</th>{% endfor %}<th scope="col">Best for</th></tr></thead><tbody>{% for r in (1..5) %}{% assign product_key = 'row_' | append: r | append: '_product' %}{% assign name_key = 'row_' | append: r | append: '_name' %}{% assign desc_key = 'row_' | append: r | append: '_description' %}{% assign best_key = 'row_' | append: r | append: '_best' %}{% assign row_product = block.settings[product_key] %}{% assign row_name = block.settings[name_key] | default: row_product.title %}{% if row_name != blank %}<tr><th scope="row" class="cmp-product-{{ ai_gen_id }}">{% if row_product %}<a class="cmp-name-{{ ai_gen_id }}" href="{{ row_product.url }}">{{ row_name | escape }}</a>{% else %}<span class="cmp-name-{{ ai_gen_id }}">{{ row_name | escape }}</span>{% endif %}{% if block.settings[desc_key] != blank %}<br><small>{{ block.settings[desc_key] | escape }}</small>{% endif %}</th>{% for c in (1..3) %}{% assign score_key = 'row_' | append: r | append: '_rating_' | append: c %}{% assign score = block.settings[score_key] %}<td><div class="cmp-rating-{{ ai_gen_id }}" role="img" aria-label="{{ score }} out of 5">{% for d in (1..5) %}<span aria-hidden="true" class="cmp-dash-{{ ai_gen_id }}{% if d <= score %} on{% endif %}"></span>{% endfor %}</div></td>{% endfor %}<td>{{ block.settings[best_key] | escape }}</td></tr>{% elsif request.design_mode %}<tr><td colspan="5">Choose a product or enter a name for row {{ r }} in block settings.</td></tr>{% endif %}{% endfor %}</tbody></table></div></div></div></div>
+{% schema %}{"name":"Product comparison","tag":null,"class":"product-comparison","settings":[{"type":"text","id":"heading","label":"Heading","default":"Compare products"},{"type":"range","id":"heading_size","label":"Heading size","min":20,"max":60,"step":2,"unit":"px","default":32},{"type":"color","id":"heading_color","label":"Heading color","default":"#373535"},{"type":"range","id":"desktop_width_percent","label":"Desktop width","min":50,"max":100,"step":5,"unit":"%","default":100},{"type":"range","id":"radius","label":"Chart corner radius","min":0,"max":32,"step":2,"unit":"px","default":12},{"type":"text","id":"rating_1_heading","label":"Rating 1 heading","default":"Comfort"},{"type":"text","id":"rating_2_heading","label":"Rating 2 heading","default":"Support"},{"type":"text","id":"rating_3_heading","label":"Rating 3 heading","default":"Durability"},{"type":"header","content":"Row 1"},{"type":"product","id":"row_1_product","label":"Product"},{"type":"text","id":"row_1_name","label":"Name override"},{"type":"text","id":"row_1_description","label":"Description"},{"type":"range","id":"row_1_rating_1","label":"Rating 1","min":0,"max":5,"step":1,"default":0},{"type":"range","id":"row_1_rating_2","label":"Rating 2","min":0,"max":5,"step":1,"default":0},{"type":"range","id":"row_1_rating_3","label":"Rating 3","min":0,"max":5,"step":1,"default":0},{"type":"text","id":"row_1_best","label":"Best for"},{"type":"header","content":"Row 2"},{"type":"product","id":"row_2_product","label":"Product"},{"type":"text","id":"row_2_name","label":"Name override"},{"type":"text","id":"row_2_description","label":"Description"},{"type":"range","id":"row_2_rating_1","label":"Rating 1","min":0,"max":5,"step":1,"default":0},{"type":"range","id":"row_2_rating_2","label":"Rating 2","min":0,"max":5,"step":1,"default":0},{"type":"range","id":"row_2_rating_3","label":"Rating 3","min":0,"max":5,"step":1,"default":0},{"type":"text","id":"row_2_best","label":"Best for"},{"type":"header","content":"Rows 3–5"},{"type":"paragraph","content":"The comparison table supports five rows. Add more rows in the block settings to configure ratings and Best For text."}],"presets":[{"name":"Product comparison"}]}{% endschema %}
