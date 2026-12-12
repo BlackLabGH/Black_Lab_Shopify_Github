@@ -298,38 +298,6 @@
         "padding_bottom": 30
       }
     },
-    "section_image_with_text_eQ7xYQ": {
-      "type": "section-image-with-text",
-      "disabled": true,
-      "name": "Image with text",
-      "settings": {
-        "section_height": "four-fifty-height",
-        "layout": "inline",
-        "image_location": "left",
-        "image_width": "wide",
-        "image": "shopify://shop_images/dark_camo_living.png",
-        "subheading": "Seriously Waterproof.",
-        "title": "<p>Built to Last.</p>",
-        "heading_highlight_type": "circle",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "heading_size": 110,
-        "content": "<p>Thoughtfully built with durable materials, a truly waterproof core, swappable covers and add-on features so the bed lasts a lifetime and grows with your dog.</p>",
-        "text_alignment": "left",
-        "button_text": "Shop All Dog Beds",
-        "button_link": "shopify://collections/dog-beds",
-        "button_color": "btn--black",
-        "button_style": "btn--text",
-        "button_size": "btn--small",
-        "video_link": "",
-        "text_color": "text-dark",
-        "bg_color": "#ffffff",
-        "gradient": "",
-        "section_width": "wrapper",
-        "padding_top": 20,
-        "padding_bottom": 20
-      }
-    },
     "section_icons_row_X6ibNU": {
       "type": "section-icons-row",
       "blocks": {
@@ -594,96 +562,6 @@
         "enable_slider_mobile": false,
         "padding_top": 20,
         "padding_bottom": 20
-      }
-    },
-    "comparison_table_xrQgpb": {
-      "type": "comparison-table",
-      "blocks": {
-        "comparison_table_row_nyWHmT": {
-          "type": "comparison-table-row",
-          "settings": {
-            "title": "100% Waterproof Fused Core™ Mattress",
-            "use_icons": true,
-            "brand_content": "",
-            "use_icons_other": true,
-            "other_content": ""
-          },
-          "blocks": {}
-        },
-        "comparison_table_row_WTLH8G": {
-          "type": "comparison-table-row",
-          "settings": {
-            "title": "StayFresh™ Anti-Odor Technology",
-            "use_icons": true,
-            "brand_content": "",
-            "use_icons_other": true,
-            "other_content": ""
-          },
-          "blocks": {}
-        },
-        "comparison_table_row_DJKQcx": {
-          "type": "comparison-table-row",
-          "settings": {
-            "title": "Non-Clumping Solid Orthopedic Foam",
-            "use_icons": true,
-            "brand_content": "",
-            "use_icons_other": true,
-            "other_content": ""
-          },
-          "blocks": {}
-        },
-        "comparison_table_row_FgUBfU": {
-          "type": "comparison-table-row",
-          "settings": {
-            "title": "Heat-Welded Liquid Proof Seams",
-            "use_icons": true,
-            "brand_content": "",
-            "use_icons_other": true,
-            "other_content": ""
-          },
-          "blocks": {}
-        },
-        "title": {
-          "type": "title",
-          "disabled": true,
-          "static": true,
-          "settings": {
-            "title": "The New Gold Standard in Dog Beds",
-            "level": "h2",
-            "mobile_font_size": 0,
-            "desktop_font_size": 0,
-            "text_align_mobile": "",
-            "text_align": ""
-          },
-          "blocks": {}
-        },
-        "richtext": {
-          "type": "richtext",
-          "static": true,
-          "settings": {
-            "text": "",
-            "text_color": "",
-            "style_mobile": "",
-            "style_desktop": "",
-            "text_align_mobile": "",
-            "text_align": ""
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "comparison_table_row_nyWHmT",
-        "comparison_table_row_WTLH8G",
-        "comparison_table_row_DJKQcx",
-        "comparison_table_row_FgUBfU"
-      ],
-      "disabled": true,
-      "name": "Comparison Table",
-      "settings": {
-        "heading": "",
-        "subtitle": "",
-        "blb_heading": "Black Lab Beds",
-        "other_heading": "Other Beds"
       }
     },
     "section_text_APa7Ma": {
@@ -1727,6 +1605,65 @@
         "padding_top": 60,
         "padding_bottom": 60
       }
+    },
+    "section_custom_html_R8qy73": {
+      "type": "section-custom-html",
+      "name": "Custom code",
+      "settings": {
+        "custom_code": "",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "17971122329f02e82d": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_afe1d1c_wNm7GY": {
+          "type": "ai_gen_block_afe1d1c",
+          "settings": {
+            "section_heading": "Find the right fit for your pack",
+            "section_subheading": "Comfort and quality for your best friend",
+            "heading_alignment": "left",
+            "width_mode": "full",
+            "section_background": "#ffffff",
+            "padding_top": 20,
+            "padding_bottom": 20,
+            "desktop_height": 150,
+            "mobile_height": 150,
+            "card_gap": 16,
+            "card_padding": 20,
+            "mobile_layout": "grid",
+            "button_type": "solid",
+            "card_1_position": "center",
+            "card_1_heading": "Comfort for every nap",
+            "card_1_body": "Give your best friend a cozy place to rest.",
+            "card_1_label": "Shop dog beds",
+            "card_1_link": "",
+            "card_1_bg": "#f7f7f7",
+            "card_1_text": "#373535",
+            "card_2_position": "center",
+            "card_2_heading": "Made for real life",
+            "card_2_body": "Explore durable bedding made for everyday comfort.",
+            "card_2_label": "Explore essentials",
+            "card_2_link": "",
+            "card_2_bg": "#fffdea",
+            "card_2_text": "#373535",
+            "card_3_position": "center",
+            "card_3_heading": "Join the Black List",
+            "card_3_body": "Get member updates and special offers for your pack.",
+            "card_3_label": "Learn more",
+            "card_3_link": "",
+            "card_3_bg": "#f7f7f7",
+            "card_3_text": "#373535"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_afe1d1c_wNm7GY"
+      ],
+      "settings": {}
     }
   },
   "order": [
@@ -1735,12 +1672,10 @@
     "section_banner_image_Nkw8P4",
     "section_press_4zGcar",
     "section_image_with_text_z4NRbA",
-    "section_image_with_text_eQ7xYQ",
     "section_icons_row_X6ibNU",
     "section_banner_image_TYHW4c",
     "section_icons_row_JdwDkA",
     "section_icons_row_aUHT9H",
-    "comparison_table_xrQgpb",
     "section_text_APa7Ma",
     "section_grid_8xAd6m",
     "section_image_with_text_dTkAeH",
@@ -1754,6 +1689,8 @@
     "section_collection_U4HQDb",
     "438134f4-207c-4040-aeee-388c681ebe81",
     "907ac558-c8aa-4fa4-b971-dbce2de8219b",
-    "section_promotion_row_Gp3ghg"
+    "section_promotion_row_Gp3ghg",
+    "section_custom_html_R8qy73",
+    "17971122329f02e82d"
   ]
 }
