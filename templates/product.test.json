@@ -1199,6 +1199,9 @@
       "block_order": [
         "ai_gen_block_e6972f0_PkeNkU"
       ],
+      "custom_css": [
+        "th, td {border-left: 0 !important; border-right: 0 !important;}"
+      ],
       "settings": {}
     }
   },
