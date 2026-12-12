@@ -1112,6 +1112,14 @@
         "padding_top": 60,
         "padding_bottom": 60
       }
+    },
+    "17970986186500ef14": {
+      "type": "_blocks",
+      "settings": {}
+    },
+    "17970987540f5661f8": {
+      "type": "_blocks",
+      "settings": {}
     }
   },
   "order": [
@@ -1134,6 +1142,8 @@
     "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2",
     "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1",
     "section_tab_collections_KiNQ9B",
-    "section_columns_ic49ct"
+    "section_columns_ic49ct",
+    "17970986186500ef14",
+    "17970987540f5661f8"
   ]
 }
