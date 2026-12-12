@@ -288,6 +288,7 @@
         "text_block_R4kPGh": {
           "type": "text_block",
           "settings": {
+            "image": "shopify://shop_images/bolster_head_rest.png",
             "title": "Upgrade the Comfort.",
             "text": "<p>Add a pillow or bolster whenever you're ready.</p>",
             "button_text": "",
@@ -533,6 +534,7 @@
         "text_block_RwCrBC": {
           "type": "text_block",
           "settings": {
+            "image": "shopify://shop_images/washing_machine.png",
             "title": "Made to Be Washed.",
             "text": "<p>Removable, machine-washable covers engineered to withstand repeated washing.&nbsp;</p>",
             "button_text": "",
@@ -853,48 +855,51 @@
           "type": "image",
           "settings": {
             "width": "33.33",
+            "image": "shopify://shop_images/background_9ded7bdf-9340-4eff-ba3d-9ef403e8ea44.png",
             "overlay_opacity": 10,
             "text_position": "center",
             "subheading": "",
             "title": "Find Their Bed.",
             "text": "Choose from our complete beds to find the perfect combination of comfort, function, and style.",
             "button_1_text": "SHOP COMPLETE BEDS",
-            "button_1_link": "",
+            "button_1_link": "shopify://collections/waterproof-fused-core-beds",
             "button_2_text": "",
             "button_2_link": "",
-            "text_color": "text-light"
+            "text_color": "text-dark"
           }
         },
         "image_ickmQP": {
           "type": "image",
           "settings": {
             "width": "33.33",
+            "image": "shopify://shop_images/background_9ded7bdf-9340-4eff-ba3d-9ef403e8ea44.png",
             "overlay_opacity": 10,
             "text_position": "center",
             "subheading": "",
             "title": "Build Their Bed.",
             "text": "Start with our waterproof foundation and choose the components that make it uniquely theirs.",
             "button_1_text": "BUILD YOUR BED",
-            "button_1_link": "",
+            "button_1_link": "shopify://collections/core-dog-beds",
             "button_2_text": "",
             "button_2_link": "",
-            "text_color": "text-light"
+            "text_color": "text-dark"
           }
         },
         "image_KerNfB": {
           "type": "image",
           "settings": {
             "width": "33.33",
+            "image": "shopify://shop_images/background_9ded7bdf-9340-4eff-ba3d-9ef403e8ea44.png",
             "overlay_opacity": 10,
             "text_position": "center",
             "subheading": "",
             "title": "Already Own a Black Lab?",
             "text": "Refresh the look, upgrade the comfort, or replace only what you need. Keep the bed they love.",
             "button_1_text": "SHOP ADD-ONS",
-            "button_1_link": "",
+            "button_1_link": "shopify://collections/fused-core™-add-ons",
             "button_2_text": "",
             "button_2_link": "",
-            "text_color": "text-light"
+            "text_color": "text-dark"
           }
         }
       },
