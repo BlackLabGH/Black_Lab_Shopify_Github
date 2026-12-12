@@ -564,14 +564,12 @@
       "blocks": {
         "image_XHAyUn": {
           "type": "image",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/Utility_Waterproof_Bed_Labrador.png"
           }
         },
         "image_YyqKmw": {
           "type": "image",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/moisture_protection.png"
           }
@@ -709,16 +707,6 @@
         "padding_top": 0,
         "padding_bottom": 0,
         "bg_color": ""
-      }
-    },
-    "1683228471332ba1cf": {
-      "type": "apps",
-      "disabled": true,
-      "settings": {
-        "bg_color": "",
-        "width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
       }
     },
     "related": {
@@ -1125,7 +1113,6 @@
     "section_split_images_Lt7jaQ",
     "section_image_nG7jhj",
     "section_divider_JXpVGN",
-    "1683228471332ba1cf",
     "related",
     "section_image_with_text_Pwa73x",
     "7afb2145-a6e6-4329-a5cb-272756f38336",
