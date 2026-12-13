@@ -298,6 +298,38 @@
         "padding_bottom": 30
       }
     },
+    "section_image_with_text_eQ7xYQ": {
+      "type": "section-image-with-text",
+      "disabled": true,
+      "name": "Image with text",
+      "settings": {
+        "section_height": "four-fifty-height",
+        "layout": "inline",
+        "image_location": "left",
+        "image_width": "wide",
+        "image": "shopify://shop_images/dark_camo_living.png",
+        "subheading": "Seriously Waterproof.",
+        "title": "<p>Built to Last.</p>",
+        "heading_highlight_type": "circle",
+        "highlight_color": "#d43747",
+        "highlight_text_color": "#000000",
+        "heading_size": 110,
+        "content": "<p>Thoughtfully built with durable materials, a truly waterproof core, swappable covers and add-on features so the bed lasts a lifetime and grows with your dog.</p>",
+        "text_alignment": "left",
+        "button_text": "Shop All Dog Beds",
+        "button_link": "shopify://collections/dog-beds",
+        "button_color": "btn--black",
+        "button_style": "btn--text",
+        "button_size": "btn--small",
+        "video_link": "",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff",
+        "gradient": "",
+        "section_width": "wrapper",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
     "section_icons_row_X6ibNU": {
       "type": "section-icons-row",
       "blocks": {
@@ -379,9 +411,9 @@
             "text": "<p>The Last Dog Bed You'll Need to Buy.</p>",
             "hide_spacer_lines": false,
             "size": 110,
-            "heading_highlight_type": "italics",
+            "heading_highlight_type": "underline",
             "highlight_color": "#d43747",
-            "highlight_text_color": "#000"
+            "highlight_text_color": "#F7F7F7"
           }
         },
         "text_mEfJYj": {
@@ -427,125 +459,6 @@
         "mobile_layout": "layout-overlay",
         "text_color": "text-light"
       }
-    },
-    "section_icons_row_aUHT9H": {
-      "type": "section-icons-row",
-      "blocks": {
-        "text_kGeM49": {
-          "type": "text",
-          "settings": {
-            "icon_name": "none",
-            "title": "",
-            "text": "<p><strong>Adaptable</strong></p>"
-          }
-        },
-        "text_9gGyyV": {
-          "type": "text",
-          "settings": {
-            "icon_name": "none",
-            "title": "",
-            "text": "<p><strong>Changeable</strong></p>"
-          }
-        },
-        "text_3Y9PN3": {
-          "type": "text",
-          "settings": {
-            "icon_name": "none",
-            "title": "",
-            "text": "<p><strong>Upgradeable</strong></p>"
-          }
-        },
-        "text_egQ6Vg": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "icon_name": "truck",
-            "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
-            "title": "",
-            "text": "<p><strong>1 yr warranty</strong></p>"
-          }
-        }
-      },
-      "block_order": [
-        "text_kGeM49",
-        "text_9gGyyV",
-        "text_3Y9PN3",
-        "text_egQ6Vg"
-      ],
-      "disabled": true,
-      "custom_css": [
-        "@media (max-width: 767px) {.icons-row__slider.grid--mobile {flex-wrap: nowrap; } .icons-row__slider.grid--mobile .icons-row__item.grid__item {flex: 0 0 33.333%; width: 33.333%; min-width: 0; margin: 0; } .icons-row__text {white-space: nowrap; }}"
-      ],
-      "name": "Icons row",
-      "settings": {
-        "alignment": "inline-center",
-        "columns": 4,
-        "icons_width": 20,
-        "heading": "",
-        "subheading": "",
-        "enable_extra_spacing": false,
-        "bg_color": "#000000",
-        "text_color": "#ffffff",
-        "box_color": "#000000",
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--black",
-        "button_style": "btn--solid",
-        "button_size": "btn--small",
-        "enable_slider_mobile": false,
-        "padding_top": 20,
-        "padding_bottom": 20
-      }
-    },
-    "17971122329f02e82d": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_afe1d1c_wNm7GY": {
-          "type": "ai_gen_block_afe1d1c",
-          "settings": {
-            "section_heading": "Three Ways to Shop. Endless Possibilities.",
-            "section_subheading": "",
-            "heading_alignment": "left",
-            "width_mode": "full_padded",
-            "section_background": "#ffffff",
-            "padding_top": 20,
-            "padding_bottom": 20,
-            "desktop_height": 100,
-            "mobile_height": 100,
-            "card_gap": 16,
-            "card_padding": 20,
-            "mobile_layout": "grid",
-            "button_type": "outline",
-            "card_1_position": "center",
-            "card_1_heading": "Find Their Bed.",
-            "card_1_body": "Complete beds. Ready for life.",
-            "card_1_label": "",
-            "card_1_link": "shopify://collections/waterproof-fused-core-beds",
-            "card_1_bg": "#F5F3E9",
-            "card_1_text": "#373535",
-            "card_2_position": "center",
-            "card_2_heading": "Build Their Bed.",
-            "card_2_body": "Your choice of comfort and style.",
-            "card_2_label": "",
-            "card_2_link": "",
-            "card_2_bg": "#F5F3E9",
-            "card_2_text": "#373535",
-            "card_3_position": "center",
-            "card_3_heading": "Upgrade Their Bed.",
-            "card_3_body": "Refresh, replace, or accessorize.",
-            "card_3_label": "",
-            "card_3_link": "shopify://collections/fused-core™-add-ons",
-            "card_3_bg": "#F5F3E9",
-            "card_3_text": "#373535"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_afe1d1c_wNm7GY"
-      ],
-      "disabled": true,
-      "settings": {}
     },
     "section_icons_row_JdwDkA": {
       "type": "section-icons-row",
@@ -613,6 +526,164 @@
         "enable_slider_mobile": false,
         "padding_top": 10,
         "padding_bottom": 10
+      }
+    },
+    "section_icons_row_aUHT9H": {
+      "type": "section-icons-row",
+      "blocks": {
+        "text_kGeM49": {
+          "type": "text",
+          "settings": {
+            "icon_name": "none",
+            "title": "",
+            "text": "<p><strong>Adaptable</strong></p>"
+          }
+        },
+        "text_9gGyyV": {
+          "type": "text",
+          "settings": {
+            "icon_name": "none",
+            "title": "",
+            "text": "<p><strong>Changeable</strong></p>"
+          }
+        },
+        "text_3Y9PN3": {
+          "type": "text",
+          "settings": {
+            "icon_name": "none",
+            "title": "",
+            "text": "<p><strong>Upgradeable</strong></p>"
+          }
+        },
+        "text_egQ6Vg": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "icon_name": "truck",
+            "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
+            "title": "",
+            "text": "<p><strong>1 yr warranty</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_kGeM49",
+        "text_9gGyyV",
+        "text_3Y9PN3",
+        "text_egQ6Vg"
+      ],
+      "custom_css": [
+        "@media (max-width: 767px) {.icons-row__slider.grid--mobile {flex-wrap: nowrap; } .icons-row__slider.grid--mobile .icons-row__item.grid__item {flex: 0 0 33.333%; width: 33.333%; min-width: 0; margin: 0; } .icons-row__text {white-space: nowrap; }}"
+      ],
+      "name": "Icons row",
+      "settings": {
+        "alignment": "inline-center",
+        "columns": 4,
+        "icons_width": 20,
+        "heading": "",
+        "subheading": "",
+        "enable_extra_spacing": false,
+        "bg_color": "#000000",
+        "text_color": "#ffffff",
+        "box_color": "#000000",
+        "button_text": "",
+        "button_link": "",
+        "button_color": "btn--black",
+        "button_style": "btn--solid",
+        "button_size": "btn--small",
+        "enable_slider_mobile": false,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "comparison_table_xrQgpb": {
+      "type": "comparison-table",
+      "blocks": {
+        "comparison_table_row_nyWHmT": {
+          "type": "comparison-table-row",
+          "settings": {
+            "title": "100% Waterproof Fused Core™ Mattress",
+            "use_icons": true,
+            "brand_content": "",
+            "use_icons_other": true,
+            "other_content": ""
+          },
+          "blocks": {}
+        },
+        "comparison_table_row_WTLH8G": {
+          "type": "comparison-table-row",
+          "settings": {
+            "title": "StayFresh™ Anti-Odor Technology",
+            "use_icons": true,
+            "brand_content": "",
+            "use_icons_other": true,
+            "other_content": ""
+          },
+          "blocks": {}
+        },
+        "comparison_table_row_DJKQcx": {
+          "type": "comparison-table-row",
+          "settings": {
+            "title": "Non-Clumping Solid Orthopedic Foam",
+            "use_icons": true,
+            "brand_content": "",
+            "use_icons_other": true,
+            "other_content": ""
+          },
+          "blocks": {}
+        },
+        "comparison_table_row_FgUBfU": {
+          "type": "comparison-table-row",
+          "settings": {
+            "title": "Heat-Welded Liquid Proof Seams",
+            "use_icons": true,
+            "brand_content": "",
+            "use_icons_other": true,
+            "other_content": ""
+          },
+          "blocks": {}
+        },
+        "title": {
+          "type": "title",
+          "disabled": true,
+          "static": true,
+          "settings": {
+            "title": "The New Gold Standard in Dog Beds",
+            "level": "h2",
+            "mobile_font_size": 0,
+            "desktop_font_size": 0,
+            "text_align_mobile": "",
+            "text_align": ""
+          },
+          "blocks": {}
+        },
+        "richtext": {
+          "type": "richtext",
+          "static": true,
+          "settings": {
+            "text": "",
+            "text_color": "",
+            "style_mobile": "",
+            "style_desktop": "",
+            "text_align_mobile": "",
+            "text_align": ""
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "comparison_table_row_nyWHmT",
+        "comparison_table_row_WTLH8G",
+        "comparison_table_row_DJKQcx",
+        "comparison_table_row_FgUBfU"
+      ],
+      "disabled": true,
+      "name": "Comparison Table",
+      "settings": {
+        "heading": "",
+        "subtitle": "",
+        "blb_heading": "Black Lab Beds",
+        "other_heading": "Other Beds"
       }
     },
     "section_text_APa7Ma": {
@@ -1470,143 +1541,6 @@
         "padding_bottom": 30
       }
     },
-    "section_promotion_row_Gp3ghg": {
-      "type": "section-promotion-row",
-      "blocks": {
-        "column_tgpc8F": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/ChatGPT_Image_Jun_18_2026_08_19_41_AM.png",
-            "subheading": "",
-            "subheading_size": 75,
-            "heading": "<p>Why Black Lab?</p>",
-            "heading_highlight_type": "highlight-color",
-            "highlight_color": "#000000",
-            "highlight_text_color": "#000000",
-            "heading_size": 205,
-            "description": "Keep the bed. Change literally everything about it. Your dog keeps their favorite spot longer.",
-            "description_size": 80,
-            "disclaimer": "",
-            "disclaimer_size": 75,
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small",
-            "bg_color": "",
-            "gradient_background": "",
-            "text_color": "#ffffff",
-            "overlay_opacity": 55
-          }
-        },
-        "column_jtBxgj": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/moisture_protection.png",
-            "subheading": "",
-            "subheading_size": 75,
-            "heading": "<p>Adaptable</p>",
-            "heading_highlight_type": "underline",
-            "highlight_color": "#ffffff",
-            "highlight_text_color": "#ffffff",
-            "heading_size": 205,
-            "description": "Fully Water Proof. Use it Anywhere. ",
-            "description_size": 80,
-            "disclaimer": "",
-            "disclaimer_size": 75,
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small",
-            "bg_color": "",
-            "gradient_background": "",
-            "text_color": "#ffffff",
-            "overlay_opacity": 50
-          }
-        },
-        "column_3wm9Cy": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/swap_covers.png",
-            "subheading": "",
-            "subheading_size": 75,
-            "heading": "<p>Changable</p>",
-            "heading_highlight_type": "underline",
-            "highlight_color": "#ffffff",
-            "highlight_text_color": "#ffffff",
-            "heading_size": 205,
-            "description": "New Colors. New Feel. Same Bed.",
-            "description_size": 80,
-            "disclaimer": "",
-            "disclaimer_size": 75,
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small",
-            "bg_color": "",
-            "gradient_background": "",
-            "text_color": "#ffffff",
-            "overlay_opacity": 50
-          }
-        },
-        "column_DVKzya": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/download.gif",
-            "subheading": "",
-            "subheading_size": 75,
-            "heading": "<p>Upgradable</p>",
-            "heading_highlight_type": "underline",
-            "highlight_color": "#ffffff",
-            "highlight_text_color": "#ffffff",
-            "heading_size": 205,
-            "description": "Add What You Want. Whenever You Want.",
-            "description_size": 80,
-            "disclaimer": "",
-            "disclaimer_size": 75,
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small",
-            "bg_color": "",
-            "gradient_background": "",
-            "text_color": "#ffffff",
-            "overlay_opacity": 50
-          }
-        }
-      },
-      "block_order": [
-        "column_tgpc8F",
-        "column_jtBxgj",
-        "column_3wm9Cy",
-        "column_DVKzya"
-      ],
-      "disabled": true,
-      "name": "Promotion row",
-      "settings": {
-        "layout": "1",
-        "height": "400",
-        "bg_color": "",
-        "block_style": "default",
-        "enable_slider_mobile": true,
-        "width": "wrapper--full-padded",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
-    "section_custom_html_R8qy73": {
-      "type": "section-custom-html",
-      "name": "Custom code",
-      "settings": {
-        "custom_code": "",
-        "width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
     "907ac558-c8aa-4fa4-b971-dbce2de8219b": {
       "type": "section-custom-content",
       "blocks": {
@@ -1674,11 +1608,12 @@
     "section_banner_image_Nkw8P4",
     "section_press_4zGcar",
     "section_image_with_text_z4NRbA",
+    "section_image_with_text_eQ7xYQ",
     "section_icons_row_X6ibNU",
     "section_banner_image_TYHW4c",
-    "section_icons_row_aUHT9H",
-    "17971122329f02e82d",
     "section_icons_row_JdwDkA",
+    "section_icons_row_aUHT9H",
+    "comparison_table_xrQgpb",
     "section_text_APa7Ma",
     "section_grid_8xAd6m",
     "section_image_with_text_dTkAeH",
@@ -1691,8 +1626,6 @@
     "section_testimonials_NrzmqW",
     "section_collection_U4HQDb",
     "438134f4-207c-4040-aeee-388c681ebe81",
-    "section_promotion_row_Gp3ghg",
-    "section_custom_html_R8qy73",
     "907ac558-c8aa-4fa4-b971-dbce2de8219b"
   ]
 }
