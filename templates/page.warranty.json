@@ -103,6 +103,92 @@
         "padding_bottom": 60
       }
     },
+    "section_text_J4EQRc": {
+      "type": "section-text",
+      "blocks": {
+        "heading_RnU68U": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "text": "<h1>WARRANTY</h1>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000000"
+          }
+        },
+        "heading_3pPyPc": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Renew for Life™</h2>",
+            "size": 105,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000000"
+          }
+        },
+        "text_pDKYia": {
+          "type": "text",
+          "settings": {
+            "text": "<h4>What It Is</h4><p>Renew for Life™ is an exclusive BLACK LIST member benefit that provides Black Lab bed owners with 20% off eligible replacement components. Our goal is simple: replace only what you need, not the entire bed.</p><p></p>",
+            "size": 100
+          }
+        },
+        "text_xqqCA9": {
+          "type": "text",
+          "settings": {
+            "text": "<h4>How It Works</h4><ul><li>Membership in the BLACK LIST is free and required to participate.</li><li>Replacement savings become available 45 days after the original purchase of an eligible component, whether purchased individually or as part of a complete bed.</li><li>The 20% discount applies only to previously purchased component types and sizes.</li><li>Customers may choose a different available color when replacing a cover.</li><li>First-time component purchases, upgrades, and additional accessories are not eligible.</li><li>Original purchase history must be verified.</li><li>Savings cannot be combined with other discounts or promotional offers.</li></ul>",
+            "size": 100
+          }
+        },
+        "text_DyaVdA": {
+          "type": "text",
+          "settings": {
+            "text": "<h4>Additional Terms</h4><p>Renew for Life™ is an ownership benefit, not a warranty or lifetime replacement guarantee. All replacement components are subject to availability. Black Lab reserves the right to modify program terms.</p>",
+            "size": 100
+          }
+        },
+        "heading_hVUheX": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>Less waste. More value. Years of comfort.</strong></p>",
+            "size": 60,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000000"
+          }
+        },
+        "button_VCgBxY": {
+          "type": "button",
+          "settings": {
+            "button_text": "SUBMIT CLAIM",
+            "button_link": "https://blacklabbrands.loopreturns.com/#/",
+            "button_color": "btn--secondary",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "heading_RnU68U",
+        "heading_3pPyPc",
+        "text_pDKYia",
+        "text_xqqCA9",
+        "text_DyaVdA",
+        "heading_hVUheX",
+        "button_VCgBxY"
+      ],
+      "disabled": true,
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": true,
+        "text_color": "text-dark",
+        "width": "wrapper--narrow",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
     "section_text_UDwpTQ": {
       "type": "section-text",
       "blocks": {
@@ -251,6 +337,7 @@
   "order": [
     "main",
     "section_text_6JFxAa",
+    "section_text_J4EQRc",
     "section_text_UDwpTQ"
   ]
 }

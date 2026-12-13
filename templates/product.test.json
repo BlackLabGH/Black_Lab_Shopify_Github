@@ -105,7 +105,7 @@
             "icon_color": "",
             "icon_image": "shopify://shop_images/3_1f85c5d5-5f51-4275-97db-f7c7ed5ab175.png",
             "icon_width": 40,
-            "icon_text": "1yr Life-Proof Warranty",
+            "icon_text": "Renew for Life™",
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
@@ -231,8 +231,8 @@
       "settings": {
         "product_sticky_enable": true,
         "image_layout": "carousel",
-        "hide_product_thumbnails": true,
-        "image_width": "large",
+        "hide_product_thumbnails": false,
+        "image_width": "standard",
         "product_image_aspect_ratio": true,
         "enable_zoom": true,
         "enable_video_looping": false,
@@ -256,6 +256,21 @@
     "section_columns_qfnBpL": {
       "type": "section-columns",
       "blocks": {
+        "text_block_faWJzq": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/bolster_living.png",
+            "title": "Renew for Life™",
+            "text": "<p>Refresh the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
         "text_block_gHr3La": {
           "type": "text_block",
           "settings": {
@@ -330,30 +345,15 @@
             "video_link_popup": "",
             "video_link_color": "text-dark"
           }
-        },
-        "text_block_faWJzq": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/bolster_living.png",
-            "title": "Designed to Adapt.",
-            "text": "<p>Refresh the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
         }
       },
       "block_order": [
+        "text_block_faWJzq",
         "text_block_gHr3La",
         "text_block_8HaPAW",
         "text_block_UyCkxj",
         "text_block_Dm4LAt",
-        "text_block_E74qrr",
-        "text_block_faWJzq"
+        "text_block_E74qrr"
       ],
       "name": "Text columns with images",
       "settings": {
@@ -1138,18 +1138,18 @@
             "footnote_mobile": 14,
             "heading_font": "montserrat_n8",
             "body_font": "dm_sans_n4",
-            "section_bg": "#F3F3F3",
-            "table_bg": "#FFFFFF",
-            "heading_color": "#172B4D",
-            "label_color": "#172B4D",
-            "name_color": "#172B4D",
+            "section_bg": "#f3f3f3",
+            "table_bg": "#ffffff",
+            "heading_color": "#172b4d",
+            "label_color": "#172b4d",
+            "name_color": "#172b4d",
             "subtitle_color": "#555555",
             "description_color": "#333333",
             "body_color": "#333333",
             "footnote_color": "#555555",
-            "divider_color": "#D3D3D3",
+            "divider_color": "#d3d3d3",
             "rating_filled": "#123955",
-            "rating_empty": "#D9DDE3",
+            "rating_empty": "#d9dde3",
             "row_1_visible": true,
             "row_1_name": "Utility",
             "row_1_subtitle": "Fused Core™",
@@ -1199,6 +1199,7 @@
       "block_order": [
         "ai_gen_block_e6972f0_PkeNkU"
       ],
+      "disabled": true,
       "custom_css": [
         "th,td {border-left: 0 !important; border-right: 0 !important;}",
         "thead tr:first-child > *,tbody tr:first-child > * {border-top: 0 !important;}",
