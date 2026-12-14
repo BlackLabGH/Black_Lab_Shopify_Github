@@ -1,6 +1,141 @@
+{% doc %}
+  @prompt
+    Create a new editable three-card grid section that matches this theme's existing typography and button styling. Include exactly 3 cards, displayed in a row on desktop and responsively stacked on small screens. Each card must have independently editable heading, subheading, rich-text body, CTA button label and destination URL, and background color. Allow blank content to be hidden cleanly. Provide adjustable card-height controls with a minimum of 100px, a sensible maximum of 1000px and 10px increments; include independent desktop and mobile height settings. Use the selected height as a minimum so rich text and buttons never get clipped. Add a section heading above the cards with editable text, font-size slider, color picker and left/center/right alignment selector. Add optional footer text below the cards with editable content, font-size slider, color picker and independent left/center/right alignment selector. Section heading and footer can be left blank. Add a section-width selector with Full width, Full width with padding, and Narrow options. Full width has no horizontal outer padding; Full width with padding uses an adjustable horizontal-padding slider from 0px to 120px, with responsive padding that avoids mobile overflow; Narrow uses a centered constrained content width. Include editable card spacing and internal padding. Keep all controls connected to the rendered output and clearly labeled. Do not modify existing sections or global theme settings., Add a subheading the the section header and footer. add adjustment for the section padding top and bottom. Allow for button types solid, outline or underline. Allow for cards be stacked, grid, or slider on mobile. , If the cta button isn't used on each card, allow the entire card to be clickable
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-three-cards-{{ ai_gen_id }} { display: block; width: {{ block.settings.desktop_width_percent }}%; max-width: 100%; margin-inline: auto; padding-block: {{ block.settings.section_padding_top }}px {{ block.settings.section_padding_bottom }}px; color: {{ block.settings.text_color }}; font-family: {{ settings.type_base_font.family }}, {{ settings.type_base_font.fallback_families }}; }
+  .ai-three-cards-{{ ai_gen_id }}, .ai-three-cards-{{ ai_gen_id }} * { box-sizing: border-box; }
+  .ai-three-cards-{{ ai_gen_id }}__inner { width: 100%; }
+  .ai-three-cards-{{ ai_gen_id }}--full .ai-three-cards-{{ ai_gen_id }}__inner { padding-inline: 0; }
+  .ai-three-cards-{{ ai_gen_id }}--padded .ai-three-cards-{{ ai_gen_id }}__inner { padding-inline: min({{ block.settings.outer_padding }}px, 5vw); }
+  .ai-three-cards-{{ ai_gen_id }}--narrow .ai-three-cards-{{ ai_gen_id }}__inner { max-width: 1200px; margin-inline: auto; padding-inline: 24px; }
+  .ai-three-cards-{{ ai_gen_id }}__heading { margin: 0 0 10px; color: {{ block.settings.section_heading_color }}; font-family: {{ settings.type_heading_font.family }}, {{ settings.type_heading_font.fallback_families }}; font-size: {{ block.settings.section_heading_size }}px; line-height: 1.2; text-align: {{ block.settings.heading_alignment }}; }
+  .ai-three-cards-{{ ai_gen_id }}__section-subheading { margin: 0 0 24px; color: {{ block.settings.section_subheading_color }}; font-family: {{ settings.type_subheadings_font.family }}, {{ settings.type_subheadings_font.fallback_families }}; font-size: 15px; line-height: 1.5; text-align: {{ block.settings.heading_alignment }}; }
+  .ai-three-cards-{{ ai_gen_id }}__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: {{ block.settings.card_spacing }}px; }
+  .ai-three-cards-{{ ai_gen_id }}__card { min-width: 0; min-height: {{ block.settings.desktop_card_height }}px; padding: {{ block.settings.card_padding }}px; background: var(--card-background); display: flex; flex-direction: column; align-items: flex-start; color: {{ block.settings.text_color }}; border-radius: {% if settings.show_rounded_corners %}12px{% else %}0{% endif %}; }
+  .ai-three-cards-{{ ai_gen_id }}__card-link { color: inherit; text-decoration: none; }
+  .ai-three-cards-{{ ai_gen_id }}__card-link:focus-visible { outline: 2px solid {{ settings.color_accent }}; outline-offset: 4px; }
+  .ai-three-cards-{{ ai_gen_id }}__card-heading { margin: 0 0 8px; color: {{ block.settings.text_color }}; font-family: {{ settings.type_heading_font.family }}, {{ settings.type_heading_font.fallback_families }}; font-size: 22px; line-height: 1.25; }
+  .ai-three-cards-{{ ai_gen_id }}__subheading { margin: 0 0 12px; font-family: {{ settings.type_subheadings_font.family }}, {{ settings.type_subheadings_font.fallback_families }}; font-size: 14px; line-height: 1.4; font-weight: 600; }
+  .ai-three-cards-{{ ai_gen_id }}__body { font-size: 16px; line-height: 1.55; }
+  .ai-three-cards-{{ ai_gen_id }}__body p { margin: 0 0 12px; }
+  .ai-three-cards-{{ ai_gen_id }}__body p:last-child { margin-bottom: 0; }
+  .ai-three-cards-{{ ai_gen_id }}__cta { display: inline-flex; align-items: center; justify-content: center; margin-top: auto; padding: 12px 22px; background: {{ settings.primary_buttons_color }}; color: #ffffff; border: 1px solid {{ settings.primary_buttons_color }}; border-radius: {% if settings.button_style == 'pill' %}999px{% elsif settings.button_style == 'rounded' %}8px{% else %}0{% endif %}; font-family: {{ settings.type_heading_font.family }}, {{ settings.type_heading_font.fallback_families }}; font-size: 13px; font-weight: 700; letter-spacing: {{ settings.button_letter_spacing | divided_by: 100.0 }}em; text-transform: {% if settings.button_caps %}uppercase{% else %}none{% endif %}; text-decoration: none; text-align: center; line-height: 1.2; }
+  .ai-three-cards-{{ ai_gen_id }}__cta--outline { background: transparent; color: {{ settings.primary_buttons_color }}; }
+  .ai-three-cards-{{ ai_gen_id }}__cta--underline { background: transparent; color: {{ settings.primary_buttons_color }}; border: 0; border-radius: 0; padding: 8px 0; text-decoration: underline; text-underline-offset: 4px; }
+  .ai-three-cards-{{ ai_gen_id }}__cta:hover { filter: brightness(0.85); }
+  .ai-three-cards-{{ ai_gen_id }}__cta:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  .ai-three-cards-{{ ai_gen_id }}__footer { margin-top: 20px; color: {{ block.settings.footer_color }}; font-size: {{ block.settings.footer_size }}px; line-height: 1.5; text-align: {{ block.settings.footer_alignment }}; }
+  .ai-three-cards-{{ ai_gen_id }}__footer p { margin: 0; }
+  .ai-three-cards-{{ ai_gen_id }}__footer-subheading { margin-top: 8px; color: {{ block.settings.footer_subheading_color }}; font-family: {{ settings.type_subheadings_font.family }}, {{ settings.type_subheadings_font.fallback_families }}; font-size: 14px; line-height: 1.5; }
+  .ai-three-cards-{{ ai_gen_id }}__footer-subheading p { margin: 0; }
+  @media screen and (max-width: 749px) {
+    .ai-three-cards-{{ ai_gen_id }}--padded .ai-three-cards-{{ ai_gen_id }}__inner { padding-inline: min({{ block.settings.outer_padding }}px, 5vw); }
+    .ai-three-cards-{{ ai_gen_id }}--narrow .ai-three-cards-{{ ai_gen_id }}__inner { padding-inline: 16px; }
+    .ai-three-cards-{{ ai_gen_id }}__grid--stacked { grid-template-columns: 1fr; }
+    .ai-three-cards-{{ ai_gen_id }}__grid--grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ai-three-cards-{{ ai_gen_id }}__grid--slider { display: grid; grid-auto-columns: minmax(82%, 1fr); grid-auto-flow: column; grid-template-columns: none; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding-bottom: 8px; }
+    .ai-three-cards-{{ ai_gen_id }}__grid--slider .ai-three-cards-{{ ai_gen_id }}__card { scroll-snap-align: start; }
+    .ai-three-cards-{{ ai_gen_id }}__card { min-height: {{ block.settings.mobile_card_height }}px; }
+    .ai-three-cards-{{ ai_gen_id }}__heading { font-size: min({{ block.settings.section_heading_size }}px, 8vw); }
+  }
+{% endstyle %}
+
+<div class="ai-three-cards-{{ ai_gen_id }} ai-three-cards-{{ ai_gen_id }}--{{ block.settings.section_width }}" {{ block.shopify_attributes }}>
+  <div class="ai-three-cards-{{ ai_gen_id }}__inner">
+    {% if block.settings.section_heading != blank %}<h2 class="ai-three-cards-{{ ai_gen_id }}__heading">{{ block.settings.section_heading | escape }}</h2>{% endif %}
+    {% if block.settings.section_subheading != blank %}<p class="ai-three-cards-{{ ai_gen_id }}__section-subheading">{{ block.settings.section_subheading | escape }}</p>{% endif %}
+    <div class="ai-three-cards-{{ ai_gen_id }}__grid ai-three-cards-{{ ai_gen_id }}__grid--{{ block.settings.mobile_layout }}">
+      {% for i in (1..3) %}
+        {% liquid
+          assign heading_key = 'card_' | append: i | append: '_heading'
+          assign subheading_key = 'card_' | append: i | append: '_subheading'
+          assign body_key = 'card_' | append: i | append: '_body'
+          assign label_key = 'card_' | append: i | append: '_button_label'
+          assign url_key = 'card_' | append: i | append: '_button_url'
+          assign color_key = 'card_' | append: i | append: '_background'
+          assign card_heading = block.settings[heading_key]
+          assign card_subheading = block.settings[subheading_key]
+          assign card_body = block.settings[body_key]
+          assign button_label = block.settings[label_key]
+          assign button_url = block.settings[url_key]
+          assign card_color = block.settings[color_key]
+        %}
+        {% if button_label == blank and button_url != blank %}<a class="ai-three-cards-{{ ai_gen_id }}__card ai-three-cards-{{ ai_gen_id }}__card-link" style="--card-background: {{ card_color }};" href="{{ button_url }}" aria-label="{{ card_heading | default: card_subheading | default: 'View details' | escape }}">{% else %}<article class="ai-three-cards-{{ ai_gen_id }}__card" style="--card-background: {{ card_color }};">{% endif %}
+          {% if card_heading != blank %}<h3 class="ai-three-cards-{{ ai_gen_id }}__card-heading">{{ card_heading | escape }}</h3>{% endif %}
+          {% if card_subheading != blank %}<p class="ai-three-cards-{{ ai_gen_id }}__subheading">{{ card_subheading | escape }}</p>{% endif %}
+          {% if card_body != blank %}<div class="ai-three-cards-{{ ai_gen_id }}__body">{{ card_body }}</div>{% endif %}
+          {% if button_label != blank and button_url != blank %}
+            {% assign button_class = 'ai-three-cards-' | append: ai_gen_id | append: '__cta' %}
+            {% if block.settings.button_type == 'outline' %}{% assign button_class = button_class | append: ' ai-three-cards-' | append: ai_gen_id | append: '__cta--outline' %}{% elsif block.settings.button_type == 'underline' %}{% assign button_class = button_class | append: ' ai-three-cards-' | append: ai_gen_id | append: '__cta--underline' %}{% endif %}
+            <a class="{{ button_class }}" href="{{ button_url }}">{{ button_label | escape }}</a>
+          {% endif %}
+        {% if button_label == blank and button_url != blank %}</a>{% else %}</article>{% endif %}
+      {% endfor %}
+    </div>
+    {% if block.settings.footer_text != blank %}<div class="ai-three-cards-{{ ai_gen_id }}__footer">{{ block.settings.footer_text }}</div>{% endif %}
+    {% if block.settings.footer_subheading != blank %}<div class="ai-three-cards-{{ ai_gen_id }}__footer-subheading" style="text-align: {{ block.settings.footer_alignment }};">{{ block.settings.footer_subheading }}</div>{% endif %}
+  </div>
+</div>
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Three-card grid",
+  "tag": null,
+  "class": "three-card-grid-block",
+  "settings": [
+    { "type": "header", "content": "Section heading" },
+    { "type": "text", "id": "section_heading", "label": "Heading" },
+    { "type": "text", "id": "section_subheading", "label": "Subheading" },
+    { "type": "range", "id": "section_heading_size", "label": "Font size", "min": 16, "max": 64, "step": 2, "unit": "px", "default": 32 },
+    { "type": "color", "id": "section_heading_color", "label": "Color", "default": "#373535" },
+    { "type": "color", "id": "section_subheading_color", "label": "Subheading color", "default": "#373535" },
+    { "type": "select", "id": "heading_alignment", "label": "Alignment", "options": [{ "value": "left", "label": "Left" }, { "value": "center", "label": "Center" }, { "value": "right", "label": "Right" }], "default": "left" },
+    { "type": "header", "content": "Section spacing" },
+    { "type": "range", "id": "section_padding_top", "label": "Top padding", "min": 0, "max": 120, "step": 10, "unit": "px", "default": 40 },
+    { "type": "range", "id": "section_padding_bottom", "label": "Bottom padding", "min": 0, "max": 120, "step": 10, "unit": "px", "default": 40 },
+    { "type": "header", "content": "Layout" },
+    { "type": "select", "id": "section_width", "label": "Section width", "options": [{ "value": "full", "label": "Full width" }, { "value": "padded", "label": "Full width with padding" }, { "value": "narrow", "label": "Narrow" }], "default": "full" },
+    { "type": "range", "id": "desktop_width_percent", "label": "Desktop width", "min": 50, "max": 100, "step": 5, "unit": "%", "default": 100 },
+    { "type": "range", "id": "outer_padding", "label": "Horizontal padding", "min": 0, "max": 120, "step": 10, "unit": "px", "default": 30 },
+    { "type": "range", "id": "card_spacing", "label": "Card spacing", "min": 0, "max": 60, "step": 5, "unit": "px", "default": 20 },
+    { "type": "range", "id": "card_padding", "label": "Card internal padding", "min": 0, "max": 80, "step": 5, "unit": "px", "default": 30 },
+    { "type": "range", "id": "desktop_card_height", "label": "Desktop card minimum height", "min": 100, "max": 1000, "step": 10, "unit": "px", "default": 300 },
+    { "type": "range", "id": "mobile_card_height", "label": "Mobile card minimum height", "min": 100, "max": 1000, "step": 10, "unit": "px", "default": 250 },
+    { "type": "select", "id": "mobile_layout", "label": "Mobile card layout", "options": [{ "value": "stacked", "label": "Stacked" }, { "value": "grid", "label": "Grid" }, { "value": "slider", "label": "Slider" }], "default": "stacked" },
+    { "type": "select", "id": "button_type", "label": "Button type", "options": [{ "value": "solid", "label": "Solid" }, { "value": "outline", "label": "Outline" }, { "value": "underline", "label": "Underline" }], "default": "solid" },
+    { "type": "color", "id": "text_color", "label": "Card text color", "default": "#373535" },
+    { "type": "header", "content": "Card 1" },
+    { "type": "text", "id": "card_1_heading", "label": "Heading" },
+    { "type": "text", "id": "card_1_subheading", "label": "Subheading" },
+    { "type": "richtext", "id": "card_1_body", "label": "Body" },
+    { "type": "text", "id": "card_1_button_label", "label": "Button label" },
+    { "type": "url", "id": "card_1_button_url", "label": "Button destination" },
+    { "type": "color", "id": "card_1_background", "label": "Background", "default": "#f7f7f7" },
+    { "type": "header", "content": "Card 2" },
+    { "type": "text", "id": "card_2_heading", "label": "Heading" },
+    { "type": "text", "id": "card_2_subheading", "label": "Subheading" },
+    { "type": "richtext", "id": "card_2_body", "label": "Body" },
+    { "type": "text", "id": "card_2_button_label", "label": "Button label" },
+    { "type": "url", "id": "card_2_button_url", "label": "Button destination" },
+    { "type": "color", "id": "card_2_background", "label": "Background", "default": "#f7f7f7" },
+    { "type": "header", "content": "Card 3" },
+    { "type": "text", "id": "card_3_heading", "label": "Heading" },
+    { "type": "text", "id": "card_3_subheading", "label": "Subheading" },
+    { "type": "richtext", "id": "card_3_body", "label": "Body" },
+    { "type": "text", "id": "card_3_button_label", "label": "Button label" },
+    { "type": "url", "id": "card_3_button_url", "label": "Button destination" },
+    { "type": "color", "id": "card_3_background", "label": "Background", "default": "#f7f7f7" },
+    { "type": "header", "content": "Footer" },
+    { "type": "richtext", "id": "footer_text", "label": "Footer text" },
+    { "type": "richtext", "id": "footer_subheading", "label": "Subheading" },
+    { "type": "range", "id": "footer_size", "label": "Font size", "min": 10, "max": 32, "step": 1, "unit": "px", "default": 14 },
+    { "type": "color", "id": "footer_color", "label": "Color", "default": "#373535" },
+    { "type": "color", "id": "footer_subheading_color", "label": "Subheading color", "default": "#373535" },
+    { "type": "select", "id": "footer_alignment", "label": "Alignment", "options": [{ "value": "left", "label": "Left" }, { "value": "center", "label": "Center" }, { "value": "right", "label": "Right" }], "default": "left" }
+  ],
+  "presets": [{ "name": "Three-card grid" }]
+}
 {% endschema %}
