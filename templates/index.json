@@ -687,6 +687,64 @@
         "other_heading": "Other Beds"
       }
     },
+    "17972644079e9e3afd": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_e52c5e7_xNtcAd": {
+          "type": "ai_gen_block_e52c5e7",
+          "settings": {
+            "section_heading": "Three Ways to Shop.",
+            "section_subheading": "Endless Possibilities.",
+            "section_heading_size": 32,
+            "section_heading_color": "#373535",
+            "section_subheading_color": "#373535",
+            "heading_alignment": "left",
+            "section_padding_top": 40,
+            "section_padding_bottom": 40,
+            "section_width": "padded",
+            "desktop_width_percent": 100,
+            "outer_padding": 30,
+            "card_spacing": 20,
+            "card_padding": 30,
+            "desktop_card_height": 100,
+            "mobile_card_height": 100,
+            "mobile_layout": "stacked",
+            "button_type": "solid",
+            "text_color": "#373535",
+            "card_1_heading": "Find Their Bed.",
+            "card_1_subheading": "",
+            "card_1_body": "<p>Complete beds. Ready for life.</p>",
+            "card_1_button_label": "SHOP COMPLETE BEDS",
+            "card_1_button_url": "",
+            "card_1_background": "#f7f7f7",
+            "card_2_heading": "Build Their Bed.",
+            "card_2_subheading": "",
+            "card_2_body": "<p>Your choice of comfort and style.</p>",
+            "card_2_button_label": "BUILD YOUR BED",
+            "card_2_button_url": "",
+            "card_2_background": "#f7f7f7",
+            "card_3_heading": "Upgrade Their Bed.",
+            "card_3_subheading": "",
+            "card_3_body": "<p>Refresh, replace, or accessorize.</p>",
+            "card_3_button_label": "SHOP ADD-ONS",
+            "card_3_button_url": "",
+            "card_3_background": "#f7f7f7",
+            "footer_text": "<h4>Renew for Life™</h4>",
+            "footer_subheading": "<p>As part of our BLACK LIST member benefits, Black Lab bed owners receive 20% off replacement components. Replace only what you need, extend the life of your bed, and keep their favorite spot.</p>",
+            "footer_size": 12,
+            "footer_color": "#373535",
+            "footer_subheading_color": "#373535",
+            "footer_alignment": "left"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_e52c5e7_xNtcAd"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
     "section_text_APa7Ma": {
       "type": "section-text",
       "blocks": {
@@ -1601,64 +1659,6 @@
         "padding_top": 10,
         "padding_bottom": 0
       }
-    },
-    "17972644079e9e3afd": {
-      "type": "_blocks",
-      "blocks": {
-        "ai_gen_block_e52c5e7_xNtcAd": {
-          "type": "ai_gen_block_e52c5e7",
-          "settings": {
-            "section_heading": "",
-            "section_subheading": "",
-            "section_heading_size": 32,
-            "section_heading_color": "#373535",
-            "section_subheading_color": "#373535",
-            "heading_alignment": "left",
-            "section_padding_top": 40,
-            "section_padding_bottom": 40,
-            "section_width": "padded",
-            "desktop_width_percent": 100,
-            "outer_padding": 30,
-            "card_spacing": 20,
-            "card_padding": 30,
-            "desktop_card_height": 100,
-            "mobile_card_height": 100,
-            "mobile_layout": "slider",
-            "button_type": "solid",
-            "text_color": "#373535",
-            "card_1_heading": "",
-            "card_1_subheading": "",
-            "card_1_body": "",
-            "card_1_button_label": "",
-            "card_1_button_url": "",
-            "card_1_background": "#f7f7f7",
-            "card_2_heading": "",
-            "card_2_subheading": "",
-            "card_2_body": "",
-            "card_2_button_label": "",
-            "card_2_button_url": "",
-            "card_2_background": "#f7f7f7",
-            "card_3_heading": "",
-            "card_3_subheading": "",
-            "card_3_body": "",
-            "card_3_button_label": "",
-            "card_3_button_url": "",
-            "card_3_background": "#f7f7f7",
-            "footer_text": "",
-            "footer_subheading": "",
-            "footer_size": 14,
-            "footer_color": "#373535",
-            "footer_subheading_color": "#373535",
-            "footer_alignment": "left"
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "ai_gen_block_e52c5e7_xNtcAd"
-      ],
-      "disabled": true,
-      "settings": {}
     }
   },
   "order": [
@@ -1673,6 +1673,7 @@
     "section_icons_row_JdwDkA",
     "section_icons_row_aUHT9H",
     "comparison_table_xrQgpb",
+    "17972644079e9e3afd",
     "section_text_APa7Ma",
     "section_grid_8xAd6m",
     "section_image_with_text_dTkAeH",
@@ -1685,7 +1686,6 @@
     "section_testimonials_NrzmqW",
     "section_collection_U4HQDb",
     "438134f4-207c-4040-aeee-388c681ebe81",
-    "907ac558-c8aa-4fa4-b971-dbce2de8219b",
-    "17972644079e9e3afd"
+    "907ac558-c8aa-4fa4-b971-dbce2de8219b"
   ]
 }
