@@ -970,7 +970,7 @@
           "type": "text",
           "settings": {
             "title": "Are your beds crate-friendly?",
-            "text": "<p>Yes, all our beds are designed to fit into most standard size metal folding crates. Our 36” beds fit 36” crates, our 42” beds fit 42” crates, and our 48” beds fit 48” crates.</p>"
+            "text": "<p>Yes, all our beds are designed to fit into most standard size metal folding crates. Our 36” beds fit 36” crates and our 48” beds fit 48” crates.</p>"
           }
         },
         "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-2": {
