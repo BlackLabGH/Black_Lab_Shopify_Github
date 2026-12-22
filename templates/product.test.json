@@ -275,7 +275,7 @@
           "type": "divider",
           "settings": {
             "show_line": true,
-            "padding_bottom": 20
+            "padding_bottom": 10
           }
         },
         "product_accordion_MiCpdr": {
@@ -292,7 +292,7 @@
           "type": "divider",
           "settings": {
             "show_line": true,
-            "padding_bottom": 20
+            "padding_bottom": 10
           }
         },
         "product_accordion_KrGpbA": {
@@ -309,7 +309,7 @@
           "type": "divider",
           "settings": {
             "show_line": true,
-            "padding_bottom": 20
+            "padding_bottom": 10
           }
         },
         "custom_code_xg64nF": {
