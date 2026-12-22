@@ -158,7 +158,6 @@
         "text_AYUygW",
         "button_WMTCGf"
       ],
-      "disabled": true,
       "settings": {
         "show_spacer_lines": true,
         "text_position": "left",
@@ -241,6 +240,7 @@
         },
         "button_7Vqjtt": {
           "type": "button",
+          "disabled": true,
           "settings": {
             "button_text": "SUBMIT A CLAIM",
             "button_link": "",
@@ -261,7 +261,6 @@
         "text_KpRGFV",
         "button_7Vqjtt"
       ],
-      "disabled": true,
       "settings": {
         "show_spacer_lines": true,
         "text_position": "left",
