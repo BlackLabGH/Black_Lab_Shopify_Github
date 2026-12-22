@@ -84,7 +84,7 @@
             "icon_image": "shopify://shop_images/1_6699fa8f-f71f-4265-83d7-2723d1c5e549.png",
             "icon_width": 30,
             "icon_text": "Ships Free I BLACK LIST members",
-            "text_size": 65,
+            "text_size": 70,
             "width": "half",
             "text_alignment": "left",
             "bg_color": "#F4F4F4",
@@ -144,7 +144,7 @@
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
             "icon_text": "Water Proof  Foam Mattress",
-            "text_size": 100,
+            "text_size": 90,
             "width": "full",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
@@ -159,7 +159,7 @@
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
             "icon_text": "Fresher Between Washes",
-            "text_size": 100,
+            "text_size": 90,
             "width": "full",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
@@ -174,7 +174,7 @@
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
             "icon_text": "Made to be Washed",
-            "text_size": 100,
+            "text_size": 90,
             "width": "full",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
@@ -189,7 +189,7 @@
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
             "icon_text": "Comfort that Lasts",
-            "text_size": 100,
+            "text_size": 90,
             "width": "full",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
@@ -200,29 +200,50 @@
           "type": "product_accordion",
           "settings": {
             "accordion_heading": "Description",
-            "heading_style": "font-heading",
+            "heading_style": "font-body",
             "accordion_text": "<p>Give your dog the ultimate comfort and support with the <strong>DEN Round Tough Dog Bed</strong>. Featuring an orthopedic foam mattress with a quilted liner for plush, soft support, it ensures your pup has a cozy place to rest. The bolstered sides offer added support for your dog's head and spine, while the bed’s water- and scratch-resistant StayFresh™ fabric helps keep it clean and fresh between washes. With a removable, machine-washable cover, maintenance is easy, and the non-skid bottom ensures the bed stays in place, even with active sleepers.</p>",
             "accordion_page": "",
             "padding_bottom": 20
+          }
+        },
+        "divider_9UTNpg": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 0
           }
         },
         "product_accordion_iybpaG": {
           "type": "product_accordion",
           "settings": {
             "accordion_heading": "Description",
-            "heading_style": "font-heading",
+            "heading_style": "font-body",
             "accordion_text": "<p>Give your dog the ultimate comfort and support with the <strong>DEN Round Tough Dog Bed</strong>. Featuring an orthopedic foam mattress with a quilted liner for plush, soft support, it ensures your pup has a cozy place to rest. The bolstered sides offer added support for your dog's head and spine, while the bed’s water- and scratch-resistant StayFresh™ fabric helps keep it clean and fresh between washes. With a removable, machine-washable cover, maintenance is easy, and the non-skid bottom ensures the bed stays in place, even with active sleepers.</p>",
             "accordion_page": "",
             "padding_bottom": 20
+          }
+        },
+        "divider_gmRc9m": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 0
           }
         },
         "product_accordion_EHMBKg": {
           "type": "product_accordion",
           "settings": {
             "accordion_heading": "Description",
-            "heading_style": "font-heading",
+            "heading_style": "font-body",
             "accordion_text": "<p>Give your dog the ultimate comfort and support with the <strong>DEN Round Tough Dog Bed</strong>. Featuring an orthopedic foam mattress with a quilted liner for plush, soft support, it ensures your pup has a cozy place to rest. The bolstered sides offer added support for your dog's head and spine, while the bed’s water- and scratch-resistant StayFresh™ fabric helps keep it clean and fresh between washes. With a removable, machine-washable cover, maintenance is easy, and the non-skid bottom ensures the bed stays in place, even with active sleepers.</p>",
             "accordion_page": "",
+            "padding_bottom": 20
+          }
+        },
+        "divider_AzPLM6": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
             "padding_bottom": 20
           }
         },
@@ -290,8 +311,11 @@
         "icon_rHMpCr",
         "icon_CX3t7K",
         "product_accordion_6j4Enb",
+        "divider_9UTNpg",
         "product_accordion_iybpaG",
+        "divider_gmRc9m",
         "product_accordion_EHMBKg",
+        "divider_AzPLM6",
         "36e9da1b-5922-4ee3-83f3-d867cd6f0ada",
         "32a6299f-bf6b-46ad-aaf9-942465ef054c",
         "00ed2897-4063-4deb-a02a-e43f9c36f1f8",
