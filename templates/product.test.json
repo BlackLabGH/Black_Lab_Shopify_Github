@@ -45,7 +45,7 @@
             "show_payment_button": false,
             "show_stock_message": false,
             "enable_subscriptions_selectors": false,
-            "padding_bottom": 4
+            "padding_bottom": 10
           }
         },
         "upsell": {
@@ -73,7 +73,7 @@
           "type": "text",
           "settings": {
             "title": "<h5><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Our Commitment to You</strong></a></h5>",
-            "text_alignment": "left",
+            "text_alignment": "center",
             "padding_bottom": 10
           }
         },
@@ -81,14 +81,14 @@
           "type": "icon",
           "settings": {
             "icon_name": "truck",
-            "icon_color": "#FAFAFA",
+            "icon_color": "#fafafa",
             "icon_image": "shopify://shop_images/shipping_G.png",
             "icon_width": 30,
             "icon_text": "Free Member Shipping*",
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
-            "bg_color": "#F4F4F4",
+            "bg_color": "#f4f4f4",
             "padding_bottom": 0
           }
         },
@@ -96,14 +96,14 @@
           "type": "icon",
           "settings": {
             "icon_name": "check",
-            "icon_color": "#FAFAFA",
+            "icon_color": "#fafafa",
             "icon_image": "shopify://shop_images/30_day.png",
             "icon_width": 30,
             "icon_text": "30-Day Returns*",
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
-            "bg_color": "#F4F4F4",
+            "bg_color": "#f4f4f4",
             "padding_bottom": 0
           }
         },
@@ -118,7 +118,7 @@
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
-            "bg_color": "#F4F4F4",
+            "bg_color": "#f4f4f4",
             "padding_bottom": 10
           }
         },
@@ -133,7 +133,7 @@
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
-            "bg_color": "#F4F4F4",
+            "bg_color": "#f4f4f4",
             "padding_bottom": 10
           }
         },
@@ -141,7 +141,7 @@
           "type": "text",
           "settings": {
             "title": "<h6>*Shipping and returns terms apply.</h6>",
-            "text_alignment": "left",
+            "text_alignment": "center",
             "padding_bottom": 10
           }
         },
@@ -149,7 +149,7 @@
           "type": "divider",
           "settings": {
             "show_line": true,
-            "padding_bottom": 0
+            "padding_bottom": 10
           }
         },
         "icon_CRwqci": {
@@ -163,7 +163,7 @@
             "text_size": 80,
             "width": "half",
             "text_alignment": "left",
-            "bg_color": "#FFFFFF",
+            "bg_color": "#ffffff",
             "padding_bottom": 0
           }
         },
@@ -178,7 +178,7 @@
             "text_size": 80,
             "width": "half",
             "text_alignment": "left",
-            "bg_color": "#FFFFFF",
+            "bg_color": "#ffffff",
             "padding_bottom": 0
           }
         },
@@ -193,7 +193,7 @@
             "text_size": 80,
             "width": "half",
             "text_alignment": "left",
-            "bg_color": "#FFFFFF",
+            "bg_color": "#ffffff",
             "padding_bottom": 0
           }
         },
@@ -208,7 +208,7 @@
             "text_size": 80,
             "width": "half",
             "text_alignment": "left",
-            "bg_color": "#FFFFFF",
+            "bg_color": "#ffffff",
             "padding_bottom": 0
           }
         },
@@ -223,7 +223,7 @@
             "text_size": 80,
             "width": "full",
             "text_alignment": "left",
-            "bg_color": "#FFFFFF",
+            "bg_color": "#ffffff",
             "padding_bottom": 10
           }
         },
