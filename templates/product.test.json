@@ -73,7 +73,7 @@
           "settings": {
             "title": "<h5><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Our Commitment to You</strong></a></h5>",
             "text_alignment": "left",
-            "padding_bottom": 0
+            "padding_bottom": 10
           }
         },
         "icon_qLigMq": {
@@ -118,7 +118,7 @@
             "width": "half",
             "text_alignment": "left",
             "bg_color": "#F4F4F4",
-            "padding_bottom": 0
+            "padding_bottom": 10
           }
         },
         "icon_EpxdGc": {
@@ -133,7 +133,7 @@
             "width": "half",
             "text_alignment": "left",
             "bg_color": "#F4F4F4",
-            "padding_bottom": 0
+            "padding_bottom": 10
           }
         },
         "icon_CRwqci": {
