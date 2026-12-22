@@ -1,6 +1,188 @@
+{% doc %}
+  @prompt
+    Create a compact editable testimonial slider block for the product information section on product pages. Match this reference layout: a clean white background, five small muted-gold stars at the upper left of the review content, bold reviewer name immediately next to the stars on the same row, and left-aligned rich-text review copy below. Show one testimonial at a time, with clearly visible left and right chevron arrows on opposite sides of the content, vertically centered. Support touch swiping on mobile as well as arrow navigation on desktop and mobile. Allow multiple testimonials, each with editable reviewer name, star rating, and rich-text review copy. Provide editable star color, name color, review text color, background color, arrow color, spacing and text size. Keep it responsive and compact enough for the product details column. Include accessible labeled arrow buttons and keyboard navigation. Do not autoplay. Use clearly labeled sample content for editing, not fabricated customer endorsements. The merchant wants an editor-customizable block, not merely static code pasted into a custom Liquid field.
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-testimonial-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    background: {{ block.settings.background_color }};
+    color: {{ block.settings.review_color }};
+    padding: {{ block.settings.spacing }}px;
+  }
+  .ai-testimonial-{{ ai_gen_id }}__layout {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr) 36px;
+    align-items: center;
+    gap: 8px;
+  }
+  .ai-testimonial-{{ ai_gen_id }}__slides { min-width: 0; }
+  .ai-testimonial-{{ ai_gen_id }}__slide[hidden] { display: none; }
+  .ai-testimonial-{{ ai_gen_id }}__meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 5px;
+  }
+  .ai-testimonial-{{ ai_gen_id }}__stars {
+    display: inline-flex;
+    gap: 1px;
+    color: {{ block.settings.star_color }};
+    line-height: 1;
+    font-size: 15px;
+    letter-spacing: 1px;
+  }
+  .ai-testimonial-{{ ai_gen_id }}__name {
+    margin: 0;
+    color: {{ block.settings.name_color }};
+    font-size: {{ block.settings.text_size }}px;
+    font-weight: 700;
+  }
+  .ai-testimonial-{{ ai_gen_id }}__copy {
+    color: {{ block.settings.review_color }};
+    font-size: {{ block.settings.text_size }}px;
+    line-height: 1.45;
+    text-align: left;
+  }
+  .ai-testimonial-{{ ai_gen_id }}__copy p { margin: 0; }
+  .ai-testimonial-{{ ai_gen_id }}__arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: {{ block.settings.arrow_color }};
+    cursor: pointer;
+  }
+  .ai-testimonial-{{ ai_gen_id }}__arrow svg { width: 24px; height: 24px; }
+  .ai-testimonial-{{ ai_gen_id }}__arrow:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  .ai-testimonial-{{ ai_gen_id }}__arrow:disabled { opacity: .35; cursor: default; }
+  @media (max-width: 749px) {
+    .ai-testimonial-{{ ai_gen_id }} { width: 100%; }
+  }
+{% endstyle %}
+
+<testimonial-slider-{{ ai_gen_id }} class="ai-testimonial-{{ ai_gen_id }}" {{ block.shopify_attributes }} tabindex="0" aria-label="Testimonials">
+  <div class="ai-testimonial-{{ ai_gen_id }}__layout">
+    <button class="ai-testimonial-{{ ai_gen_id }}__arrow" type="button" data-direction="previous" aria-label="Previous testimonial">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="ai-testimonial-{{ ai_gen_id }}__slides" aria-live="polite">
+      {% for i in (1..5) %}
+        {% liquid
+          assign enabled_key = 'item_' | append: i | append: '_enabled'
+          assign name_key = 'item_' | append: i | append: '_name'
+          assign rating_key = 'item_' | append: i | append: '_rating'
+          assign review_key = 'item_' | append: i | append: '_review'
+          assign item_enabled = block.settings[enabled_key]
+          assign reviewer_name = block.settings[name_key]
+          assign rating = block.settings[rating_key]
+          assign review = block.settings[review_key]
+        %}
+        {% if item_enabled %}
+          <article class="ai-testimonial-{{ ai_gen_id }}__slide" data-slide {% unless forloop.first %}hidden{% endunless %}>
+            <div class="ai-testimonial-{{ ai_gen_id }}__meta">
+              <span class="ai-testimonial-{{ ai_gen_id }}__stars" aria-label="{{ rating }} out of 5 stars">
+                {% for star in (1..5) %}<span aria-hidden="true">{% if star <= rating %}★{% else %}☆{% endif %}</span>{% endfor %}
+              </span>
+              <h3 class="ai-testimonial-{{ ai_gen_id }}__name">{{ reviewer_name | escape }}</h3>
+            </div>
+            <div class="ai-testimonial-{{ ai_gen_id }}__copy">{{ review }}</div>
+          </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <button class="ai-testimonial-{{ ai_gen_id }}__arrow" type="button" data-direction="next" aria-label="Next testimonial">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</testimonial-slider-{{ ai_gen_id }}>
+
+<script>
+  (() => {
+    const tagName = 'testimonial-slider-{{ ai_gen_id }}';
+    if (customElements.get(tagName)) return;
+    class TestimonialSlider extends HTMLElement {
+      connectedCallback() {
+        this.slides = Array.from(this.querySelectorAll('[data-slide]'));
+        this.current = 0;
+        this.buttons = this.querySelectorAll('[data-direction]');
+        this.buttons.forEach((button) => button.addEventListener('click', () => this.move(button.dataset.direction === 'next' ? 1 : -1)));
+        this.addEventListener('keydown', (event) => {
+          if (event.key === 'ArrowRight') { event.preventDefault(); this.move(1); }
+          if (event.key === 'ArrowLeft') { event.preventDefault(); this.move(-1); }
+        });
+        this.startX = null;
+        this.addEventListener('touchstart', (event) => { this.startX = event.changedTouches[0].clientX; }, { passive: true });
+        this.addEventListener('touchend', (event) => {
+          if (this.startX === null) return;
+          const delta = event.changedTouches[0].clientX - this.startX;
+          if (Math.abs(delta) > 40) this.move(delta < 0 ? 1 : -1);
+          this.startX = null;
+        }, { passive: true });
+        this.update();
+      }
+      move(direction) {
+        if (this.slides.length < 2) return;
+        this.current = (this.current + direction + this.slides.length) % this.slides.length;
+        this.update();
+      }
+      update() {
+        this.slides.forEach((slide, index) => { slide.hidden = index !== this.current; });
+        this.buttons.forEach((button) => { button.disabled = this.slides.length < 2; });
+      }
+    }
+    customElements.define(tagName, TestimonialSlider);
+  })();
+</script>
+
 {% schema %}
- {
-   "name": "AI_Block",
-   "tag": "shopify-ai-generated-block"
- }
+{
+  "name": "Testimonial slider",
+  "settings": [
+    {"type":"range","id":"desktop_width_percent","label":"Desktop width","min":50,"max":100,"step":5,"unit":"%","default":100},
+    {"type":"header","content":"Appearance"},
+    {"type":"color","id":"background_color","label":"Background","default":"#ffffff"},
+    {"type":"color","id":"star_color","label":"Star color","default":"#9a7447"},
+    {"type":"color","id":"name_color","label":"Name color","default":"#373535"},
+    {"type":"color","id":"review_color","label":"Review text color","default":"#373535"},
+    {"type":"color","id":"arrow_color","label":"Arrow color","default":"#373535"},
+    {"type":"range","id":"spacing","label":"Spacing","min":0,"max":40,"step":2,"unit":"px","default":10},
+    {"type":"range","id":"text_size","label":"Text size","min":12,"max":22,"step":1,"unit":"px","default":14},
+    {"type":"header","content":"Testimonial 1"},
+    {"type":"checkbox","id":"item_1_enabled","label":"Show sample testimonial 1","default":true},
+    {"type":"text","id":"item_1_name","label":"Reviewer name","default":"Sample reviewer — edit me"},
+    {"type":"range","id":"item_1_rating","label":"Star rating","min":1,"max":5,"step":1,"default":5},
+    {"type":"richtext","id":"item_1_review","label":"Review copy","default":"<p>Sample review text for editing. Replace this with a genuine customer review.</p>"},
+    {"type":"header","content":"Testimonial 2"},
+    {"type":"checkbox","id":"item_2_enabled","label":"Show sample testimonial 2","default":false},
+    {"type":"text","id":"item_2_name","label":"Reviewer name","default":"Sample reviewer — edit me"},
+    {"type":"range","id":"item_2_rating","label":"Star rating","min":1,"max":5,"step":1,"default":5},
+    {"type":"richtext","id":"item_2_review","label":"Review copy","default":"<p>Sample review text for editing. Replace this with a genuine customer review.</p>"},
+    {"type":"header","content":"Testimonial 3"},
+    {"type":"checkbox","id":"item_3_enabled","label":"Show sample testimonial 3","default":false},
+    {"type":"text","id":"item_3_name","label":"Reviewer name","default":"Sample reviewer — edit me"},
+    {"type":"range","id":"item_3_rating","label":"Star rating","min":1,"max":5,"step":1,"default":5},
+    {"type":"richtext","id":"item_3_review","label":"Review copy","default":"<p>Sample review text for editing. Replace this with a genuine customer review.</p>"},
+    {"type":"header","content":"Testimonial 4"},
+    {"type":"checkbox","id":"item_4_enabled","label":"Show sample testimonial 4","default":false},
+    {"type":"text","id":"item_4_name","label":"Reviewer name","default":"Sample reviewer — edit me"},
+    {"type":"range","id":"item_4_rating","label":"Star rating","min":1,"max":5,"step":1,"default":5},
+    {"type":"richtext","id":"item_4_review","label":"Review copy","default":"<p>Sample review text for editing. Replace this with a genuine customer review.</p>"},
+    {"type":"header","content":"Testimonial 5"},
+    {"type":"checkbox","id":"item_5_enabled","label":"Show sample testimonial 5","default":false},
+    {"type":"text","id":"item_5_name","label":"Reviewer name","default":"Sample reviewer — edit me"},
+    {"type":"range","id":"item_5_rating","label":"Star rating","min":1,"max":5,"step":1,"default":5},
+    {"type":"richtext","id":"item_5_review","label":"Review copy","default":"<p>Sample review text for editing. Replace this with a genuine customer review.</p>"}
+  ],
+  "presets": [{"name":"Testimonial slider"}],
+  "tag": null
+}
 {% endschema %}
