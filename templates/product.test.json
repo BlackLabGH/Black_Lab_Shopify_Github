@@ -80,7 +80,7 @@
         "icon_qLigMq": {
           "type": "icon",
           "settings": {
-            "icon_name": "truck",
+            "icon_name": "none",
             "icon_color": "#fafafa",
             "icon_image": "shopify://shop_images/shipping_G.png",
             "icon_width": 30,
@@ -95,7 +95,7 @@
         "icon_txDPAA": {
           "type": "icon",
           "settings": {
-            "icon_name": "check",
+            "icon_name": "none",
             "icon_color": "#fafafa",
             "icon_image": "shopify://shop_images/30_day.png",
             "icon_width": 30,
@@ -110,7 +110,7 @@
         "icon_f78Xqw": {
           "type": "icon",
           "settings": {
-            "icon_name": "clock",
+            "icon_name": "none",
             "icon_color": "",
             "icon_image": "shopify://shop_images/mattress_G.png",
             "icon_width": 30,
@@ -125,7 +125,7 @@
         "icon_EpxdGc": {
           "type": "icon",
           "settings": {
-            "icon_name": "check",
+            "icon_name": "none",
             "icon_color": "",
             "icon_image": "shopify://shop_images/renew_G.png",
             "icon_width": 30,
