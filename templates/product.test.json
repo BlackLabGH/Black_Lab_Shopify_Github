@@ -368,7 +368,7 @@
       ],
       "settings": {
         "product_sticky_enable": true,
-        "image_layout": "carousel",
+        "image_layout": "grid",
         "hide_product_thumbnails": false,
         "image_width": "standard",
         "product_image_aspect_ratio": true,
