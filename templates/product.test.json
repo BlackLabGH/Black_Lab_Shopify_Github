@@ -199,7 +199,7 @@
         "product_accordion_6j4Enb": {
           "type": "product_accordion",
           "settings": {
-            "accordion_heading": "Description",
+            "accordion_heading": "Features",
             "heading_style": "font-body",
             "accordion_text": "<p>Give your dog the ultimate comfort and support with the <strong>DEN Round Tough Dog Bed</strong>. Featuring an orthopedic foam mattress with a quilted liner for plush, soft support, it ensures your pup has a cozy place to rest. The bolstered sides offer added support for your dog's head and spine, while the bed’s water- and scratch-resistant StayFresh™ fabric helps keep it clean and fresh between washes. With a removable, machine-washable cover, maintenance is easy, and the non-skid bottom ensures the bed stays in place, even with active sleepers.</p>",
             "accordion_page": "",
@@ -216,7 +216,7 @@
         "product_accordion_iybpaG": {
           "type": "product_accordion",
           "settings": {
-            "accordion_heading": "Description",
+            "accordion_heading": "Tech Specs + Materials",
             "heading_style": "font-body",
             "accordion_text": "<p>Give your dog the ultimate comfort and support with the <strong>DEN Round Tough Dog Bed</strong>. Featuring an orthopedic foam mattress with a quilted liner for plush, soft support, it ensures your pup has a cozy place to rest. The bolstered sides offer added support for your dog's head and spine, while the bed’s water- and scratch-resistant StayFresh™ fabric helps keep it clean and fresh between washes. With a removable, machine-washable cover, maintenance is easy, and the non-skid bottom ensures the bed stays in place, even with active sleepers.</p>",
             "accordion_page": "",
@@ -233,9 +233,9 @@
         "product_accordion_EHMBKg": {
           "type": "product_accordion",
           "settings": {
-            "accordion_heading": "Description",
+            "accordion_heading": "Warranty & Ownership Benefits",
             "heading_style": "font-body",
-            "accordion_text": "<p>Give your dog the ultimate comfort and support with the <strong>DEN Round Tough Dog Bed</strong>. Featuring an orthopedic foam mattress with a quilted liner for plush, soft support, it ensures your pup has a cozy place to rest. The bolstered sides offer added support for your dog's head and spine, while the bed’s water- and scratch-resistant StayFresh™ fabric helps keep it clean and fresh between washes. With a removable, machine-washable cover, maintenance is easy, and the non-skid bottom ensures the bed stays in place, even with active sleepers.</p>",
+            "accordion_text": "<p>Built to last. Backed by Black Lab.</p><p><strong>10-Year Mattress Quality Guarantee</strong><br/>Long-lasting orthopedic support, backed by our 10-year guarantee against excessive flattening.</p><p><strong>30-Day Manufacturer’s Warranty</strong><br/>Protection against defects in materials and workmanship.</p><p><strong>Renew for Life™</strong><br/>BLACK LIST members save 20% on eligible replacement components. Replace only what you need, not the entire bed.</p><p><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\">View Full Warranty & Program Terms</a></p>",
             "accordion_page": "",
             "padding_bottom": 20
           }
@@ -373,7 +373,7 @@
           "type": "heading",
           "settings": {
             "text": "<p><strong>BUILT FOR THIS.</strong></p>",
-            "size": 100,
+            "size": 150,
             "heading_highlight_type": "italics",
             "highlight_color": "#d43747",
             "highlight_text_color": "#000"
@@ -428,8 +428,8 @@
         "bg_color_secondary": true,
         "text_color": "text-dark",
         "width": "wrapper--narrow",
-        "padding_top": 60,
-        "padding_bottom": 60
+        "padding_top": 40,
+        "padding_bottom": 20
       }
     },
     "section_columns_qfnBpL": {
