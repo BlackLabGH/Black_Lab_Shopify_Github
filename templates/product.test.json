@@ -82,7 +82,7 @@
           "settings": {
             "icon_name": "truck",
             "icon_color": "#FAFAFA",
-            "icon_image": "shopify://shop_images/1_6699fa8f-f71f-4265-83d7-2723d1c5e549.png",
+            "icon_image": "shopify://shop_images/shipping_G.png",
             "icon_width": 30,
             "icon_text": "Free Member Shipping*",
             "text_size": 70,
@@ -97,7 +97,7 @@
           "settings": {
             "icon_name": "check",
             "icon_color": "#FAFAFA",
-            "icon_image": "shopify://shop_images/3_f02d47ff-552d-4b3f-b5fe-943725536e20.png",
+            "icon_image": "shopify://shop_images/30_day.png",
             "icon_width": 30,
             "icon_text": "30-Day Returns*",
             "text_size": 70,
@@ -112,7 +112,7 @@
           "settings": {
             "icon_name": "clock",
             "icon_color": "",
-            "icon_image": "shopify://shop_images/10yr_w.png",
+            "icon_image": "shopify://shop_images/mattress_G.png",
             "icon_width": 30,
             "icon_text": "10-Year Mattress Guarantee",
             "text_size": 70,
@@ -127,7 +127,7 @@
           "settings": {
             "icon_name": "check",
             "icon_color": "",
-            "icon_image": "shopify://shop_images/renew_w.png",
+            "icon_image": "shopify://shop_images/renew_G.png",
             "icon_width": 30,
             "icon_text": "Renew for Life™",
             "text_size": 70,
