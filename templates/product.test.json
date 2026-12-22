@@ -604,64 +604,6 @@
         "padding_bottom": 60
       }
     },
-    "section_text_VVhEUJ": {
-      "type": "section-text",
-      "blocks": {
-        "subheading_DRPJ4f": {
-          "type": "subheading",
-          "disabled": true,
-          "settings": {
-            "text": "<p>Subheading</p>",
-            "size": 100,
-            "margin_bottom": 16
-          }
-        },
-        "heading_YhhyzY": {
-          "type": "heading",
-          "settings": {
-            "text": "<h2>More Than a Better Dog Bed.</h2>",
-            "size": 100,
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#000"
-          }
-        },
-        "text_azAVPa": {
-          "type": "text",
-          "settings": {
-            "text": "<p>A smarter investment in lasting comfort.&nbsp;</p><p>Replace less, refresh whenever you want, and keep their favorite spot.</p>",
-            "size": 100
-          }
-        },
-        "button_NN4nUA": {
-          "type": "button",
-          "disabled": true,
-          "settings": {
-            "button_text": "Read More",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small"
-          }
-        }
-      },
-      "block_order": [
-        "subheading_DRPJ4f",
-        "heading_YhhyzY",
-        "text_azAVPa",
-        "button_NN4nUA"
-      ],
-      "name": "Text",
-      "settings": {
-        "show_spacer_lines": true,
-        "text_position": "center",
-        "bg_color_secondary": false,
-        "text_color": "text-dark",
-        "width": "wrapper--narrow",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
     "812de66c-1ea1-431c-a48a-d7b9a49247b9": {
       "type": "section-promotion-row",
       "blocks": {
@@ -926,16 +868,6 @@
         "width": "wrapper--full",
         "padding_top": 0,
         "padding_bottom": 0
-      }
-    },
-    "section_divider_JXpVGN": {
-      "type": "section-divider",
-      "settings": {
-        "show_line": true,
-        "width": "wrapper",
-        "padding_top": 0,
-        "padding_bottom": 0,
-        "bg_color": ""
       }
     },
     "related": {
@@ -1478,6 +1410,84 @@
         "ai_gen_block_1374e3c_THJYPc"
       ],
       "settings": {}
+    },
+    "section_tab_collections_UiK3Gg": {
+      "type": "section-tab-collections",
+      "blocks": {
+        "collection_qjqTBq": {
+          "type": "collection",
+          "settings": {
+            "title": "NEW ARRIVALS",
+            "tab_collection": "fused-core™-add-ons",
+            "number_of_products": 6,
+            "show_image": false,
+            "overlay_opacity": 10,
+            "heading": "",
+            "text_color": "text-light",
+            "button_text": "View All",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        },
+        "collection_aLJCHJ": {
+          "type": "collection",
+          "settings": {
+            "title": "RECENTLY VIEWED",
+            "tab_collection": "",
+            "number_of_products": 6,
+            "show_image": false,
+            "overlay_opacity": 10,
+            "heading": "",
+            "text_color": "text-light",
+            "button_text": "View All",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "collection_qjqTBq",
+        "collection_aLJCHJ"
+      ],
+      "name": "Tab collections",
+      "settings": {
+        "image_aspect_ratio": 1.3,
+        "text_alignment": "text-center",
+        "title": "",
+        "text": "",
+        "tab_heading_size": 120,
+        "show_buttons": true,
+        "collection_button_text": "",
+        "collection_button_color": "btn--black",
+        "collection_button_style": "btn--solid",
+        "collection_button_size": "btn--small",
+        "bg_color_secondary": false,
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_newsletter_pQhNUW": {
+      "type": "section-newsletter",
+      "name": "Newsletter",
+      "settings": {
+        "flex_align": "align--middle-left",
+        "text_color": "text-dark",
+        "title": "JOIN THE BLACK LIST",
+        "text": "<h1><strong>FREE SHIPPING</strong></h1><p>Plus early access to product drops, discounts, and early access to sales.</p>",
+        "extra_fields": "",
+        "button_text": "JOIN THE LIST",
+        "bg_color": "",
+        "image_height": "three-fifty-height",
+        "overlay_opacity": 10,
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 40
+      }
     }
   },
   "order": [
@@ -1485,13 +1495,11 @@
     "934a25a2-b3fc-4116-bf0d-6c292a2561de",
     "section_text_dHtbH4",
     "section_columns_qfnBpL",
-    "section_text_VVhEUJ",
     "812de66c-1ea1-431c-a48a-d7b9a49247b9",
     "section_split_images_faqrfc",
     "section_video_bJfepe",
     "section_split_images_Lt7jaQ",
     "section_image_nG7jhj",
-    "section_divider_JXpVGN",
     "related",
     "section_image_with_text_Pwa73x",
     "7afb2145-a6e6-4329-a5cb-272756f38336",
@@ -1502,6 +1510,8 @@
     "section_tab_collections_KiNQ9B",
     "section_columns_ic49ct",
     "179710803387af3f64",
-    "1797966451d6c5457d"
+    "1797966451d6c5457d",
+    "section_tab_collections_UiK3Gg",
+    "section_newsletter_pQhNUW"
   ]
 }
