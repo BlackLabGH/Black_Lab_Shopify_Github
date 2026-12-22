@@ -161,7 +161,7 @@
             "icon_width": 20,
             "icon_text": "Waterproof at the Core.",
             "text_size": 80,
-            "width": "full",
+            "width": "half",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
             "padding_bottom": 0
@@ -176,7 +176,7 @@
             "icon_width": 20,
             "icon_text": "Fresher Between Washes.",
             "text_size": 80,
-            "width": "full",
+            "width": "half",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
             "padding_bottom": 0
@@ -191,7 +191,7 @@
             "icon_width": 20,
             "icon_text": "Made to Be Washed",
             "text_size": 80,
-            "width": "full",
+            "width": "half",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
             "padding_bottom": 0
@@ -206,7 +206,7 @@
             "icon_width": 20,
             "icon_text": "Lasting Orthopedic Comfort.",
             "text_size": 80,
-            "width": "full",
+            "width": "half",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
             "padding_bottom": 0
