@@ -140,9 +140,16 @@
         "text_mkidqY": {
           "type": "text",
           "settings": {
-            "title": "<h6>*BLACK LST shipping terms apply.</h6>",
+            "title": "<h6>*BLACK LIST shipping terms apply.</h6>",
             "text_alignment": "left",
             "padding_bottom": 10
+          }
+        },
+        "divider_djip7K": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 20
           }
         },
         "icon_CRwqci": {
@@ -153,7 +160,7 @@
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
             "icon_text": "Waterproof at the Core.",
-            "text_size": 90,
+            "text_size": 80,
             "width": "full",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
@@ -168,7 +175,7 @@
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
             "icon_text": "Fresher Between Washes.",
-            "text_size": 90,
+            "text_size": 80,
             "width": "full",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
@@ -183,7 +190,7 @@
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
             "icon_text": "Made to be Washed",
-            "text_size": 90,
+            "text_size": 80,
             "width": "full",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
@@ -198,7 +205,7 @@
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
             "icon_text": "Lasting Orthopedic Comfort.",
-            "text_size": 90,
+            "text_size": 80,
             "width": "full",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
@@ -213,7 +220,7 @@
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
             "icon_text": "Designed to Adapt.",
-            "text_size": 90,
+            "text_size": 80,
             "width": "full",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
@@ -345,6 +352,7 @@
         "icon_f78Xqw",
         "icon_EpxdGc",
         "text_mkidqY",
+        "divider_djip7K",
         "icon_CRwqci",
         "icon_Vkg9ek",
         "icon_rHMpCr",
@@ -1505,15 +1513,15 @@
     "17979665047637d307": {
       "type": "apps",
       "blocks": {
-        "reelup_shoppable_videos_reels_reelup_stories_DUwX4b": {
-          "type": "shopify://apps/reelup-shoppable-videos-reels/blocks/reelup_stories/a8ec9e4d-d192-44f7-9c23-595f9ee7dd5b",
+        "reelup_shoppable_videos_reels_reelup_playlist_A3hBYN": {
+          "type": "shopify://apps/reelup-shoppable-videos-reels/blocks/reelup_playlist/a8ec9e4d-d192-44f7-9c23-595f9ee7dd5b",
           "settings": {
-            "section_id": ""
+            "playlist_id": ""
           }
         }
       },
       "block_order": [
-        "reelup_shoppable_videos_reels_reelup_stories_DUwX4b"
+        "reelup_shoppable_videos_reels_reelup_playlist_A3hBYN"
       ],
       "settings": {
         "bg_color": "",
