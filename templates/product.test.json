@@ -487,7 +487,7 @@
         "text_block_ejdq4A": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/bolster_living.png",
+            "image": "shopify://shop_images/swap_covers.png",
             "title": "Renew for Life™",
             "text": "<p>Change the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
             "button_text": "",
@@ -502,7 +502,7 @@
         "text_block_gHr3La": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/welded_seam.png",
+            "image": "shopify://shop_images/sprayblackmattress.png",
             "title": "Waterproof at the Core.",
             "text": "<p>Heat-welded seams protect the orthopedic foam from spills, accidents, and moisture.</p>",
             "button_text": "",
@@ -1373,6 +1373,7 @@
       "blocks": {
         "ai_gen_block_1374e3c_THJYPc": {
           "type": "ai_gen_block_1374e3c",
+          "disabled": true,
           "settings": {
             "desktop_width_percent": 100,
             "background_color": "#ffffff",
@@ -1471,6 +1472,17 @@
         "padding_bottom": 60
       }
     },
+    "section_divider_akTFBa": {
+      "type": "section-divider",
+      "name": "Divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper",
+        "padding_top": 50,
+        "padding_bottom": 0,
+        "bg_color": ""
+      }
+    },
     "section_newsletter_pQhNUW": {
       "type": "section-newsletter",
       "name": "Newsletter",
@@ -1487,6 +1499,26 @@
         "width": "wrapper",
         "padding_top": 60,
         "padding_bottom": 40
+      }
+    },
+    "17979665047637d307": {
+      "type": "apps",
+      "blocks": {
+        "reelup_shoppable_videos_reels_reelup_stories_DUwX4b": {
+          "type": "shopify://apps/reelup-shoppable-videos-reels/blocks/reelup_stories/a8ec9e4d-d192-44f7-9c23-595f9ee7dd5b",
+          "settings": {
+            "section_id": ""
+          }
+        }
+      },
+      "block_order": [
+        "reelup_shoppable_videos_reels_reelup_stories_DUwX4b"
+      ],
+      "settings": {
+        "bg_color": "",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
       }
     }
   },
@@ -1512,6 +1544,8 @@
     "179710803387af3f64",
     "1797966451d6c5457d",
     "section_tab_collections_UiK3Gg",
-    "section_newsletter_pQhNUW"
+    "section_divider_akTFBa",
+    "section_newsletter_pQhNUW",
+    "17979665047637d307"
   ]
 }
