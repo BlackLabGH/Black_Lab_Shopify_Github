@@ -99,7 +99,7 @@
             "icon_color": "#FAFAFA",
             "icon_image": "shopify://shop_images/3_f02d47ff-552d-4b3f-b5fe-943725536e20.png",
             "icon_width": 30,
-            "icon_text": "Quality Guaranteed.",
+            "icon_text": "30-Day Returns*",
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
@@ -140,7 +140,7 @@
         "text_mkidqY": {
           "type": "text",
           "settings": {
-            "title": "<h6>*BLACK LIST shipping terms apply.</h6>",
+            "title": "<h6>*Shipping and returns terms apply.</h6>",
             "text_alignment": "left",
             "padding_bottom": 10
           }
@@ -149,7 +149,7 @@
           "type": "divider",
           "settings": {
             "show_line": true,
-            "padding_bottom": 20
+            "padding_bottom": 0
           }
         },
         "icon_CRwqci": {
@@ -189,7 +189,7 @@
             "icon_color": "",
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 20,
-            "icon_text": "Made to be Washed",
+            "icon_text": "Made to Be Washed",
             "text_size": 80,
             "width": "full",
             "text_alignment": "left",
@@ -227,12 +227,46 @@
             "padding_bottom": 10
           }
         },
+        "product_accordion_KrGpbA": {
+          "type": "product_accordion",
+          "settings": {
+            "accordion_heading": "Sizing & Fit",
+            "heading_style": "font-heading",
+            "accordion_text": "<p>For the best fit, measure your dog while lying in their natural sleeping position, allowing an extra 4–6 inches for stretching and repositioning.</p><p><strong>Mattress Dimensions</strong></p><ul><li>Large: 36\" × 23\" × 5\"</li><li>X-Large: 48\" × 30\" × 5\"</li></ul><p>Consider sleeping habits rather than weight alone. Dogs who stretch out may prefer a larger bed.</p><p><strong>Between sizes? We recommend sizing up.</strong></p><p><strong>Designed to Grow With Their Needs</strong></p><p>Our modular design allows you to add a pillow, bolster, or interchangeable cover without replacing the underlying mattress. Simply select compatible components in your existing mattress size.</p>",
+            "accordion_page": "",
+            "padding_bottom": 10
+          }
+        },
+        "divider_WmP4Ak": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 10
+          }
+        },
         "product_accordion_6j4Enb": {
           "type": "product_accordion",
           "settings": {
             "accordion_heading": "Features & Benefits",
             "heading_style": "font-heading",
             "accordion_text": "<ul><li><strong>Waterproof at the Core.</strong> Heat-welded Fused Core™ construction keeps moisture out of the orthopedic foam.</li><li><strong>Tough by Design.</strong> Multi-layer Eco-Tough™ fabric engineered for everyday durability.</li><li><strong>Lasting Comfort.</strong> 4-inch orthopedic foam paired with a quilted comfort layer.</li><li><strong>Fresher Between Washes.</strong> Polygiene® StayFresh technology inhibits the growth of odor-causing bacteria.</li><li><strong>Made to Be Washed.</strong> Removable, machine-washable cover designed for repeated laundering.</li><li><strong>Designed to Adapt.</strong> Interchangeable covers, pillows and bolsters let you customize their comfort.</li><li><strong>Stays in Place.</strong> Non-skid bottom helps prevent unwanted movement.</li><li><strong>Replace Less.</strong> Independently replaceable components extend the useful life of your bed.</li></ul><p><strong>Built to Last. Designed to Adapt. Made to Be Used.</strong></p>",
+            "accordion_page": "",
+            "padding_bottom": 10
+          }
+        },
+        "divider_JXbCgp": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 10
+          }
+        },
+        "product_accordion_MiCpdr": {
+          "type": "product_accordion",
+          "settings": {
+            "accordion_heading": "Why Fused Core™",
+            "heading_style": "font-heading",
+            "accordion_text": "<p>A better bed starts at the core. Even waterproof fabrics can allow moisture to penetrate through traditionally sewn seams.</p><p>Our Fused Core™ mattress encases 4 inches of orthopedic foam in a heavy-duty waterproof shell with heat-welded seams, protecting the foam from spills, accidents and moisture.</p><p><strong>No sewn seams. No soaked foam. Just cleaner, longer-lasting comfort.</strong></p>",
             "accordion_page": "",
             "padding_bottom": 10
           }
@@ -271,40 +305,6 @@
             "padding_bottom": 10
           }
         },
-        "divider_WmP4Ak": {
-          "type": "divider",
-          "settings": {
-            "show_line": true,
-            "padding_bottom": 10
-          }
-        },
-        "product_accordion_MiCpdr": {
-          "type": "product_accordion",
-          "settings": {
-            "accordion_heading": "Why Fused Core™",
-            "heading_style": "font-heading",
-            "accordion_text": "<p>A better bed starts at the core. Even waterproof fabrics can allow moisture to penetrate through traditionally sewn seams.</p><p>Our Fused Core™ mattress encases 4 inches of orthopedic foam in a heavy-duty waterproof shell with heat-welded seams, protecting the foam from spills, accidents and moisture.</p><p><strong>No sewn seams. No soaked foam. Just cleaner, longer-lasting comfort.</strong></p>",
-            "accordion_page": "",
-            "padding_bottom": 10
-          }
-        },
-        "divider_JXbCgp": {
-          "type": "divider",
-          "settings": {
-            "show_line": true,
-            "padding_bottom": 10
-          }
-        },
-        "product_accordion_KrGpbA": {
-          "type": "product_accordion",
-          "settings": {
-            "accordion_heading": "Sizing",
-            "heading_style": "font-heading",
-            "accordion_text": "<p>For the best fit, measure your dog while lying in their natural sleeping position, allowing an extra 4–6 inches for stretching and repositioning.</p><p><strong>Mattress Dimensions</strong></p><ul><li>Large: 36\" × 23\" × 5\"</li><li>X-Large: 48\" × 30\" × 5\"</li></ul><p>Consider sleeping habits rather than weight alone. Dogs who stretch out may prefer a larger bed.</p><p><strong>Between sizes? We recommend sizing up.</strong></p><p><strong>Designed to Grow With Their Needs</strong></p><p>Our modular design allows you to add a pillow, bolster, or interchangeable cover without replacing the underlying mattress. Simply select compatible components in your existing mattress size.</p>",
-            "accordion_page": "",
-            "padding_bottom": 10
-          }
-        },
         "divider_AzPLM6": {
           "type": "divider",
           "settings": {
@@ -316,6 +316,13 @@
           "type": "custom_code",
           "settings": {
             "custom_code": "<div class=\"bl-reviews\" aria-label=\"Customer testimonials\">\n  <style>\n    .bl-reviews {\n      /* Change colors and sizing here */\n      --star-color: #b7aa76;\n      --name-color: #171717;\n      --review-color: #333333;\n      --arrow-color: #171717;\n      --background-color: #F4F4F4;\n      --text-size: 14px;\n\n      position: relative;\n      width: 100%;\n      padding: 18px 0;\n      background: var(--background-color);\n      box-sizing: border-box;\n    }\n\n    .bl-reviews *,\n    .bl-reviews *::before,\n    .bl-reviews *::after {\n      box-sizing: border-box;\n    }\n\n    .bl-reviews__track {\n      display: flex;\n      overflow-x: auto;\n      scroll-snap-type: x mandatory;\n      scrollbar-width: none;\n      margin: 0 34px;\n      -webkit-overflow-scrolling: touch;\n    }\n\n    .bl-reviews__track::-webkit-scrollbar {\n      display: none;\n    }\n\n    .bl-reviews__slide {\n      flex: 0 0 100%;\n      min-width: 0;\n      scroll-snap-align: start;\n      scroll-snap-stop: always;\n      padding: 0 6px;\n    }\n\n    .bl-reviews__heading {\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 6px;\n    }\n\n    .bl-reviews__stars {\n      color: var(--star-color);\n      font-size: 19px;\n      line-height: 1;\n      letter-spacing: 1px;\n      white-space: nowrap;\n    }\n\n    .bl-reviews__name {\n      color: var(--name-color);\n      font-family: inherit;\n      font-size: var(--text-size);\n      font-weight: 700;\n      line-height: 1.4;\n    }\n\n    .bl-reviews__copy {\n      color: var(--review-color);\n      font-family: inherit;\n      font-size: var(--text-size);\n      line-height: 1.55;\n      overflow-wrap: anywhere;\n    }\n\n    .bl-reviews__copy p {\n      margin: 0 0 10px;\n    }\n\n    .bl-reviews__copy p:last-child {\n      margin-bottom: 0;\n    }\n\n    .bl-reviews__arrow {\n      position: absolute;\n      top: 50%;\n      transform: translateY(-50%);\n      display: grid;\n      place-items: center;\n      width: 32px;\n      height: 44px;\n      padding: 0;\n      border: 0;\n      border-radius: 0;\n      background: transparent;\n      color: var(--arrow-color);\n      cursor: pointer;\n      appearance: none;\n      z-index: 1;\n    }\n\n    .bl-reviews__arrow--previous { left: 0; }\n    .bl-reviews__arrow--next { right: 0; }\n\n    .bl-reviews__arrow svg {\n      width: 18px;\n      height: 18px;\n      fill: none;\n      stroke: currentColor;\n      stroke-width: 2;\n      pointer-events: none;\n    }\n\n    .bl-reviews__arrow:focus-visible,\n    .bl-reviews__track:focus-visible {\n      outline: 2px solid var(--arrow-color);\n      outline-offset: 2px;\n    }\n\n    .bl-reviews__status {\n      position: absolute;\n      width: 1px;\n      height: 1px;\n      padding: 0;\n      margin: -1px;\n      overflow: hidden;\n      clip-path: inset(50%);\n      white-space: nowrap;\n      border: 0;\n    }\n  </style>\n\n  <button\n    class=\"bl-reviews__arrow bl-reviews__arrow--previous\"\n    type=\"button\"\n    aria-label=\"Previous review\"\n    onclick=\"this.parentElement.blReviewMove(-1)\"\n  >\n    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n      <path d=\"m15 5-7 7 7 7\"></path>\n    </svg>\n  </button>\n\n  <div\n    class=\"bl-reviews__track\"\n    tabindex=\"0\"\n    role=\"region\"\n    aria-roledescription=\"carousel\"\n    aria-label=\"Reviews. Swipe or use the arrow keys to browse.\"\n  >\n    <!-- REVIEW 1: Replace the sample name and copy -->\n    <div class=\"bl-reviews__slide\" role=\"group\"\n         aria-roledescription=\"slide\" aria-label=\"1 of 3\">\n      <div class=\"bl-reviews__heading\">\n        <span class=\"bl-reviews__stars\" role=\"img\"\n              aria-label=\"5 out of 5 stars\">★★★★★</span>\n        <span class=\"bl-reviews__name\">Sarah M.</span>\n      </div>\n      <div class=\"bl-reviews__copy\">\n        <p><strong>Worth the investment.</strong></p>\n        <p>“Not cheap, but you can immediately tell where the money went. Easily the nicest dog bed we've owned.”</p>\n      </div>\n    </div>\n\n    <!-- REVIEW 2 -->\n    <div class=\"bl-reviews__slide\" role=\"group\"\n         aria-roledescription=\"slide\" aria-label=\"2 of 3\">\n      <div class=\"bl-reviews__heading\">\n        <span class=\"bl-reviews__stars\" role=\"img\"\n              aria-label=\"5 out of 5 stars\">★★★★★</span>\n        <span class=\"bl-reviews__name\">Jennifer R.</span>\n      </div>\n      <div class=\"bl-reviews__copy\">\n        <p><strong>Finally, a bed that's easy to keep clean.</strong></p>\n        <p>“Love that I can wash the cover without worrying about what's soaking into the mattress underneath.”</p>\n      </div>\n    </div>\n\n    <!-- REVIEW 3 -->\n    <div class=\"bl-reviews__slide\" role=\"group\"\n         aria-roledescription=\"slide\" aria-label=\"3 of 3\">\n      <div class=\"bl-reviews__heading\">\n        <span class=\"bl-reviews__stars\" role=\"img\"\n              aria-label=\"5 out of 5 stars\">★★★★★</span>\n        <span class=\"bl-reviews__name\">Michael T.</span>\n      </div>\n      <div class=\"bl-reviews__copy\">\n        <p><strong>So much smarter than other beds.</strong></p>\n        <p>“Being able to replace components instead of throwing away the entire bed just makes sense.”</p>\n      </div>\n    </div>\n\n  <button\n    class=\"bl-reviews__arrow bl-reviews__arrow--next\"\n    type=\"button\"\n    aria-label=\"Next review\"\n    onclick=\"this.parentElement.blReviewMove(1)\"\n  >\n    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n      <path d=\"m9 5 7 7-7 7\"></path>\n    </svg>\n  </button>\n\n  <span class=\"bl-reviews__status\" aria-live=\"polite\"></span>\n\n  <script>\n    (function () {\n      function initializeReviews() {\n        document.querySelectorAll('.bl-reviews').forEach(function (root) {\n          if (root.dataset.ready === 'true') return;\n          root.dataset.ready = 'true';\n\n          var track = root.querySelector('.bl-reviews__track');\n          var slides = track.querySelectorAll('.bl-reviews__slide');\n          var status = root.querySelector('.bl-reviews__status');\n          var timer;\n\n          function currentIndex() {\n            var trackLeft = track.getBoundingClientRect().left;\n            var closest = 0;\n            var distance = Infinity;\n\n            slides.forEach(function (slide, index) {\n              var gap = Math.abs(\n                slide.getBoundingClientRect().left - trackLeft\n              );\n              if (gap < distance) {\n                distance = gap;\n                closest = index;\n              }\n            });\n\n            return closest;\n          }\n\n          root.blReviewMove = function (direction) {\n            var next = (\n              currentIndex() + direction + slides.length\n            ) % slides.length;\n\n            var offset =\n              slides[next].getBoundingClientRect().left -\n              slides[0].getBoundingClientRect().left;\n\n            track.scrollTo({\n              left: offset,\n              behavior: window.matchMedia(\n                '(prefers-reduced-motion: reduce)'\n              ).matches ? 'auto' : 'smooth'\n            });\n          };\n\n          track.addEventListener('keydown', function (event) {\n            if (event.key === 'ArrowRight' ||\n                event.key === 'ArrowLeft') {\n              event.preventDefault();\n              root.blReviewMove(event.key === 'ArrowRight' ? 1 : -1);\n            }\n          });\n\n          track.addEventListener('scroll', function () {\n            clearTimeout(timer);\n            timer = setTimeout(function () {\n              status.textContent =\n                'Review ' + (currentIndex() + 1) +\n                ' of ' + slides.length;\n            }, 150);\n          });\n\n          slides.forEach(function (slide, index) {\n            slide.setAttribute(\n              'aria-label', (index + 1) + ' of ' + slides.length\n            );\n          });\n\n          root.querySelectorAll('.bl-reviews__arrow')\n            .forEach(function (button) {\n              button.hidden = slides.length < 2;\n            });\n        });\n      }\n\n      initializeReviews();\n\n      if (!window.blReviewsEditorListener) {\n        document.addEventListener(\n          'shopify:section:load', initializeReviews\n        );\n        window.blReviewsEditorListener = true;\n      }\n    })();\n  </script>\n</div>",
+            "padding_bottom": 20
+          }
+        },
+        "divider_kxaCWE": {
+          "type": "divider",
+          "settings": {
+            "show_line": false,
             "padding_bottom": 20
           }
         },
@@ -392,17 +399,18 @@
         "icon_rHMpCr",
         "icon_ncADFR",
         "icon_nPGCkf",
+        "product_accordion_KrGpbA",
+        "divider_WmP4Ak",
         "product_accordion_6j4Enb",
+        "divider_JXbCgp",
+        "product_accordion_MiCpdr",
         "divider_9UTNpg",
         "product_accordion_iybpaG",
         "divider_gmRc9m",
         "product_accordion_EHMBKg",
-        "divider_WmP4Ak",
-        "product_accordion_MiCpdr",
-        "divider_JXbCgp",
-        "product_accordion_KrGpbA",
         "divider_AzPLM6",
         "custom_code_xg64nF",
+        "divider_kxaCWE",
         "text_TgnziP",
         "36e9da1b-5922-4ee3-83f3-d867cd6f0ada",
         "32a6299f-bf6b-46ad-aaf9-942465ef054c",
@@ -425,17 +433,6 @@
         "width": "wrapper",
         "padding_top": 30,
         "padding_bottom": 0
-      }
-    },
-    "934a25a2-b3fc-4116-bf0d-6c292a2561de": {
-      "type": "section-divider",
-      "disabled": true,
-      "settings": {
-        "show_line": true,
-        "width": "wrapper",
-        "padding_top": 50,
-        "padding_bottom": 20,
-        "bg_color": ""
       }
     },
     "section_text_dHtbH4": {
@@ -1571,7 +1568,6 @@
   },
   "order": [
     "main",
-    "934a25a2-b3fc-4116-bf0d-6c292a2561de",
     "section_text_dHtbH4",
     "section_columns_qfnBpL",
     "812de66c-1ea1-431c-a48a-d7b9a49247b9",
