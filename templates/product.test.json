@@ -131,7 +131,7 @@
         "text_wiTVQh": {
           "type": "text",
           "settings": {
-            "title": "<h6><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Learn More</strong></a></h6>",
+            "title": "<h6><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Learn More</strong></a></h6>",
             "text_alignment": "center",
             "padding_bottom": 30
           }
