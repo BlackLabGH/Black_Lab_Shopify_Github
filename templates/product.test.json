@@ -474,6 +474,7 @@
         },
         "text_fQrAPp": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "<p>Built to Last. Designed to Adapt. Made to Be Used.</p>",
             "size": 100
