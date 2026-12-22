@@ -469,7 +469,7 @@
             "icon_name": "truck",
             "icon_image": "shopify://shop_images/Untitled_Design_9_copy.png",
             "title": "",
-            "text": "<p><strong>Free shipping for Black List Members I Join Free</strong></p>"
+            "text": "<p><strong>Free shipping </strong>for Black List Members I Join Free</p>"
           }
         },
         "text_HwFPDV": {
@@ -478,16 +478,16 @@
             "icon_name": "truck",
             "icon_image": "shopify://shop_images/Untitled_Design_9_copy_2.png",
             "title": "",
-            "text": "<p><strong>Fast order processing</strong></p>"
+            "text": "<p>Renew for Life™.</p>"
           }
         },
         "text_aqniCp": {
           "type": "text",
           "settings": {
             "icon_name": "truck",
-            "icon_image": "shopify://shop_images/Untitled_Design_9_copy_4.png",
+            "icon_image": "shopify://shop_images/10yr.png",
             "title": "",
-            "text": "<p><strong>30-day returns</strong></p>"
+            "text": "<p><strong>Comfort Guaranteed.</strong></p>"
           }
         },
         "text_BdMnih": {
@@ -496,7 +496,7 @@
             "icon_name": "truck",
             "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
             "title": "",
-            "text": "<p><strong>1 yr warranty</strong></p>"
+            "text": "<p><strong>Quality Guaranteed.</strong></p>"
           }
         }
       },
