@@ -473,8 +473,23 @@
           "type": "text_block",
           "settings": {
             "image": "shopify://shop_images/bolster_living.png",
+            "title": "Designed to Adapt.",
+            "text": "<p>Change the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_ejdq4A": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/bolster_living.png",
             "title": "Renew for Life™",
-            "text": "<p>Refresh the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
+            "text": "<p>Change the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -519,7 +534,7 @@
           "settings": {
             "image": "shopify://shop_images/darkcamoliving.png",
             "title": "Comfort That Lasts.",
-            "text": "<p>Four inches of orthopedic foam with an additional quilted comfort layer for restful sleep.</p>",
+            "text": "<p>Four inches of orthopedic foam paired with a quilted comfort layer.</p>",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -534,7 +549,7 @@
           "settings": {
             "image": "shopify://shop_images/beast_at_home.png",
             "title": "Fresher Between Washes.",
-            "text": "<p>Naturally occurring silver salts power Polygiene® StayFresh odor protection for the life of the fabric.</p>",
+            "text": "<p>Built-in Polygiene® StayFresh odor protection for the life of the fabric.</p>",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -549,7 +564,7 @@
           "settings": {
             "image": "shopify://shop_images/washing_machine.png",
             "title": "Made to Be Washed.",
-            "text": "<p>Removable, machine-washable covers engineered to withstand repeated washing.</p>",
+            "text": "<p>Removable covers engineered to withstand repeated machine washing.</p>",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -562,6 +577,7 @@
       },
       "block_order": [
         "text_block_faWJzq",
+        "text_block_ejdq4A",
         "text_block_gHr3La",
         "text_block_8HaPAW",
         "text_block_UyCkxj",
@@ -578,7 +594,7 @@
         "equalize_height": true,
         "desktop_aspect_ratio": 0.8,
         "mobile_aspect_ratio": 0.8,
-        "heading_size": 120,
+        "heading_size": 140,
         "text_size": 100,
         "bg_color_secondary": true,
         "color_borders": "#000",
