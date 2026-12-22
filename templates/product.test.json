@@ -1464,7 +1464,7 @@
         "collection_qjqTBq": {
           "type": "collection",
           "settings": {
-            "title": "NEW ARRIVALS",
+            "title": "ADD-ONS",
             "tab_collection": "fused-core™-add-ons",
             "number_of_products": 6,
             "show_image": false,
@@ -1481,8 +1481,8 @@
         "collection_aLJCHJ": {
           "type": "collection",
           "settings": {
-            "title": "RECENTLY VIEWED",
-            "tab_collection": "",
+            "title": "SIGNATURE BEDS",
+            "tab_collection": "core-dog-beds",
             "number_of_products": 6,
             "show_image": false,
             "overlay_opacity": 10,
