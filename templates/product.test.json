@@ -203,14 +203,14 @@
             "heading_style": "font-body",
             "accordion_text": "<p>Give your dog the ultimate comfort and support with the <strong>DEN Round Tough Dog Bed</strong>. Featuring an orthopedic foam mattress with a quilted liner for plush, soft support, it ensures your pup has a cozy place to rest. The bolstered sides offer added support for your dog's head and spine, while the bed’s water- and scratch-resistant StayFresh™ fabric helps keep it clean and fresh between washes. With a removable, machine-washable cover, maintenance is easy, and the non-skid bottom ensures the bed stays in place, even with active sleepers.</p>",
             "accordion_page": "",
-            "padding_bottom": 20
+            "padding_bottom": 10
           }
         },
         "divider_9UTNpg": {
           "type": "divider",
           "settings": {
             "show_line": true,
-            "padding_bottom": 0
+            "padding_bottom": 10
           }
         },
         "product_accordion_iybpaG": {
@@ -220,14 +220,14 @@
             "heading_style": "font-body",
             "accordion_text": "<p>Give your dog the ultimate comfort and support with the <strong>DEN Round Tough Dog Bed</strong>. Featuring an orthopedic foam mattress with a quilted liner for plush, soft support, it ensures your pup has a cozy place to rest. The bolstered sides offer added support for your dog's head and spine, while the bed’s water- and scratch-resistant StayFresh™ fabric helps keep it clean and fresh between washes. With a removable, machine-washable cover, maintenance is easy, and the non-skid bottom ensures the bed stays in place, even with active sleepers.</p>",
             "accordion_page": "",
-            "padding_bottom": 20
+            "padding_bottom": 10
           }
         },
         "divider_gmRc9m": {
           "type": "divider",
           "settings": {
             "show_line": true,
-            "padding_bottom": 0
+            "padding_bottom": 10
           }
         },
         "product_accordion_EHMBKg": {
@@ -244,6 +244,13 @@
           "type": "divider",
           "settings": {
             "show_line": true,
+            "padding_bottom": 20
+          }
+        },
+        "custom_code_xg64nF": {
+          "type": "custom_code",
+          "settings": {
+            "custom_code": "",
             "padding_bottom": 20
           }
         },
@@ -316,6 +323,7 @@
         "divider_gmRc9m",
         "product_accordion_EHMBKg",
         "divider_AzPLM6",
+        "custom_code_xg64nF",
         "36e9da1b-5922-4ee3-83f3-d867cd6f0ada",
         "32a6299f-bf6b-46ad-aaf9-942465ef054c",
         "00ed2897-4063-4deb-a02a-e43f9c36f1f8",
@@ -348,6 +356,81 @@
         "padding_top": 50,
         "padding_bottom": 20,
         "bg_color": ""
+      }
+    },
+    "section_text_dHtbH4": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_bJqMWA": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_XfGAAP": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>BUILT FOR THIS.</strong></p>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_4bWdaM": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We built the Signature line to redefine what a dog bed can be. Exceptional comfort, uncompromising protection, and the freedom to adapt. A smarter investment in lasting comfort. Replace less, refresh whenever you want, and keep their favorite spot.</p>",
+            "size": 100
+          }
+        },
+        "subheading_iPDCKC": {
+          "type": "subheading",
+          "settings": {
+            "text": "<h4>Replace less. Adapt as life changes. Keep their favorite spot.</h4>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "text_fQrAPp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Built to Last. Designed to Adapt. Made to Be Used.</p>",
+            "size": 100
+          }
+        },
+        "button_eJPLFK": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_bJqMWA",
+        "heading_XfGAAP",
+        "text_4bWdaM",
+        "subheading_iPDCKC",
+        "text_fQrAPp",
+        "button_eJPLFK"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--narrow",
+        "padding_top": 60,
+        "padding_bottom": 60
       }
     },
     "section_columns_qfnBpL": {
@@ -1303,11 +1386,55 @@
         "tbody tr:last-child > *,tfoot tr:last-child > * {border-bottom: 0 !important;}"
       ],
       "settings": {}
+    },
+    "1797966451d6c5457d": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_1374e3c_THJYPc": {
+          "type": "ai_gen_block_1374e3c",
+          "settings": {
+            "desktop_width_percent": 100,
+            "background_color": "#ffffff",
+            "star_color": "#9a7447",
+            "name_color": "#373535",
+            "review_color": "#373535",
+            "arrow_color": "#373535",
+            "spacing": 10,
+            "text_size": 14,
+            "item_1_enabled": true,
+            "item_1_name": "Sample reviewer — edit me",
+            "item_1_rating": 5,
+            "item_1_review": "<p>Sample review text for editing. Replace this with a genuine customer review.</p>",
+            "item_2_enabled": false,
+            "item_2_name": "Sample reviewer — edit me",
+            "item_2_rating": 5,
+            "item_2_review": "<p>Sample review text for editing. Replace this with a genuine customer review.</p>",
+            "item_3_enabled": false,
+            "item_3_name": "Sample reviewer — edit me",
+            "item_3_rating": 5,
+            "item_3_review": "<p>Sample review text for editing. Replace this with a genuine customer review.</p>",
+            "item_4_enabled": false,
+            "item_4_name": "Sample reviewer — edit me",
+            "item_4_rating": 5,
+            "item_4_review": "<p>Sample review text for editing. Replace this with a genuine customer review.</p>",
+            "item_5_enabled": false,
+            "item_5_name": "Sample reviewer — edit me",
+            "item_5_rating": 5,
+            "item_5_review": "<p>Sample review text for editing. Replace this with a genuine customer review.</p>"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_1374e3c_THJYPc"
+      ],
+      "settings": {}
     }
   },
   "order": [
     "main",
     "934a25a2-b3fc-4116-bf0d-6c292a2561de",
+    "section_text_dHtbH4",
     "section_columns_qfnBpL",
     "section_text_VVhEUJ",
     "812de66c-1ea1-431c-a48a-d7b9a49247b9",
@@ -1325,6 +1452,7 @@
     "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1",
     "section_tab_collections_KiNQ9B",
     "section_columns_ic49ct",
-    "179710803387af3f64"
+    "179710803387af3f64",
+    "1797966451d6c5457d"
   ]
 }
