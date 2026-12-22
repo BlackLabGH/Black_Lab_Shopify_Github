@@ -232,7 +232,7 @@
           "settings": {
             "accordion_heading": "Sizing & Fit",
             "heading_style": "font-heading",
-            "accordion_text": "<p>For the best fit, measure your dog while lying in their natural sleeping position, allowing an extra 4–6 inches for stretching and repositioning.</p><p><strong>Mattress Dimensions</strong></p><ul><li>Large: 36\" × 23\" × 5\"</li><li>X-Large: 48\" × 30\" × 5\"</li></ul><p>Consider sleeping habits rather than weight alone. Dogs who stretch out may prefer a larger bed.</p><p><strong>Between sizes? We recommend sizing up.</strong></p><p><strong>Designed to Grow With Their Needs</strong></p><p>Our modular design allows you to add a pillow, bolster, or interchangeable cover without replacing the underlying mattress. Simply select compatible components in your existing mattress size.</p>",
+            "accordion_text": "<p>For the best fit, measure your dog while lying in their natural sleeping position, allowing an extra 4–6 inches for stretching and repositioning.</p><h4>Mattress Dimensions</h4><ul><li>Large: 36\" × 23\" × 5\"</li><li>X-Large: 48\" × 30\" × 5\"</li></ul><p>Consider sleeping habits rather than weight alone. Dogs who stretch out may prefer a larger bed.</p><p><strong>Between sizes? We recommend sizing up.</strong></p><h4>Designed to Grow With Their Needs</h4><p>Our modular design allows you to add a pillow, bolster, or interchangeable cover without replacing the underlying mattress. Simply select compatible components in your existing mattress size.</p>",
             "accordion_page": "",
             "padding_bottom": 10
           }
@@ -266,7 +266,7 @@
           "settings": {
             "accordion_heading": "Why Fused Core™",
             "heading_style": "font-heading",
-            "accordion_text": "<p>A better bed starts at the core. Even waterproof fabrics can allow moisture to penetrate through traditionally sewn seams.</p><p>Our Fused Core™ mattress encases 4 inches of orthopedic foam in a heavy-duty waterproof shell with heat-welded seams, protecting the foam from spills, accidents and moisture.</p><p><strong>No sewn seams. No soaked foam. Just cleaner, longer-lasting comfort.</strong></p>",
+            "accordion_text": "<p>A better bed starts at the core. Even waterproof fabrics can allow moisture to penetrate through traditionally sewn seams.</p><p>Our Fused Core™ mattress encases 4 inches of orthopedic foam in a heavy-duty waterproof shell with heat-welded seams, protecting the foam from spills, accidents and moisture.</p><h4><strong>No sewn seams. No soaked foam. Just cleaner, longer-lasting comfort.</strong></h4>",
             "accordion_page": "",
             "padding_bottom": 10
           }
@@ -1017,6 +1017,7 @@
     },
     "7920b484-04a8-4a03-b011-ae299931e593": {
       "type": "section-divider",
+      "disabled": true,
       "settings": {
         "show_line": true,
         "width": "wrapper",
