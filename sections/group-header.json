@@ -135,7 +135,7 @@
         "text_size": 110,
         "letter_spacing": 0,
         "message_spacing": 100,
-        "bg_color": "#5e5c61",
+        "bg_color": "#373535",
         "gradient": "",
         "color": "#ffffff",
         "border_color": "#f7f7f7"
@@ -156,7 +156,7 @@
         "menu_alignment": "center",
         "header_icons_as_text": false,
         "highlight_item": "BUNDLES",
-        "highlight_item_color": "#CAA876",
+        "highlight_item_color": "#caa876",
         "header_transparent": true,
         "logo": "shopify://shop_images/Logo.png",
         "header_text_color": "white",
