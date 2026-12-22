@@ -631,7 +631,7 @@
       "name": "Text columns with images",
       "settings": {
         "title": "",
-        "align_text": "text-center",
+        "align_text": "text-left",
         "columns": 3,
         "show_images": true,
         "show_borders": false,
