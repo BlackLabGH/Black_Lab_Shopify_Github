@@ -642,7 +642,7 @@
         "text_size": 100,
         "bg_color_secondary": true,
         "color_borders": "#000",
-        "layout_mobile": "grid",
+        "layout_mobile": "carousel",
         "width": "wrapper",
         "padding_top": 60,
         "padding_bottom": 60
