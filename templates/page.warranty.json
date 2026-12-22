@@ -160,6 +160,7 @@
         },
         "button_VCgBxY": {
           "type": "button",
+          "disabled": true,
           "settings": {
             "button_text": "SUBMIT CLAIM",
             "button_link": "https://blacklabbrands.loopreturns.com/#/",
