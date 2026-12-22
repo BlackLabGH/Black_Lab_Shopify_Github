@@ -68,6 +68,14 @@
             "padding_bottom": 0
           }
         },
+        "text_wiTVQh": {
+          "type": "text",
+          "settings": {
+            "title": "<h5><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Our Commitment to You</strong></a></h5>",
+            "text_alignment": "left",
+            "padding_bottom": 0
+          }
+        },
         "icon_qLigMq": {
           "type": "icon",
           "settings": {
@@ -128,12 +136,64 @@
             "padding_bottom": 0
           }
         },
-        "text_wiTVQh": {
-          "type": "text",
+        "icon_CRwqci": {
+          "type": "icon",
           "settings": {
-            "title": "<h5><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Our Commitment to You</strong></a></h5>",
-            "text_alignment": "center",
-            "padding_bottom": 30
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 30,
+            "icon_text": "Water Proof Orthopedic Foam Mattress",
+            "text_size": 100,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "#FFFFFF",
+            "padding_bottom": 0
+          }
+        },
+        "icon_Vkg9ek": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 30,
+            "icon_text": "Fresher Between Washes",
+            "text_size": 100,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "#FFFFFF",
+            "padding_bottom": 0
+          }
+        },
+        "icon_rHMpCr": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 30,
+            "icon_text": "Made to be Washed",
+            "text_size": 100,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "#FFFFFF",
+            "padding_bottom": 0
+          }
+        },
+        "icon_CX3t7K": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 30,
+            "icon_text": "Comfort that Lasts",
+            "text_size": 100,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "#FFFFFF",
+            "padding_bottom": 18
           }
         },
         "product_accordion_6j4Enb": {
@@ -220,11 +280,15 @@
         "form",
         "upsell",
         "text_j6YdTE",
+        "text_wiTVQh",
         "icon_qLigMq",
         "icon_txDPAA",
         "icon_f78Xqw",
         "icon_EpxdGc",
-        "text_wiTVQh",
+        "icon_CRwqci",
+        "icon_Vkg9ek",
+        "icon_rHMpCr",
+        "icon_CX3t7K",
         "product_accordion_6j4Enb",
         "product_accordion_iybpaG",
         "product_accordion_EHMBKg",
