@@ -83,7 +83,7 @@
             "icon_color": "#FAFAFA",
             "icon_image": "shopify://shop_images/1_6699fa8f-f71f-4265-83d7-2723d1c5e549.png",
             "icon_width": 30,
-            "icon_text": "Ships Free I BLACK LIST members",
+            "icon_text": "Free Member Shipping*",
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
@@ -113,7 +113,7 @@
             "icon_color": "",
             "icon_image": "shopify://shop_images/10yr_w.png",
             "icon_width": 30,
-            "icon_text": "Comfort Guaranteed.",
+            "icon_text": "10-Year Mattress Guarantee",
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
@@ -136,6 +136,14 @@
             "padding_bottom": 10
           }
         },
+        "text_mkidqY": {
+          "type": "text",
+          "settings": {
+            "title": "<h6>*BLACK LST shipping terms apply.</h6>",
+            "text_alignment": "left",
+            "padding_bottom": 10
+          }
+        },
         "icon_CRwqci": {
           "type": "icon",
           "settings": {
@@ -143,7 +151,7 @@
             "icon_color": "",
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
-            "icon_text": "Water Proof  Foam Mattress",
+            "icon_text": "Waterproof at the Core.",
             "text_size": 90,
             "width": "full",
             "text_alignment": "left",
@@ -158,7 +166,7 @@
             "icon_color": "",
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
-            "icon_text": "Fresher Between Washes",
+            "icon_text": "Fresher Between Washes.",
             "text_size": 90,
             "width": "full",
             "text_alignment": "left",
@@ -181,27 +189,42 @@
             "padding_bottom": 0
           }
         },
-        "icon_CX3t7K": {
+        "icon_ncADFR": {
           "type": "icon",
           "settings": {
             "icon_name": "check",
             "icon_color": "",
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 30,
-            "icon_text": "Comfort that Lasts",
+            "icon_text": "Lasting Orthopedic Comfort.",
             "text_size": 90,
             "width": "full",
             "text_alignment": "left",
             "bg_color": "#FFFFFF",
-            "padding_bottom": 18
+            "padding_bottom": 0
+          }
+        },
+        "icon_nPGCkf": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 30,
+            "icon_text": "Designed to Adapt.",
+            "text_size": 90,
+            "width": "full",
+            "text_alignment": "left",
+            "bg_color": "#FFFFFF",
+            "padding_bottom": 10
           }
         },
         "product_accordion_6j4Enb": {
           "type": "product_accordion",
           "settings": {
-            "accordion_heading": "Features",
-            "heading_style": "font-body",
-            "accordion_text": "<p>Give your dog the ultimate comfort and support with the <strong>DEN Round Tough Dog Bed</strong>. Featuring an orthopedic foam mattress with a quilted liner for plush, soft support, it ensures your pup has a cozy place to rest. The bolstered sides offer added support for your dog's head and spine, while the bed’s water- and scratch-resistant StayFresh™ fabric helps keep it clean and fresh between washes. With a removable, machine-washable cover, maintenance is easy, and the non-skid bottom ensures the bed stays in place, even with active sleepers.</p>",
+            "accordion_heading": "Features & Benefits",
+            "heading_style": "font-heading",
+            "accordion_text": "<ul><li><strong>Waterproof at the Core.</strong> Heat-welded Fused Core™ construction keeps moisture out of the orthopedic foam.</li><li><strong>Tough by Design.</strong> Multi-layer Eco-Tough™ fabric engineered for everyday durability.</li><li><strong>Lasting Comfort.</strong> 4-inch orthopedic foam paired with a quilted comfort layer.</li><li><strong>Fresher Between Washes.</strong> Polygiene® StayFresh technology inhibits the growth of odor-causing bacteria.</li><li><strong>Made to Be Washed.</strong> Removable, machine-washable cover designed for repeated laundering.</li><li><strong>Designed to Adapt.</strong> Interchangeable covers, pillows and bolsters let you customize their comfort.</li><li><strong>Stays in Place.</strong> Non-skid bottom helps prevent unwanted movement.</li><li><strong>Replace Less.</strong> Independently replaceable components extend the useful life of your bed.</li></ul><p><strong>Built to Last. Designed to Adapt. Made to Be Used.</strong></p>",
             "accordion_page": "",
             "padding_bottom": 10
           }
@@ -216,8 +239,8 @@
         "product_accordion_iybpaG": {
           "type": "product_accordion",
           "settings": {
-            "accordion_heading": "Tech Specs + Materials",
-            "heading_style": "font-body",
+            "accordion_heading": "Materials & Specifications",
+            "heading_style": "font-heading",
             "accordion_text": "<p>Give your dog the ultimate comfort and support with the <strong>DEN Round Tough Dog Bed</strong>. Featuring an orthopedic foam mattress with a quilted liner for plush, soft support, it ensures your pup has a cozy place to rest. The bolstered sides offer added support for your dog's head and spine, while the bed’s water- and scratch-resistant StayFresh™ fabric helps keep it clean and fresh between washes. With a removable, machine-washable cover, maintenance is easy, and the non-skid bottom ensures the bed stays in place, even with active sleepers.</p>",
             "accordion_page": "",
             "padding_bottom": 10
@@ -234,7 +257,7 @@
           "type": "product_accordion",
           "settings": {
             "accordion_heading": "Warranty & Ownership Benefits",
-            "heading_style": "font-body",
+            "heading_style": "font-heading",
             "accordion_text": "<p>Built to last. Backed by Black Lab.</p><p><strong>10-Year Mattress Quality Guarantee</strong><br/>Long-lasting orthopedic support, backed by our 10-year guarantee against excessive flattening.</p><p><strong>30-Day Manufacturer’s Warranty</strong><br/>Protection against defects in materials and workmanship.</p><p><strong>Renew for Life™</strong><br/>BLACK LIST members save 20% on eligible replacement components. Replace only what you need, not the entire bed.</p><p><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\">View Full Warranty & Program Terms</a></p>",
             "accordion_page": "",
             "padding_bottom": 20
@@ -251,6 +274,14 @@
           "type": "custom_code",
           "settings": {
             "custom_code": "<div class=\"bl-reviews\" aria-label=\"Customer testimonials\">\n  <style>\n    .bl-reviews {\n      /* Change colors and sizing here */\n      --star-color: #b7aa76;\n      --name-color: #171717;\n      --review-color: #333333;\n      --arrow-color: #171717;\n      --background-color: #ffffff;\n      --text-size: 14px;\n\n      position: relative;\n      width: 100%;\n      padding: 18px 0;\n      background: var(--background-color);\n      box-sizing: border-box;\n    }\n\n    .bl-reviews *,\n    .bl-reviews *::before,\n    .bl-reviews *::after {\n      box-sizing: border-box;\n    }\n\n    .bl-reviews__track {\n      display: flex;\n      overflow-x: auto;\n      scroll-snap-type: x mandatory;\n      scrollbar-width: none;\n      margin: 0 34px;\n      -webkit-overflow-scrolling: touch;\n    }\n\n    .bl-reviews__track::-webkit-scrollbar {\n      display: none;\n    }\n\n    .bl-reviews__slide {\n      flex: 0 0 100%;\n      min-width: 0;\n      scroll-snap-align: start;\n      scroll-snap-stop: always;\n      padding: 0 6px;\n    }\n\n    .bl-reviews__heading {\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 6px;\n    }\n\n    .bl-reviews__stars {\n      color: var(--star-color);\n      font-size: 19px;\n      line-height: 1;\n      letter-spacing: 1px;\n      white-space: nowrap;\n    }\n\n    .bl-reviews__name {\n      color: var(--name-color);\n      font-family: inherit;\n      font-size: var(--text-size);\n      font-weight: 700;\n      line-height: 1.4;\n    }\n\n    .bl-reviews__copy {\n      color: var(--review-color);\n      font-family: inherit;\n      font-size: var(--text-size);\n      line-height: 1.55;\n      overflow-wrap: anywhere;\n    }\n\n    .bl-reviews__copy p {\n      margin: 0 0 10px;\n    }\n\n    .bl-reviews__copy p:last-child {\n      margin-bottom: 0;\n    }\n\n    .bl-reviews__arrow {\n      position: absolute;\n      top: 50%;\n      transform: translateY(-50%);\n      display: grid;\n      place-items: center;\n      width: 32px;\n      height: 44px;\n      padding: 0;\n      border: 0;\n      border-radius: 0;\n      background: transparent;\n      color: var(--arrow-color);\n      cursor: pointer;\n      appearance: none;\n      z-index: 1;\n    }\n\n    .bl-reviews__arrow--previous { left: 0; }\n    .bl-reviews__arrow--next { right: 0; }\n\n    .bl-reviews__arrow svg {\n      width: 18px;\n      height: 18px;\n      fill: none;\n      stroke: currentColor;\n      stroke-width: 2;\n      pointer-events: none;\n    }\n\n    .bl-reviews__arrow:focus-visible,\n    .bl-reviews__track:focus-visible {\n      outline: 2px solid var(--arrow-color);\n      outline-offset: 2px;\n    }\n\n    .bl-reviews__status {\n      position: absolute;\n      width: 1px;\n      height: 1px;\n      padding: 0;\n      margin: -1px;\n      overflow: hidden;\n      clip-path: inset(50%);\n      white-space: nowrap;\n      border: 0;\n    }\n  </style>\n\n  <button\n    class=\"bl-reviews__arrow bl-reviews__arrow--previous\"\n    type=\"button\"\n    aria-label=\"Previous review\"\n    onclick=\"this.parentElement.blReviewMove(-1)\"\n  >\n    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n      <path d=\"m15 5-7 7 7 7\"></path>\n    </svg>\n  </button>\n\n  <div\n    class=\"bl-reviews__track\"\n    tabindex=\"0\"\n    role=\"region\"\n    aria-roledescription=\"carousel\"\n    aria-label=\"Reviews. Swipe or use the arrow keys to browse.\"\n  >\n    <!-- REVIEW 1: Replace the sample name and copy -->\n    <div class=\"bl-reviews__slide\" role=\"group\"\n         aria-roledescription=\"slide\" aria-label=\"1 of 3\">\n      <div class=\"bl-reviews__heading\">\n        <span class=\"bl-reviews__stars\" role=\"img\"\n              aria-label=\"5 out of 5 stars\">★★★★★</span>\n        <span class=\"bl-reviews__name\">Sarah M.</span>\n      </div>\n      <div class=\"bl-reviews__copy\">\n        <p><strong>Worth the investment.</strong></p>\n        <p>“Not cheap, but you can immediately tell where the money went. Easily the nicest dog bed we've owned.”</p>\n      </div>\n    </div>\n\n    <!-- REVIEW 2 -->\n    <div class=\"bl-reviews__slide\" role=\"group\"\n         aria-roledescription=\"slide\" aria-label=\"2 of 3\">\n      <div class=\"bl-reviews__heading\">\n        <span class=\"bl-reviews__stars\" role=\"img\"\n              aria-label=\"5 out of 5 stars\">★★★★★</span>\n        <span class=\"bl-reviews__name\">Jennifer R.</span>\n      </div>\n      <div class=\"bl-reviews__copy\">\n        <p><strong>Finally, a bed that's easy to keep clean.</strong></p>\n        <p>“Love that I can wash the cover without worrying about what's soaking into the mattress underneath.”</p>\n      </div>\n    </div>\n\n    <!-- REVIEW 3 -->\n    <div class=\"bl-reviews__slide\" role=\"group\"\n         aria-roledescription=\"slide\" aria-label=\"3 of 3\">\n      <div class=\"bl-reviews__heading\">\n        <span class=\"bl-reviews__stars\" role=\"img\"\n              aria-label=\"5 out of 5 stars\">★★★★★</span>\n        <span class=\"bl-reviews__name\">Michael T.</span>\n      </div>\n      <div class=\"bl-reviews__copy\">\n        <p><strong>So much smarter than other beds.</strong></p>\n        <p>“Being able to replace the cover instead of throwing away the entire bed just makes sense.”</p>\n      </div>\n    </div>\n\n  <button\n    class=\"bl-reviews__arrow bl-reviews__arrow--next\"\n    type=\"button\"\n    aria-label=\"Next review\"\n    onclick=\"this.parentElement.blReviewMove(1)\"\n  >\n    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n      <path d=\"m9 5 7 7-7 7\"></path>\n    </svg>\n  </button>\n\n  <span class=\"bl-reviews__status\" aria-live=\"polite\"></span>\n\n  <script>\n    (function () {\n      function initializeReviews() {\n        document.querySelectorAll('.bl-reviews').forEach(function (root) {\n          if (root.dataset.ready === 'true') return;\n          root.dataset.ready = 'true';\n\n          var track = root.querySelector('.bl-reviews__track');\n          var slides = track.querySelectorAll('.bl-reviews__slide');\n          var status = root.querySelector('.bl-reviews__status');\n          var timer;\n\n          function currentIndex() {\n            var trackLeft = track.getBoundingClientRect().left;\n            var closest = 0;\n            var distance = Infinity;\n\n            slides.forEach(function (slide, index) {\n              var gap = Math.abs(\n                slide.getBoundingClientRect().left - trackLeft\n              );\n              if (gap < distance) {\n                distance = gap;\n                closest = index;\n              }\n            });\n\n            return closest;\n          }\n\n          root.blReviewMove = function (direction) {\n            var next = (\n              currentIndex() + direction + slides.length\n            ) % slides.length;\n\n            var offset =\n              slides[next].getBoundingClientRect().left -\n              slides[0].getBoundingClientRect().left;\n\n            track.scrollTo({\n              left: offset,\n              behavior: window.matchMedia(\n                '(prefers-reduced-motion: reduce)'\n              ).matches ? 'auto' : 'smooth'\n            });\n          };\n\n          track.addEventListener('keydown', function (event) {\n            if (event.key === 'ArrowRight' ||\n                event.key === 'ArrowLeft') {\n              event.preventDefault();\n              root.blReviewMove(event.key === 'ArrowRight' ? 1 : -1);\n            }\n          });\n\n          track.addEventListener('scroll', function () {\n            clearTimeout(timer);\n            timer = setTimeout(function () {\n              status.textContent =\n                'Review ' + (currentIndex() + 1) +\n                ' of ' + slides.length;\n            }, 150);\n          });\n\n          slides.forEach(function (slide, index) {\n            slide.setAttribute(\n              'aria-label', (index + 1) + ' of ' + slides.length\n            );\n          });\n\n          root.querySelectorAll('.bl-reviews__arrow')\n            .forEach(function (button) {\n              button.hidden = slides.length < 2;\n            });\n        });\n      }\n\n      initializeReviews();\n\n      if (!window.blReviewsEditorListener) {\n        document.addEventListener(\n          'shopify:section:load', initializeReviews\n        );\n        window.blReviewsEditorListener = true;\n      }\n    })();\n  </script>\n</div>",
+            "padding_bottom": 20
+          }
+        },
+        "text_TgnziP": {
+          "type": "text",
+          "settings": {
+            "title": "<h2><strong>Built to Last. Designed to Adapt.</strong></h2><p>Made to Be Used.</p>",
+            "text_alignment": "center",
             "padding_bottom": 20
           }
         },
@@ -312,10 +343,12 @@
         "icon_txDPAA",
         "icon_f78Xqw",
         "icon_EpxdGc",
+        "text_mkidqY",
         "icon_CRwqci",
         "icon_Vkg9ek",
         "icon_rHMpCr",
-        "icon_CX3t7K",
+        "icon_ncADFR",
+        "icon_nPGCkf",
         "product_accordion_6j4Enb",
         "divider_9UTNpg",
         "product_accordion_iybpaG",
@@ -323,6 +356,7 @@
         "product_accordion_EHMBKg",
         "divider_AzPLM6",
         "custom_code_xg64nF",
+        "text_TgnziP",
         "36e9da1b-5922-4ee3-83f3-d867cd6f0ada",
         "32a6299f-bf6b-46ad-aaf9-942465ef054c",
         "00ed2897-4063-4deb-a02a-e43f9c36f1f8",
@@ -382,7 +416,7 @@
         "text_4bWdaM": {
           "type": "text",
           "settings": {
-            "text": "<p>We built the Signature line to redefine what a dog bed can be. Exceptional comfort, uncompromising protection, and the freedom to adapt. A smarter investment in lasting comfort. Replace less, refresh whenever you want, and keep their favorite spot.</p>",
+            "text": "<p>We built the Signature line to push the limits of what a dog bed can be. Exceptional comfort, uncompromising protection, and the freedom to adapt. A smarter investment in their everyday comfort.</p>",
             "size": 100
           }
         },
