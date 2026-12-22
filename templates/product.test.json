@@ -425,7 +425,7 @@
       "settings": {
         "show_spacer_lines": true,
         "text_position": "left",
-        "bg_color_secondary": false,
+        "bg_color_secondary": true,
         "text_color": "text-dark",
         "width": "wrapper--narrow",
         "padding_top": 60,
@@ -546,7 +546,7 @@
         "mobile_aspect_ratio": 0.8,
         "heading_size": 120,
         "text_size": 100,
-        "bg_color_secondary": false,
+        "bg_color_secondary": true,
         "color_borders": "#000",
         "layout_mobile": "grid",
         "width": "wrapper",
