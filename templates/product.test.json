@@ -56,7 +56,7 @@
               "fused-core™-headrest-pillow",
               "fused-core™-bolster-add-on"
             ],
-            "padding_bottom": 20
+            "padding_bottom": 10
           }
         },
         "text_j6YdTE": {
@@ -72,14 +72,29 @@
           "type": "icon",
           "settings": {
             "icon_name": "truck",
-            "icon_color": "",
+            "icon_color": "#FAFAFA",
             "icon_image": "shopify://shop_images/1_6699fa8f-f71f-4265-83d7-2723d1c5e549.png",
-            "icon_width": 40,
-            "icon_text": "Ships free for BLACK LIST members",
+            "icon_width": 30,
+            "icon_text": "Ships Free I BLACK LIST members",
             "text_size": 65,
             "width": "half",
             "text_alignment": "left",
-            "bg_color": "#ffffff",
+            "bg_color": "#F4F4F4",
+            "padding_bottom": 0
+          }
+        },
+        "icon_txDPAA": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "#FAFAFA",
+            "icon_image": "shopify://shop_images/3_f02d47ff-552d-4b3f-b5fe-943725536e20.png",
+            "icon_width": 30,
+            "icon_text": "Quality Guaranteed.",
+            "text_size": 70,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#F4F4F4",
             "padding_bottom": 0
           }
         },
@@ -88,13 +103,13 @@
           "settings": {
             "icon_name": "clock",
             "icon_color": "",
-            "icon_image": "shopify://shop_images/4_b43a042f-b263-4e65-869d-d6ecdc20c209.png",
-            "icon_width": 40,
-            "icon_text": "30-day returns",
+            "icon_image": "shopify://shop_images/10yr_w.png",
+            "icon_width": 30,
+            "icon_text": "Comfort Guaranteed.",
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
-            "bg_color": "#ffffff",
+            "bg_color": "#F4F4F4",
             "padding_bottom": 0
           }
         },
@@ -103,29 +118,22 @@
           "settings": {
             "icon_name": "check",
             "icon_color": "",
-            "icon_image": "shopify://shop_images/3_1f85c5d5-5f51-4275-97db-f7c7ed5ab175.png",
-            "icon_width": 40,
+            "icon_image": "shopify://shop_images/renew_w.png",
+            "icon_width": 30,
             "icon_text": "Renew for Life™",
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
-            "bg_color": "#ffffff",
-            "padding_bottom": 14
+            "bg_color": "#F4F4F4",
+            "padding_bottom": 0
           }
         },
-        "icon_txDPAA": {
-          "type": "icon",
+        "text_wiTVQh": {
+          "type": "text",
           "settings": {
-            "icon_name": "check",
-            "icon_color": "",
-            "icon_image": "shopify://shop_images/2_70f9ccfb-3fbb-4658-bcb8-9d54a76a6c3b.png",
-            "icon_width": 40,
-            "icon_text": "Fast order processing",
-            "text_size": 70,
-            "width": "half",
-            "text_alignment": "left",
-            "bg_color": "#ffffff",
-            "padding_bottom": 14
+            "title": "<h6><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Learn More</strong></a></h6>",
+            "text_alignment": "center",
+            "padding_bottom": 30
           }
         },
         "product_accordion_6j4Enb": {
@@ -213,9 +221,10 @@
         "upsell",
         "text_j6YdTE",
         "icon_qLigMq",
+        "icon_txDPAA",
         "icon_f78Xqw",
         "icon_EpxdGc",
-        "icon_txDPAA",
+        "text_wiTVQh",
         "product_accordion_6j4Enb",
         "product_accordion_iybpaG",
         "product_accordion_EHMBKg",
