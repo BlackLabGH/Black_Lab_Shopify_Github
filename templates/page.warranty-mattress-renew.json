@@ -158,6 +158,7 @@
         "text_AYUygW",
         "button_WMTCGf"
       ],
+      "disabled": true,
       "settings": {
         "show_spacer_lines": true,
         "text_position": "left",
@@ -198,7 +199,6 @@
         },
         "text_K9mJrH": {
           "type": "text",
-          "disabled": true,
           "settings": {
             "text": "<p>If you've purchased a chew proof metal frame product, rest assured that our warranty covers the full replacement value of the item.</p>",
             "size": 100
@@ -261,6 +261,7 @@
         "text_KpRGFV",
         "button_7Vqjtt"
       ],
+      "disabled": true,
       "settings": {
         "show_spacer_lines": true,
         "text_position": "left",
@@ -325,6 +326,7 @@
         },
         "button_MnA6aL": {
           "type": "button",
+          "disabled": true,
           "settings": {
             "button_text": "EXPLORE RENEW FOR LIFE™",
             "button_link": "",
