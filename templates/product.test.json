@@ -1556,7 +1556,7 @@
         "collection_button_style": "btn--solid",
         "collection_button_size": "btn--small",
         "bg_color_secondary": false,
-        "width": "wrapper--full-padded",
+        "width": "wrapper",
         "padding_top": 60,
         "padding_bottom": 60
       }
