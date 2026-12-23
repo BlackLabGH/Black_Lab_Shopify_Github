@@ -1026,6 +1026,29 @@
         "bg_color": ""
       }
     },
+    "section_video_9h6LtB": {
+      "type": "section-video",
+      "name": "Video",
+      "settings": {
+        "video_height": "four-fifty-height",
+        "text_position": "middle-center",
+        "video_link_bg": "https://cdn.shopify.com/videos/c/o/v/27987671c5d44be787a27dca87cf9fce.mp4",
+        "video_link": "",
+        "overlay_opacity": 10,
+        "text_color": "text-light",
+        "title": "",
+        "heading_highlight_type": "italics",
+        "highlight_color": "#D43747",
+        "highlight_text_color": "#000",
+        "text": "",
+        "heading_size": 100,
+        "button_text": "",
+        "button_link": "",
+        "button_color": "btn--white",
+        "button_style": "btn--solid-border",
+        "button_size": "btn--small"
+      }
+    },
     "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2": {
       "type": "section-accordions",
       "blocks": {
@@ -1582,6 +1605,7 @@
     "7afb2145-a6e6-4329-a5cb-272756f38336",
     "overlapping-images-1",
     "7920b484-04a8-4a03-b011-ae299931e593",
+    "section_video_9h6LtB",
     "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2",
     "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1",
     "section_tab_collections_KiNQ9B",
