@@ -1481,6 +1481,26 @@
       ],
       "settings": {}
     },
+    "17979665047637d307": {
+      "type": "apps",
+      "blocks": {
+        "reelup_shoppable_videos_reels_reelup_playlist_A3hBYN": {
+          "type": "shopify://apps/reelup-shoppable-videos-reels/blocks/reelup_playlist/a8ec9e4d-d192-44f7-9c23-595f9ee7dd5b",
+          "settings": {
+            "playlist_id": "rl_pl_17016"
+          }
+        }
+      },
+      "block_order": [
+        "reelup_shoppable_videos_reels_reelup_playlist_A3hBYN"
+      ],
+      "settings": {
+        "bg_color": "",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
     "section_tab_collections_UiK3Gg": {
       "type": "section-tab-collections",
       "blocks": {
@@ -1541,6 +1561,32 @@
         "padding_bottom": 60
       }
     },
+    "179803566894f9af11": {
+      "type": "apps",
+      "blocks": {
+        "reelup_shoppable_videos_reels_reelup_product_slider_rgfMFC": {
+          "type": "shopify://apps/reelup-shoppable-videos-reels/blocks/reelup_product_slider/a8ec9e4d-d192-44f7-9c23-595f9ee7dd5b",
+          "settings": {}
+        },
+        "reelup_shoppable_videos_reels_reelup_stories_4rAMQ8": {
+          "type": "shopify://apps/reelup-shoppable-videos-reels/blocks/reelup_stories/a8ec9e4d-d192-44f7-9c23-595f9ee7dd5b",
+          "settings": {
+            "section_id": "rl_st_2433"
+          }
+        }
+      },
+      "block_order": [
+        "reelup_shoppable_videos_reels_reelup_product_slider_rgfMFC",
+        "reelup_shoppable_videos_reels_reelup_stories_4rAMQ8"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
     "section_divider_akTFBa": {
       "type": "section-divider",
       "name": "Divider",
@@ -1569,26 +1615,6 @@
         "padding_top": 60,
         "padding_bottom": 40
       }
-    },
-    "17979665047637d307": {
-      "type": "apps",
-      "blocks": {
-        "reelup_shoppable_videos_reels_reelup_playlist_A3hBYN": {
-          "type": "shopify://apps/reelup-shoppable-videos-reels/blocks/reelup_playlist/a8ec9e4d-d192-44f7-9c23-595f9ee7dd5b",
-          "settings": {
-            "playlist_id": ""
-          }
-        }
-      },
-      "block_order": [
-        "reelup_shoppable_videos_reels_reelup_playlist_A3hBYN"
-      ],
-      "settings": {
-        "bg_color": "",
-        "width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
     }
   },
   "order": [
@@ -1612,9 +1638,10 @@
     "section_columns_ic49ct",
     "179710803387af3f64",
     "1797966451d6c5457d",
+    "17979665047637d307",
     "section_tab_collections_UiK3Gg",
+    "179803566894f9af11",
     "section_divider_akTFBa",
-    "section_newsletter_pQhNUW",
-    "17979665047637d307"
+    "section_newsletter_pQhNUW"
   ]
 }
