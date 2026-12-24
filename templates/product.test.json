@@ -84,7 +84,7 @@
             "icon_color": "#fafafa",
             "icon_image": "shopify://shop_images/shipping_G.png",
             "icon_width": 30,
-            "icon_text": "Free Member Shipping*",
+            "icon_text": "Free Member Shipping",
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
@@ -99,7 +99,7 @@
             "icon_color": "#fafafa",
             "icon_image": "shopify://shop_images/30_day.png",
             "icon_width": 30,
-            "icon_text": "30-Day Returns*",
+            "icon_text": "30-Day Returns",
             "text_size": 70,
             "width": "half",
             "text_alignment": "left",
@@ -139,10 +139,19 @@
         },
         "text_mkidqY": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "title": "<h6>*Shipping and returns terms apply.</h6>",
             "text_alignment": "center",
             "padding_bottom": 10
+          }
+        },
+        "text_GfP4mc": {
+          "type": "text",
+          "settings": {
+            "title": "<h4>A Smarter Investment in Comfort.</h4>",
+            "text_alignment": "left",
+            "padding_bottom": 0
           }
         },
         "divider_djip7K": {
@@ -189,7 +198,7 @@
             "icon_color": "",
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 20,
-            "icon_text": "Made to Be Washed",
+            "icon_text": "Made to Be Washed.",
             "text_size": 80,
             "width": "half",
             "text_alignment": "left",
@@ -393,6 +402,7 @@
         "icon_f78Xqw",
         "icon_EpxdGc",
         "text_mkidqY",
+        "text_GfP4mc",
         "divider_djip7K",
         "icon_CRwqci",
         "icon_Vkg9ek",
