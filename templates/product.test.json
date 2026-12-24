@@ -176,6 +176,36 @@
             "padding_bottom": 0
           }
         },
+        "icon_nPGCkf": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 20,
+            "icon_text": "Designed to Adapt.",
+            "text_size": 80,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#ffffff",
+            "padding_bottom": 0
+          }
+        },
+        "icon_ncADFR": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 20,
+            "icon_text": "Lasting Orthopedic Comfort.",
+            "text_size": 80,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#ffffff",
+            "padding_bottom": 0
+          }
+        },
         "icon_Vkg9ek": {
           "type": "icon",
           "settings": {
@@ -203,37 +233,22 @@
             "width": "half",
             "text_alignment": "left",
             "bg_color": "#ffffff",
-            "padding_bottom": 0
+            "padding_bottom": 10
           }
         },
-        "icon_ncADFR": {
+        "icon_8aDKNb": {
           "type": "icon",
           "settings": {
             "icon_name": "check",
             "icon_color": "",
             "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
             "icon_width": 20,
-            "icon_text": "Lasting Orthopedic Comfort.",
+            "icon_text": "Crate-Friendly.",
             "text_size": 80,
             "width": "half",
             "text_alignment": "left",
             "bg_color": "#ffffff",
-            "padding_bottom": 0
-          }
-        },
-        "icon_nPGCkf": {
-          "type": "icon",
-          "settings": {
-            "icon_name": "check",
-            "icon_color": "",
-            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
-            "icon_width": 20,
-            "icon_text": "Designed to Adapt.",
-            "text_size": 80,
-            "width": "full",
-            "text_alignment": "left",
-            "bg_color": "#ffffff",
-            "padding_bottom": 20
+            "padding_bottom": 10
           }
         },
         "product_accordion_KrGpbA": {
@@ -405,10 +420,11 @@
         "text_GfP4mc",
         "divider_djip7K",
         "icon_CRwqci",
+        "icon_nPGCkf",
+        "icon_ncADFR",
         "icon_Vkg9ek",
         "icon_rHMpCr",
-        "icon_ncADFR",
-        "icon_nPGCkf",
+        "icon_8aDKNb",
         "product_accordion_KrGpbA",
         "divider_WmP4Ak",
         "product_accordion_6j4Enb",
