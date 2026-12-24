@@ -256,7 +256,7 @@
           "settings": {
             "accordion_heading": "Sizing & Fit",
             "heading_style": "font-heading",
-            "accordion_text": "<p>For the best fit, measure your dog while lying in their natural sleeping position, allowing an extra 4–6 inches for stretching and repositioning.</p><h4>Mattress Dimensions</h4><ul><li>Large: 36\" × 23\" × 5\"</li><li>X-Large: 48\" × 30\" × 5\"</li></ul><p>Consider sleeping habits rather than weight alone. Dogs who stretch out may prefer a larger bed.</p><p><strong>Between sizes? We recommend sizing up.</strong></p><h4>Designed to Grow With Their Needs</h4><p>Our modular design allows you to add a pillow, bolster, or interchangeable cover without replacing the underlying mattress. Simply select compatible components in your existing mattress size.</p>",
+            "accordion_text": "<p>For the best fit, measure your dog while lying in their natural sleeping position, allowing an extra 4–6 inches for stretching and repositioning.</p><p><strong>Finished Bed Dimensions</strong></p><ul><li>Large: 36\" × 23\" × 5\"</li><li>X-Large: 48\" × 30\" × 5\"</li></ul><p>Consider sleeping habits rather than weight alone. Dogs who stretch out may prefer a larger bed.</p><p><strong>Between sizes? We recommend sizing up.</strong></p><h4>Designed to Grow With Their Needs</h4><p>Our modular design allows you to add a pillow, bolster, or interchangeable cover without replacing the underlying mattress. Simply select compatible components in your existing mattress size.</p>",
             "accordion_page": "",
             "padding_bottom": 10
           }
@@ -801,146 +801,6 @@
         "padding_bottom": 60
       }
     },
-    "section_split_images_faqrfc": {
-      "type": "section-split-images",
-      "blocks": {
-        "image_XHAyUn": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Utility_Waterproof_Bed_Labrador.png"
-          }
-        },
-        "image_YyqKmw": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/moisture_protection.png"
-          }
-        }
-      },
-      "block_order": [
-        "image_XHAyUn",
-        "image_YyqKmw"
-      ],
-      "disabled": true,
-      "name": "Split images",
-      "settings": {
-        "image_height": "six-fifty-height",
-        "enable_mobile_height": false,
-        "mobile_image_height": "six-fifty-height-mobile",
-        "mobile_layout": "split",
-        "text_position": "middle-center",
-        "overlay_opacity": 10,
-        "width": "wrapper--narrow",
-        "text_color": "text-light",
-        "title": "",
-        "heading_highlight_type": "italics",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000",
-        "heading_size": 120,
-        "text": "",
-        "button_1_text": "",
-        "button_1_link": "",
-        "button_1_color": "btn--white",
-        "button_1_style": "btn--solid-border",
-        "button_1_size": "btn--small",
-        "button_2_text": "",
-        "button_2_link": "",
-        "button_2_color": "btn--black",
-        "button_2_style": "btn--solid",
-        "button_2_size": "btn--small"
-      }
-    },
-    "section_video_bJfepe": {
-      "type": "section-video",
-      "disabled": true,
-      "name": "Video",
-      "settings": {
-        "video_height": "four-fifty-height",
-        "text_position": "middle-center",
-        "video_link_bg": "https://cdn.shopify.com/videos/c/o/v/bb438cd5d29f45539351994bbddaea6e.mp4",
-        "video_link": "",
-        "overlay_opacity": 10,
-        "text_color": "text-light",
-        "title": "",
-        "heading_highlight_type": "italics",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000",
-        "text": "",
-        "heading_size": 100,
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--white",
-        "button_style": "btn--solid-border",
-        "button_size": "btn--small"
-      }
-    },
-    "section_split_images_Lt7jaQ": {
-      "type": "section-split-images",
-      "blocks": {
-        "image_MfMGDB": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Waterproof_orthopedic_dog_bed_being_rinsed_clean.png"
-          }
-        },
-        "image_y6EC9t": {
-          "type": "image",
-          "disabled": true,
-          "settings": {
-            "image": "shopify://shop_images/moisture_protection.png"
-          }
-        }
-      },
-      "block_order": [
-        "image_MfMGDB",
-        "image_y6EC9t"
-      ],
-      "disabled": true,
-      "name": "Split images",
-      "settings": {
-        "image_height": "six-fifty-height",
-        "enable_mobile_height": false,
-        "mobile_image_height": "six-fifty-height-mobile",
-        "mobile_layout": "split",
-        "text_position": "middle-center",
-        "overlay_opacity": 10,
-        "width": "wrapper--narrow",
-        "text_color": "text-light",
-        "title": "",
-        "heading_highlight_type": "italics",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000",
-        "heading_size": 120,
-        "text": "",
-        "button_1_text": "",
-        "button_1_link": "",
-        "button_1_color": "btn--white",
-        "button_1_style": "btn--solid-border",
-        "button_1_size": "btn--small",
-        "button_2_text": "",
-        "button_2_link": "",
-        "button_2_color": "btn--black",
-        "button_2_style": "btn--solid",
-        "button_2_size": "btn--small"
-      }
-    },
-    "section_image_nG7jhj": {
-      "type": "section-image",
-      "disabled": true,
-      "name": "Image",
-      "settings": {
-        "image": "shopify://shop_images/Waterproof_orthopedic_dog_bed_being_rinsed_clean.png",
-        "height": "original-height",
-        "enable_mobile_height": false,
-        "mobile_height": "original-height-mobile",
-        "enable_stretch": true,
-        "image_position": "center",
-        "bg_color_secondary": false,
-        "width": "wrapper--full",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "related": {
       "type": "related-products",
       "disabled": true,
@@ -949,94 +809,6 @@
         "product_recommendations_heading": "You May Also Like",
         "bg_color": "",
         "width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
-    "section_image_with_text_Pwa73x": {
-      "type": "section-image-with-text",
-      "disabled": true,
-      "settings": {
-        "section_height": "five-fifty-height",
-        "layout": "inline",
-        "image_location": "left",
-        "image_width": "standard",
-        "image": "shopify://shop_images/blackcoregolden.png",
-        "subheading": "TARPAULIN WITH FUSED SEAMS",
-        "title": "<p>UltraTough. Waterproof Mattress</p>",
-        "heading_highlight_type": "highlight-color",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "heading_size": 130,
-        "content": "<p>Introducing our Fused Core™ Mattress, the first of its kind. Single-piece construction, this ultra-durable marvel offers unmatched orthopedic support for your pup. Unlike traditional mattresses, it's heavy-duty fabric and fused seams are designed to withstand water, slobber, drool, accidents, and more. Keeping all moisture away from the foam inside. Worry-free comfort guaranteed. Included pillow top mattress cover ads cloud-like comfort.</p>",
-        "text_alignment": "left",
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--black",
-        "button_style": "btn--solid",
-        "button_size": "btn--small",
-        "video_link": "",
-        "text_color": "text-dark",
-        "bg_color": "#f7f7f7",
-        "gradient": "",
-        "section_width": "wrapper--full-padded",
-        "padding_top": 10,
-        "padding_bottom": 10
-      }
-    },
-    "7afb2145-a6e6-4329-a5cb-272756f38336": {
-      "type": "section-video",
-      "disabled": true,
-      "settings": {
-        "video_height": "four-fifty-height",
-        "text_position": "middle-center",
-        "video_link_bg": "",
-        "video_link": "",
-        "image": "shopify://shop_images/road-lined-with-misty-fog-and-green-trees.jpg",
-        "overlay_opacity": 10,
-        "text_color": "text-light",
-        "title": "",
-        "heading_highlight_type": "italics",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "text": "",
-        "heading_size": 100,
-        "button_text": "PLAY",
-        "button_link": "",
-        "button_color": "btn--black",
-        "button_style": "btn--solid-border",
-        "button_size": "btn--small"
-      }
-    },
-    "overlapping-images-1": {
-      "type": "section-overlapping-images",
-      "disabled": true,
-      "settings": {
-        "text_position": "left",
-        "text_alignment": "center",
-        "images_width": 750,
-        "images_offset": 60,
-        "image_1": "shopify://shop_images/business_1200x800_01fb76fb-5a80-479b-bb01-c8c2a6da7fd4.webp",
-        "image_link_1": "",
-        "image_2": "shopify://shop_images/sewing_1200x800_4b4bcdd2-b75d-4c23-aed2-1a267ee7199f.webp",
-        "image_link_2": "",
-        "hide_image_2": false,
-        "title": "<p>Our Story, Our Promise</p>",
-        "heading_highlight_type": "circle",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "description": "<p>You can find cheaper but you won't find better</p>",
-        "heading_size": 100,
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--black",
-        "button_style": "btn--primary btn--small",
-        "button_size": "btn--small",
-        "video_text": "",
-        "video_link": "",
-        "bg_color_secondary": false,
-        "gradient": "",
-        "width": "wrapper--full-padded",
         "padding_top": 60,
         "padding_bottom": 60
       }
@@ -1340,7 +1112,7 @@
             "tab_collection": "fused-core™-add-ons",
             "number_of_products": 6,
             "show_image": false,
-            "overlay_opacity": 10,
+            "overlay_opacity": 0,
             "heading": "",
             "text_color": "text-light",
             "button_text": "View All",
@@ -1357,7 +1129,7 @@
             "tab_collection": "core-dog-beds",
             "number_of_products": 6,
             "show_image": false,
-            "overlay_opacity": 10,
+            "overlay_opacity": 0,
             "heading": "",
             "text_color": "text-light",
             "button_text": "View All",
@@ -1576,14 +1348,7 @@
     "section_text_dHtbH4",
     "section_columns_qfnBpL",
     "812de66c-1ea1-431c-a48a-d7b9a49247b9",
-    "section_split_images_faqrfc",
-    "section_video_bJfepe",
-    "section_split_images_Lt7jaQ",
-    "section_image_nG7jhj",
     "related",
-    "section_image_with_text_Pwa73x",
-    "7afb2145-a6e6-4329-a5cb-272756f38336",
-    "overlapping-images-1",
     "7920b484-04a8-4a03-b011-ae299931e593",
     "section_video_9h6LtB",
     "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2",
