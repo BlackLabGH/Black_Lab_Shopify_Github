@@ -450,7 +450,7 @@
         "heading_XfGAAP": {
           "type": "heading",
           "settings": {
-            "text": "<p><strong>BUILT FOR THIS.</strong></p>",
+            "text": "<p><strong>BUILT FOR THIS</strong></p>",
             "size": 150,
             "heading_highlight_type": "italics",
             "highlight_color": "#d43747",
