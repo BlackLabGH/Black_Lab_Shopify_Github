@@ -1055,57 +1055,57 @@
         "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-1": {
           "type": "text",
           "settings": {
-            "title": "Are your beds crate-friendly?",
-            "text": "<p>Yes, all our beds are designed to fit into most standard size metal folding crates. Our 36” beds fit 36” crates, our 42” beds fit 42” crates, and our 48” beds fit 48” crates.</p>"
+            "title": "Why invest in a Black Lab bed?",
+            "text": "<p>Our Signature beds are designed for lasting comfort, easier maintenance and long-term ownership. Independently replaceable components mean you can replace what you need rather than the entire bed.</p>"
           }
         },
         "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-2": {
           "type": "text",
           "settings": {
-            "title": "What size bed should I get?",
-            "text": "<p>The appropriate bed size for your dog is determined by their length, not their weight. Measure your dog from the nose tip to the tail base to find the minimum bed length needed for them to stretch comfortably. Utilize the size guide tab on the product page for additional sizing information.</p><p><strong>Between sizes? We recommend sizing up.</strong></p>"
+            "title": "Are Black Lab beds chew-proof?",
+            "text": "<p>Our beds are engineered for exceptional everyday durability, but no dog bed is indestructible. We recommend supervision for persistent chewers.</p>"
           }
         },
         "24b7865a-56df-4289-a210-654d6b4ed6a1": {
           "type": "text",
           "settings": {
-            "title": "What is an orthopedic bed?",
-            "text": "<p>An orthopedic bed provides comprehensive, uniform support, alleviating pressure on joints and aiding in pain relief for pets experiencing discomfort. Essential for older animals with arthritis or hip and spine issues, it's equally beneficial for younger dogs, offering crucial support to prevent potential future ailments.</p>"
+            "title": "Can I upgrade my bed later?",
+            "text": "<p>Absolutely. Add compatible pillows, bolsters or interchangeable covers whenever you're ready.</p>"
           }
         },
         "540b7e5f-f165-4634-ac0c-e121fa3cad3e": {
           "type": "text",
           "settings": {
-            "title": "What are your orthopedic mattresses made of?",
-            "text": "<p>Our orthopedic mattresses are crafted from 4-inch-thick CertiPUR-US-certified foam produced in the USA. They are constructed without separate layers or adhesives for optimal comfort, breathability, and quality.</p>"
+            "title": "Are Signature beds crate-friendly?",
+            "text": "<p>Yes. Measure the interior of your crate and compare it with the overall dimensions of your chosen bed configuration.</p>"
           }
         },
         "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-3": {
           "type": "text",
           "settings": {
-            "title": "Is an orthopedic bed only good for older dogs?",
-            "text": "<p>No, an orthopedic bed is suitable for dogs of all ages. For larger breeds and those predisposed to hip or joint concerns in their later years, offering comprehensive support from a young age can aid in preventing or postponing the onset of such issues.</p>"
+            "title": "Is the mattress really waterproof?",
+            "text": "<p></p><p>Yes. Our Fused Core™ mattress features a waterproof shell with heat-welded seams that protect the orthopedic foam from moisture.</p>"
           }
         },
         "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-4": {
           "type": "text",
           "settings": {
-            "title": "What does \"BETTER THAN BALLISTIC™\" mean?",
-            "text": "<p>Other companies use materials labeled \"ballistic\" or \"rip-stop,\" which are often deemed proprietary. However, these materials tend to fall short on their claims. Oftentimes, these fabrics are non-recyclable, non-eco-friendly, and have been shown to degrade after the first wash.</p><p>Our fabrics are Better than Ballistic™ because:</p><ul><li>Made from Tougher than Nails Recycled Repreve™ Fabric</li><li>Eliminates odors</li><li>Eliminates 99.9% of bacteria</li><li>Triple layered for waterproof durability</li><li>Eco-friendly manufacturing process</li><li>Wash Less, saves money & time</li><li>Comfort, Style and sustainability for your pup</li></ul>"
+            "title": "How easy is it to keep clean?",
+            "text": "<p>Machine wash the removable cover and wipe down the waterproof mattress. Built-in StayFresh technology helps control odors between washes.</p>"
           }
         },
         "7dd82d30-a8f4-491b-bbb6-d89d0cf89b36": {
           "type": "text",
           "settings": {
-            "title": "Are Anti-Bacterial & Anti-Odor treatments safe?",
-            "text": "<p>Absolutely. The treatments we use are Bluesign® approved, meeting rigorous independent environmental and product life cycle standards. Polygiene®, a silver salt used for centuries to combat bacteria and odor, is applied in the final stages of production. Polygiene® is only active on the textile itself and does not interfere with your natural skin flora.</p>"
+            "title": "What if my cover wears out?",
+            "text": "<p>Simply replace the cover. BLACK LIST members receive 20% off eligible replacement components through Renew for Life™.</p>"
           }
         },
         "d8003cc7-69c7-4431-9ddc-de686894c78b": {
           "type": "text",
           "settings": {
-            "title": "What does Eco-Clean mean?",
-            "text": "<p>Eco-Clean embodies our brand's unwavering commitment to cleanliness, hygiene, and environmental responsibility. We are committed to using highly effective hygienic, antibacterial, and eco-conscious materials and technologies that maintain the cleanliness and freshness of our products between washes.</p>"
+            "title": "Are orthopedic beds only for older dogs?",
+            "text": "<p>No. Supportive orthopedic foam provides a comfortable resting surface for dogs of all ages.</p>"
           }
         }
       },
@@ -1122,7 +1122,7 @@
       "settings": {
         "layout": "two-columns",
         "show_accordion_divider": false,
-        "title": "Frequently Asked Questions",
+        "title": "Good to Know.",
         "subheading": "",
         "text": "",
         "tabs_bg_color": "#fafafa",
@@ -1472,7 +1472,7 @@
         "flex_align": "align--middle-left",
         "text_color": "text-dark",
         "title": "JOIN THE BLACK LIST",
-        "text": "<h1><strong>Membership Has Its Benefits.</strong></h1><p>Free shipping on your first order.</p><p>Free shipping on future orders $75+.</p><p>20% off eligible replacement components.</p><p>Early access to new products and exclusive offers.</p><h4>No fees. No points. Just member benefits.</h4><h4></h4><h4></h4>",
+        "text": "<h1><strong>Membership Has Its Benefits.</strong></h1><p>✓ Free shipping on your first order.</p><p>✓ Free shipping on future orders $75+.</p><p>✓ 20% off eligible replacement components.</p><p>✓ Early access to new products and exclusive offers.</p><h4>No fees. No points. Just member benefits.</h4><h4></h4><h4></h4>",
         "extra_fields": "",
         "button_text": "JOIN THE LIST",
         "bg_color": "",
