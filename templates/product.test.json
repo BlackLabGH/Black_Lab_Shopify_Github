@@ -1038,9 +1038,9 @@
         "text_color": "text-light",
         "title": "",
         "heading_highlight_type": "italics",
-        "highlight_color": "#D43747",
+        "highlight_color": "#d43747",
         "highlight_text_color": "#000",
-        "text": "Protect the part you don't want to replace.",
+        "text": "",
         "heading_size": 100,
         "button_text": "",
         "button_link": "",
@@ -1304,6 +1304,66 @@
       ],
       "settings": {}
     },
+    "section_tab_collections_UiK3Gg": {
+      "type": "section-tab-collections",
+      "blocks": {
+        "collection_qjqTBq": {
+          "type": "collection",
+          "settings": {
+            "title": "ADD-ONS",
+            "tab_collection": "fused-core™-add-ons",
+            "number_of_products": 6,
+            "show_image": false,
+            "overlay_opacity": 10,
+            "heading": "",
+            "text_color": "text-light",
+            "button_text": "View All",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        },
+        "collection_aLJCHJ": {
+          "type": "collection",
+          "settings": {
+            "title": "SIGNATURE BEDS",
+            "tab_collection": "core-dog-beds",
+            "number_of_products": 6,
+            "show_image": false,
+            "overlay_opacity": 10,
+            "heading": "",
+            "text_color": "text-light",
+            "button_text": "View All",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "collection_qjqTBq",
+        "collection_aLJCHJ"
+      ],
+      "name": "Tab collections",
+      "settings": {
+        "image_aspect_ratio": 1.3,
+        "text_alignment": "text-center",
+        "title": "Make It Their Own.",
+        "text": "Start with the bed they need today. Make it even better whenever you're ready.",
+        "tab_heading_size": 120,
+        "show_buttons": true,
+        "collection_button_text": "",
+        "collection_button_color": "btn--black",
+        "collection_button_style": "btn--solid",
+        "collection_button_size": "btn--small",
+        "bg_color_secondary": false,
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
     "section_text_Ft9wax": {
       "type": "section-text",
       "blocks": {
@@ -1313,7 +1373,7 @@
             "text": "<p><strong>MADE TO BE USED. PUT TO THE TEST.</strong></p>",
             "size": 100,
             "heading_highlight_type": "italics",
-            "highlight_color": "#D43747",
+            "highlight_color": "#d43747",
             "highlight_text_color": "#000"
           }
         },
@@ -1332,7 +1392,7 @@
       "name": "Text",
       "settings": {
         "show_spacer_lines": false,
-        "text_position": "left",
+        "text_position": "center",
         "bg_color_secondary": false,
         "text_color": "text-dark",
         "width": "wrapper--narrow",
@@ -1401,66 +1461,6 @@
         "bg_color": "",
         "width": "wrapper",
         "padding_top": 0,
-        "padding_bottom": 60
-      }
-    },
-    "section_tab_collections_UiK3Gg": {
-      "type": "section-tab-collections",
-      "blocks": {
-        "collection_qjqTBq": {
-          "type": "collection",
-          "settings": {
-            "title": "ADD-ONS",
-            "tab_collection": "fused-core™-add-ons",
-            "number_of_products": 6,
-            "show_image": false,
-            "overlay_opacity": 10,
-            "heading": "",
-            "text_color": "text-light",
-            "button_text": "View All",
-            "button_link": "",
-            "button_color": "btn--white",
-            "button_style": "btn--solid-border",
-            "button_size": "btn--small"
-          }
-        },
-        "collection_aLJCHJ": {
-          "type": "collection",
-          "settings": {
-            "title": "SIGNATURE BEDS",
-            "tab_collection": "core-dog-beds",
-            "number_of_products": 6,
-            "show_image": false,
-            "overlay_opacity": 10,
-            "heading": "",
-            "text_color": "text-light",
-            "button_text": "View All",
-            "button_link": "",
-            "button_color": "btn--white",
-            "button_style": "btn--solid-border",
-            "button_size": "btn--small"
-          }
-        }
-      },
-      "block_order": [
-        "collection_qjqTBq",
-        "collection_aLJCHJ"
-      ],
-      "name": "Tab collections",
-      "settings": {
-        "image_aspect_ratio": 1.3,
-        "text_alignment": "text-center",
-        "title": "Make It Their Own.",
-        "text": "Start with the bed they need today. Make it even better whenever you're ready.",
-        "tab_heading_size": 120,
-        "show_buttons": true,
-        "collection_button_text": "",
-        "collection_button_color": "btn--black",
-        "collection_button_style": "btn--solid",
-        "collection_button_size": "btn--small",
-        "bg_color_secondary": false,
-        "width": "wrapper",
-        "padding_top": 60,
         "padding_bottom": 60
       }
     },
@@ -1574,10 +1574,10 @@
     "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2",
     "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1",
     "179710803387af3f64",
+    "section_tab_collections_UiK3Gg",
     "section_text_Ft9wax",
     "1797966451d6c5457d",
     "17979665047637d307",
-    "section_tab_collections_UiK3Gg",
     "179803566894f9af11",
     "section_divider_akTFBa",
     "section_newsletter_pQhNUW",
