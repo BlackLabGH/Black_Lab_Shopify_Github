@@ -1534,7 +1534,7 @@
         "flex_align": "align--middle-left",
         "text_color": "text-dark",
         "title": "JOIN THE BLACK LIST",
-        "text": "<h1><strong>Membership Has Its Benefits.</strong></h1><p>✓ Free shipping on your first order.</p><p>✓ Free shipping on future orders $75+.</p><p>✓ 20% off eligible replacement components.</p><p>✓ Early access to new products and exclusive offers.</p><h4>No fees. No points. Just member benefits.</h4><h4></h4><h4></h4>",
+        "text": "<h1><strong>Membership Has Its Benefits.</strong></h1><p>✓ Free shipping on your first order.</p><p>✓ Free shipping on future orders $75+.</p><p>✓ 20% off eligible replacement components.</p><p>✓ Early access to new products and exclusive offers.</p><p></p><h4>No fees. No points. Just member benefits.</h4><h4></h4><h4></h4>",
         "extra_fields": "",
         "button_text": "JOIN THE LIST",
         "bg_color": "",
