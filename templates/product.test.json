@@ -1307,57 +1307,37 @@
     "section_text_Ft9wax": {
       "type": "section-text",
       "blocks": {
-        "subheading_c6G9WT": {
-          "type": "subheading",
-          "settings": {
-            "text": "<p>Subheading</p>",
-            "size": 100,
-            "margin_bottom": 16
-          }
-        },
         "heading_MynqRx": {
           "type": "heading",
           "settings": {
-            "text": "<p>Our Story</p>",
+            "text": "<p><strong>MADE TO BE USED. PUT TO THE TEST.</strong></p>",
             "size": 100,
             "heading_highlight_type": "italics",
             "highlight_color": "#D43747",
             "highlight_text_color": "#000"
           }
         },
-        "text_A4CJhx": {
+        "text_CyWm6r": {
           "type": "text",
           "settings": {
-            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+            "text": "<p>From everyday life to extreme conditions, see what Black Lab is made of.</p>",
             "size": 100
-          }
-        },
-        "button_gzd6DR": {
-          "type": "button",
-          "settings": {
-            "button_text": "Read More",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small"
           }
         }
       },
       "block_order": [
-        "subheading_c6G9WT",
         "heading_MynqRx",
-        "text_A4CJhx",
-        "button_gzd6DR"
+        "text_CyWm6r"
       ],
       "name": "Text",
       "settings": {
-        "show_spacer_lines": true,
+        "show_spacer_lines": false,
         "text_position": "left",
         "bg_color_secondary": false,
         "text_color": "text-dark",
         "width": "wrapper--narrow",
-        "padding_top": 60,
-        "padding_bottom": 60
+        "padding_top": 30,
+        "padding_bottom": 0
       }
     },
     "1797966451d6c5457d": {
