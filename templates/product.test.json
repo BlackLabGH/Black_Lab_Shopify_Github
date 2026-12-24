@@ -1198,139 +1198,6 @@
         "text_color": "text-light"
       }
     },
-    "section_tab_collections_KiNQ9B": {
-      "type": "section-tab-collections",
-      "blocks": {
-        "collection_9ENapM": {
-          "type": "collection",
-          "settings": {
-            "title": "Sale",
-            "tab_collection": "",
-            "number_of_products": 6,
-            "show_image": false,
-            "overlay_opacity": 10,
-            "heading": "",
-            "text_color": "text-light",
-            "button_text": "View All",
-            "button_link": "",
-            "button_color": "btn--white",
-            "button_style": "btn--solid-border",
-            "button_size": "btn--small"
-          }
-        },
-        "collection_tcWKew": {
-          "type": "collection",
-          "settings": {
-            "title": "New Arrivals",
-            "tab_collection": "",
-            "number_of_products": 6,
-            "show_image": false,
-            "overlay_opacity": 10,
-            "heading": "",
-            "text_color": "text-light",
-            "button_text": "View All",
-            "button_link": "",
-            "button_color": "btn--white",
-            "button_style": "btn--solid-border",
-            "button_size": "btn--small"
-          }
-        }
-      },
-      "block_order": [
-        "collection_9ENapM",
-        "collection_tcWKew"
-      ],
-      "disabled": true,
-      "name": "Tab collections",
-      "settings": {
-        "image_aspect_ratio": 1.3,
-        "text_alignment": "text-center",
-        "title": "Best Sellers",
-        "text": "Our favorite picks for the season",
-        "tab_heading_size": 120,
-        "show_buttons": true,
-        "collection_button_text": "Shop Now",
-        "collection_button_color": "btn--black",
-        "collection_button_style": "btn--solid",
-        "collection_button_size": "btn--small",
-        "bg_color_secondary": false,
-        "width": "wrapper--full-padded",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
-    "section_columns_ic49ct": {
-      "type": "section-columns",
-      "blocks": {
-        "text_block_nd9AGN": {
-          "type": "text_block",
-          "settings": {
-            "title": "Fresher Between Washes.",
-            "text": "<p>Naturally occurring silver salts power Polygiene® StayFresh odor protection for the life of the fabric.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_T9LF8N": {
-          "type": "text_block",
-          "settings": {
-            "title": "Made to Be Washed.",
-            "text": "<p>Removable, machine-washable covers engineered to withstand repeated washing.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_ViMB66": {
-          "type": "text_block",
-          "settings": {
-            "title": "Designed to Adapt.",
-            "text": "<p>Refresh the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        }
-      },
-      "block_order": [
-        "text_block_nd9AGN",
-        "text_block_T9LF8N",
-        "text_block_ViMB66"
-      ],
-      "disabled": true,
-      "name": "Text columns with images",
-      "settings": {
-        "title": "",
-        "align_text": "text-center",
-        "columns": 3,
-        "show_images": true,
-        "show_borders": false,
-        "equalize_height": true,
-        "desktop_aspect_ratio": 0.8,
-        "mobile_aspect_ratio": 0.8,
-        "heading_size": 120,
-        "text_size": 100,
-        "bg_color_secondary": false,
-        "color_borders": "#000",
-        "layout_mobile": "carousel",
-        "width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
     "179710803387af3f64": {
       "type": "_blocks",
       "blocks": {
@@ -1547,8 +1414,8 @@
       "settings": {
         "image_aspect_ratio": 1.3,
         "text_alignment": "text-center",
-        "title": "",
-        "text": "",
+        "title": "Make It Their Own.",
+        "text": "Start with the bed they need today. Make it even better whenever you're ready.",
         "tab_heading_size": 120,
         "show_buttons": true,
         "collection_button_text": "",
@@ -1605,7 +1472,7 @@
         "flex_align": "align--middle-left",
         "text_color": "text-dark",
         "title": "JOIN THE BLACK LIST",
-        "text": "<h1><strong>FREE SHIPPING</strong></h1><p>Plus early access to product drops, discounts, and early access to sales.</p>",
+        "text": "<h1><strong>Membership Has Its Benefits.</strong></h1><p>Free shipping on your first order.</p><p>Free shipping on future orders $75+.</p><p>20% off eligible replacement components.</p><p>Early access to new products and exclusive offers.</p><h4>No fees. No points. Just member benefits.</h4><h4></h4><h4></h4>",
         "extra_fields": "",
         "button_text": "JOIN THE LIST",
         "bg_color": "",
@@ -1613,7 +1480,43 @@
         "overlay_opacity": 10,
         "width": "wrapper",
         "padding_top": 60,
-        "padding_bottom": 40
+        "padding_bottom": 0
+      }
+    },
+    "section_text_wPKbyQ": {
+      "type": "section-text",
+      "blocks": {
+        "text_kUcqfE": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>Membership and program terms apply.</em></p>",
+            "size": 85
+          }
+        },
+        "button_DhF68q": {
+          "type": "button",
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "text_kUcqfE",
+        "button_DhF68q"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper",
+        "padding_top": 0,
+        "padding_bottom": 18
       }
     }
   },
@@ -1634,14 +1537,13 @@
     "section_video_9h6LtB",
     "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2",
     "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1",
-    "section_tab_collections_KiNQ9B",
-    "section_columns_ic49ct",
     "179710803387af3f64",
     "1797966451d6c5457d",
     "17979665047637d307",
     "section_tab_collections_UiK3Gg",
     "179803566894f9af11",
     "section_divider_akTFBa",
-    "section_newsletter_pQhNUW"
+    "section_newsletter_pQhNUW",
+    "section_text_wPKbyQ"
   ]
 }
