@@ -534,7 +534,7 @@
           "settings": {
             "image": "shopify://shop_images/swap_covers.png",
             "title": "Renew for Life™",
-            "text": "<p>Change the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
+            "text": "<p>BLACK LIST members save 20% on eligible replacement components. More years of comfort. Less waste.</p>",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -1040,7 +1040,7 @@
         "heading_highlight_type": "italics",
         "highlight_color": "#D43747",
         "highlight_text_color": "#000",
-        "text": "",
+        "text": "Protect the part you don't want to replace.",
         "heading_size": 100,
         "button_text": "",
         "button_link": "",
