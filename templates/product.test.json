@@ -1554,21 +1554,10 @@
             "text": "<p><em>Membership and program terms apply.</em></p>",
             "size": 85
           }
-        },
-        "button_DhF68q": {
-          "type": "button",
-          "settings": {
-            "button_text": "Read More",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small"
-          }
         }
       },
       "block_order": [
-        "text_kUcqfE",
-        "button_DhF68q"
+        "text_kUcqfE"
       ],
       "name": "Text",
       "settings": {
@@ -1578,7 +1567,7 @@
         "text_color": "text-dark",
         "width": "wrapper",
         "padding_top": 0,
-        "padding_bottom": 18
+        "padding_bottom": 40
       }
     }
   },
