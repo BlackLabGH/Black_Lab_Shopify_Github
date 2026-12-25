@@ -597,96 +597,6 @@
         "padding_bottom": 20
       }
     },
-    "comparison_table_xrQgpb": {
-      "type": "comparison-table",
-      "blocks": {
-        "comparison_table_row_nyWHmT": {
-          "type": "comparison-table-row",
-          "settings": {
-            "title": "100% Waterproof Fused Core™ Mattress",
-            "use_icons": true,
-            "brand_content": "",
-            "use_icons_other": true,
-            "other_content": ""
-          },
-          "blocks": {}
-        },
-        "comparison_table_row_WTLH8G": {
-          "type": "comparison-table-row",
-          "settings": {
-            "title": "StayFresh™ Anti-Odor Technology",
-            "use_icons": true,
-            "brand_content": "",
-            "use_icons_other": true,
-            "other_content": ""
-          },
-          "blocks": {}
-        },
-        "comparison_table_row_DJKQcx": {
-          "type": "comparison-table-row",
-          "settings": {
-            "title": "Non-Clumping Solid Orthopedic Foam",
-            "use_icons": true,
-            "brand_content": "",
-            "use_icons_other": true,
-            "other_content": ""
-          },
-          "blocks": {}
-        },
-        "comparison_table_row_FgUBfU": {
-          "type": "comparison-table-row",
-          "settings": {
-            "title": "Heat-Welded Liquid Proof Seams",
-            "use_icons": true,
-            "brand_content": "",
-            "use_icons_other": true,
-            "other_content": ""
-          },
-          "blocks": {}
-        },
-        "title": {
-          "type": "title",
-          "disabled": true,
-          "static": true,
-          "settings": {
-            "title": "The New Gold Standard in Dog Beds",
-            "level": "h2",
-            "mobile_font_size": 0,
-            "desktop_font_size": 0,
-            "text_align_mobile": "",
-            "text_align": ""
-          },
-          "blocks": {}
-        },
-        "richtext": {
-          "type": "richtext",
-          "static": true,
-          "settings": {
-            "text": "",
-            "text_color": "",
-            "style_mobile": "",
-            "style_desktop": "",
-            "text_align_mobile": "",
-            "text_align": ""
-          },
-          "blocks": {}
-        }
-      },
-      "block_order": [
-        "comparison_table_row_nyWHmT",
-        "comparison_table_row_WTLH8G",
-        "comparison_table_row_DJKQcx",
-        "comparison_table_row_FgUBfU"
-      ],
-      "disabled": true,
-      "name": "Comparison Table",
-      "settings": {
-        "heading": "",
-        "subtitle": "",
-        "blb_heading": "Black Lab Beds",
-        "other_heading": "Other Beds"
-      }
-    },
     "17972644079e9e3afd": {
       "type": "_blocks",
       "blocks": {
@@ -741,6 +651,64 @@
       },
       "block_order": [
         "ai_gen_block_e52c5e7_xNtcAd"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "blocks_QWC43m": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_e52c5e7_LdFbQD": {
+          "type": "ai_gen_block_e52c5e7",
+          "settings": {
+            "section_heading": "Three Ways to Shop.",
+            "section_subheading": "",
+            "section_heading_size": 30,
+            "section_heading_color": "#373535",
+            "section_subheading_color": "#373535",
+            "heading_alignment": "left",
+            "section_padding_top": 40,
+            "section_padding_bottom": 40,
+            "section_width": "padded",
+            "desktop_width_percent": 100,
+            "outer_padding": 30,
+            "card_spacing": 20,
+            "card_padding": 30,
+            "desktop_card_height": 100,
+            "mobile_card_height": 100,
+            "mobile_layout": "stacked",
+            "button_type": "underline",
+            "text_color": "#373535",
+            "card_1_heading": "Find Their Bed.",
+            "card_1_subheading": "Ready for life.",
+            "card_1_body": "<p>Four thoughtfully designed beds for every sleeping style.</p>",
+            "card_1_button_label": "Shop Beds →",
+            "card_1_button_url": "https://blacklabbrands.com/collections/core-dog-beds",
+            "card_1_background": "#f7f7f7",
+            "card_2_heading": "Build Their Bed.",
+            "card_2_subheading": "Make it theirs.",
+            "card_2_body": "<p>Choose their comfort, fabric, color and configuration.</p>",
+            "card_2_button_label": "Build a Bed →",
+            "card_2_button_url": "",
+            "card_2_background": "#f7f7f7",
+            "card_3_heading": "Upgrade Their Bed.",
+            "card_3_subheading": "Keep their favorite spot.",
+            "card_3_body": "<p>Add comfort, change covers or replace individual components.</p>",
+            "card_3_button_label": "Shop Add-Ons →",
+            "card_3_button_url": "https://blacklabbrands.com/collections/fused-core%E2%84%A2-add-ons-copy/Add-Ons",
+            "card_3_background": "#f7f7f7",
+            "footer_text": "<h4>Renew for Life™</h4>",
+            "footer_subheading": "<p>As part of our BLACK LIST member benefits, Black Lab bed owners receive 20% off replacement components. Replace only what you need, extend the life of your bed, and keep their favorite spot.</p>",
+            "footer_size": 12,
+            "footer_color": "#373535",
+            "footer_subheading_color": "#373535",
+            "footer_alignment": "left"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_e52c5e7_LdFbQD"
       ],
       "disabled": true,
       "settings": {}
@@ -1672,8 +1640,8 @@
     "section_banner_image_TYHW4c",
     "section_icons_row_JdwDkA",
     "section_icons_row_aUHT9H",
-    "comparison_table_xrQgpb",
     "17972644079e9e3afd",
+    "blocks_QWC43m",
     "section_text_APa7Ma",
     "section_grid_8xAd6m",
     "section_image_with_text_dTkAeH",
