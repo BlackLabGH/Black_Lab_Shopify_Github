@@ -11,7 +11,7 @@
   "general": {
     "ie11_support_message": "This site has limited support for your browser. We recommend switching to Edge, Chrome, Safari, or Firefox.",
     "swatches": {
-      "color": "Color, Colour, Bolster Color",
+      "color": "Color, Colour, Bolster Color, Pillow Color",
       "color_variant": "color variant",
       "more_colors": "+ {{ number }} more"
     },
