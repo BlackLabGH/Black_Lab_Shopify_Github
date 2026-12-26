@@ -66,7 +66,7 @@
       ],
       "name": "Text",
       "settings": {
-        "show_spacer_lines": true,
+        "show_spacer_lines": false,
         "text_position": "left",
         "bg_color_secondary": true,
         "text_color": "text-dark",
@@ -112,7 +112,7 @@
       ],
       "name": "Text",
       "settings": {
-        "show_spacer_lines": true,
+        "show_spacer_lines": false,
         "text_position": "left",
         "bg_color_secondary": false,
         "text_color": "text-dark",
@@ -145,7 +145,7 @@
         "bg_color_secondary": false,
         "text_color": "text-dark",
         "width": "wrapper--full-padded",
-        "padding_top": 20,
+        "padding_top": 60,
         "padding_bottom": 0
       }
     },
@@ -260,7 +260,7 @@
       ],
       "name": "Text",
       "settings": {
-        "show_spacer_lines": true,
+        "show_spacer_lines": false,
         "text_position": "left",
         "bg_color_secondary": false,
         "text_color": "text-dark",
@@ -296,13 +296,13 @@
       ],
       "name": "Text",
       "settings": {
-        "show_spacer_lines": true,
+        "show_spacer_lines": false,
         "text_position": "left",
         "bg_color_secondary": false,
         "text_color": "text-dark",
         "width": "wrapper--full-padded",
-        "padding_top": 20,
-        "padding_bottom": 0
+        "padding_top": 60,
+        "padding_bottom": 60
       }
     },
     "section_text_jTrHLC": {
@@ -352,7 +352,7 @@
       ],
       "name": "Text",
       "settings": {
-        "show_spacer_lines": true,
+        "show_spacer_lines": false,
         "text_position": "left",
         "bg_color_secondary": true,
         "text_color": "text-dark",
