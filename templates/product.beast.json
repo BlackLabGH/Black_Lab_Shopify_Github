@@ -1790,6 +1790,7 @@
     },
     "section_newsletter_hkXFaR": {
       "type": "section-newsletter",
+      "disabled": true,
       "name": "Newsletter",
       "settings": {
         "flex_align": "align--middle-left",
@@ -1811,6 +1812,7 @@
       "blocks": {
         "subheading_k48CwY": {
           "type": "subheading",
+          "disabled": true,
           "settings": {
             "text": "<p><em>Membership and program terms apply.</em></p>",
             "size": 100,
@@ -1830,6 +1832,7 @@
         "subheading_k48CwY",
         "text_KrUCeF"
       ],
+      "disabled": true,
       "name": "Text",
       "settings": {
         "show_spacer_lines": true,
