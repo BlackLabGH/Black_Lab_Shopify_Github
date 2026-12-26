@@ -11,10 +11,328 @@
   "sections": {
     "main": {
       "type": "main-page",
-      "settings": {}
+      "disabled": true,
+      "settings": {
+        "show_page_title": true,
+        "bg_color_secondary": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_EfNd7p": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_WBeW3Y": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p><strong>Membership has its benefits.</strong></p>",
+            "size": 125,
+            "margin_bottom": 16
+          }
+        },
+        "heading_eRXpxC": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>THE BLACK LIST</strong></p>",
+            "size": 150,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_EWqzWe": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Exclusive savings, free shipping and more value throughout the life of your Black Lab bed.</p>",
+            "size": 100
+          }
+        },
+        "button_tBa7J4": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_WBeW3Y",
+        "heading_eRXpxC",
+        "text_EWqzWe",
+        "button_tBa7J4"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "center",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--narrow",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_kGghPn": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_98dfJr": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_pi4MAt": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>JOIN THE BLACK LIST</strong></p>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_rWDecR": {
+          "type": "text",
+          "settings": {
+            "text": "<p><em>No fees. No points. Just member benefits.</em></p><h2></h2>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_98dfJr",
+        "heading_pi4MAt",
+        "text_rWDecR"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--narrow",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "section_text_yLEAdi": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_FXigxA": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_G8K9aT": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Free Shipping.</p>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_eQJJUB": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>From your very first order.</strong></p><p></p><p>Your first order ships free, with no minimum purchase required. As a member, every qualifying order of $75 or more ships free.</p><h2></h2>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_FXigxA",
+        "heading_G8K9aT",
+        "text_eQJJUB"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--narrow",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "section_text_ck3d8R": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_nQpQMM": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_dK7NJr": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Renew for Life™</h2>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_CQxgif": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Keep their favorite spot.</strong></p><p>Receive 15% off eligible replacement components. Replace only what you need and extend the life of your Black Lab bed.</p><p>Less waste. More value. Years of comfort.</p><h2></h2><h2></h2>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_nQpQMM",
+        "heading_dK7NJr",
+        "text_CQxgif"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--narrow",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "section_text_kHchHt": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_RCeDh7": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_LmTf8L": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Better to Belong.</h2>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_PxPc8V": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Membership is free. Simply join the BLACK LIST and sign in when you shop to access your eligible benefits.</p><h2></h2><h2></h2>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_RCeDh7",
+        "heading_LmTf8L",
+        "text_PxPc8V"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--narrow",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "section_text_7QwKiW": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_CDrdkG": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_q4UEz8": {
+          "type": "heading",
+          "settings": {
+            "text": "<h2>Membership Terms</h2>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_67zDyD": {
+          "type": "text",
+          "settings": {
+            "text": "<h2></h2><ul><li>BLACK LIST membership is free.</li><li>Free shipping on your first qualifying order, with no minimum purchase required.</li><li>Ongoing free shipping on qualifying orders of $75 or more.</li><li>Renew for Life™ provides 15% off eligible replacement components beginning 45 days after the original qualifying purchase.</li><li>Replacement savings are limited to eligible components previously purchased, individually or as part of a complete bed.</li><li>Members must sign in using the account associated with their original purchase to access applicable benefits.</li><li>Renew for Life™ savings may be combined with BLACK LIST free shipping benefits, but not with other promotional offers or discount codes.</li><li>Applicable shipping restrictions apply.</li></ul><h2></h2><h2></h2>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_CDrdkG",
+        "heading_q4UEz8",
+        "text_67zDyD"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--narrow",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
+    "section_newsletter_yjNaFH": {
+      "type": "section-newsletter",
+      "name": "Newsletter",
+      "settings": {
+        "flex_align": "align--middle-left",
+        "text_color": "text-dark",
+        "title": "JOIN THE BLACK LIST",
+        "text": "<h1><strong>Membership Has Its Benefits.</strong></h1><p>✓ Free shipping on your first order.</p><p>✓ Free shipping on future orders $75+.</p><p>✓ 15% off eligible replacement components.</p><p>✓ Early access to new products and exclusive offers.</p><p></p><h4>No fees. No points. Just member benefits.</h4><h4></h4>",
+        "extra_fields": "",
+        "button_text": "JOIN THE LIST",
+        "bg_color": "",
+        "image_height": "three-fifty-height",
+        "overlay_opacity": 10,
+        "width": "wrapper--narrow",
+        "padding_top": 60,
+        "padding_bottom": 20
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "section_text_EfNd7p",
+    "section_text_kGghPn",
+    "section_text_yLEAdi",
+    "section_text_ck3d8R",
+    "section_text_kHchHt",
+    "section_text_7QwKiW",
+    "section_newsletter_yjNaFH"
   ]
 }
