@@ -59,7 +59,7 @@
             "show_payment_button": false,
             "show_stock_message": false,
             "enable_subscriptions_selectors": false,
-            "padding_bottom": 24
+            "padding_bottom": 0
           }
         },
         "kiwi_size_chart_recommender_kiwi_sizing_Mx8TUL": {
@@ -81,6 +81,7 @@
         },
         "36e9da1b-5922-4ee3-83f3-d867cd6f0ada": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "title": "<h5>FREE DELIVERY & <a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\">120 <strong>Life-Proof Cover Warranty</strong></a></h5>",
             "text_alignment": "center",
@@ -89,6 +90,7 @@
         },
         "icon_row_wCPRMj": {
           "type": "icon_row",
+          "disabled": true,
           "settings": {
             "icon_name_1": "none",
             "icon_color_1": "",
@@ -117,6 +119,7 @@
         },
         "reelup_shoppable_videos_reels_reelup_stories_e6nmX9": {
           "type": "shopify://apps/reelup-shoppable-videos-reels/blocks/reelup_stories/a8ec9e4d-d192-44f7-9c23-595f9ee7dd5b",
+          "disabled": true,
           "settings": {
             "section_id": "rl_st_2437"
           }
@@ -131,8 +134,85 @@
         },
         "description": {
           "type": "description",
+          "disabled": true,
           "settings": {
             "padding_bottom": 20
+          }
+        },
+        "text_r7JbWc": {
+          "type": "text",
+          "settings": {
+            "title": "<h5><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Our Commitment to You</strong></a></h5>",
+            "text_alignment": "center",
+            "padding_bottom": 10
+          }
+        },
+        "icon_Dak744": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "none",
+            "icon_color": "#fafafa",
+            "icon_image": "shopify://shop_images/shipping_G.png",
+            "icon_width": 30,
+            "icon_text": "Free Member Shipping",
+            "text_size": 70,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#f4f4f4",
+            "padding_bottom": 0
+          }
+        },
+        "icon_94aMbm": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "none",
+            "icon_color": "#fafafa",
+            "icon_image": "shopify://shop_images/30_day.png",
+            "icon_width": 30,
+            "icon_text": "30-Day Returns",
+            "text_size": 70,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#f4f4f4",
+            "padding_bottom": 0
+          }
+        },
+        "icon_pgx9cL": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "none",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/mattress_G.png",
+            "icon_width": 30,
+            "icon_text": "10-Year Mattress Guarantee",
+            "text_size": 70,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#f4f4f4",
+            "padding_bottom": 10
+          }
+        },
+        "icon_UPM8XF": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "none",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/renew_G.png",
+            "icon_width": 30,
+            "icon_text": "Renew for Life™",
+            "text_size": 70,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#f4f4f4",
+            "padding_bottom": 10
+          }
+        },
+        "text_43dFG9": {
+          "type": "text",
+          "settings": {
+            "title": "<h4>A Smarter Investment in Comfort.</h4>",
+            "text_alignment": "left",
+            "padding_bottom": 0
           }
         },
         "divider_tng6Wx": {
@@ -142,8 +222,199 @@
             "padding_bottom": 20
           }
         },
+        "icon_PfDRDK": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 20,
+            "icon_text": "Waterproof at the Core.",
+            "text_size": 80,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#ffffff",
+            "padding_bottom": 0
+          }
+        },
+        "icon_Yid9zC": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 20,
+            "icon_text": "Designed to Adapt.",
+            "text_size": 80,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#ffffff",
+            "padding_bottom": 0
+          }
+        },
+        "icon_VMWyRN": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 20,
+            "icon_text": "Lasting Orthopedic Comfort.",
+            "text_size": 80,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#ffffff",
+            "padding_bottom": 0
+          }
+        },
+        "icon_EPyegz": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 20,
+            "icon_text": "Fresher Between Washes.",
+            "text_size": 80,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#ffffff",
+            "padding_bottom": 0
+          }
+        },
+        "icon_cNVwwY": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 20,
+            "icon_text": "Made to Be Washed.",
+            "text_size": 80,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#ffffff",
+            "padding_bottom": 10
+          }
+        },
+        "icon_76YNjW": {
+          "type": "icon",
+          "settings": {
+            "icon_name": "check",
+            "icon_color": "",
+            "icon_image": "shopify://shop_images/5_68b7e7ee-59b3-4139-befa-2157c1afdc3f.png",
+            "icon_width": 20,
+            "icon_text": "Crate-Friendly.",
+            "text_size": 80,
+            "width": "half",
+            "text_alignment": "left",
+            "bg_color": "#ffffff",
+            "padding_bottom": 10
+          }
+        },
+        "product_accordion_7c84nT": {
+          "type": "product_accordion",
+          "settings": {
+            "accordion_heading": "Sizing & Fit",
+            "heading_style": "font-heading",
+            "accordion_text": "<p>Designed to provide generous sleeping space with four-sided bolstered support.</p><p><strong>Large — 44\" × 31\" × 8\"</strong></p><p><strong>Extra Large — 56\" × 38\" × 8\"</strong></p><ul><li>Four-inch orthopedic mattress for full-body support.</li><li>Surrounding bolsters provide elevated head and neck support.</li><li>Ideal for dogs that curl up, lean against furniture or enjoy a more enclosed sleeping space.</li></ul><p><strong>Between sizes? We recommend sizing up to give your dog more room to stretch out.</strong></p><p></p>",
+            "accordion_page": "",
+            "padding_bottom": 10
+          }
+        },
+        "divider_qA4wcg": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 10
+          }
+        },
+        "product_accordion_Xx443d": {
+          "type": "product_accordion",
+          "settings": {
+            "accordion_heading": "Features & Benefits",
+            "heading_style": "font-heading",
+            "accordion_text": "<ul><li><strong>Waterproof at the Core.</strong> Heat-welded Fused Core™ construction keeps moisture out of the orthopedic foam.</li><li><strong>Tough by Design.</strong> Multi-layer Eco-Tough™ fabric engineered for everyday durability.</li><li><strong>Lasting Comfort.</strong> 4-inch orthopedic foam paired with a quilted comfort layer.</li><li><strong>Surrounded by Comfort.</strong> Four-sided bolster provides elevated head and neck support, a sense of security and a comfortable place to curl up.</li><li><strong>Fresher Between Washes.</strong> Polygiene® StayFresh technology inhibits the growth of odor-causing bacteria.</li><li><strong>Made to Be Washed.</strong> Removable, machine-washable covers designed for repeated laundering.</li><li><strong>Designed to Adapt.</strong> Interchangeable covers, pillows and bolsters let you customize their comfort.</li><li><strong>Crate-Friendly.</strong> Remove the bolster to bring the same orthopedic comfort and waterproof protection to compatible standard-sized crates and kennels.</li><li><strong>Stays in Place.</strong> Non-skid bottom helps prevent unwanted movement.</li><li><strong>Replace Less.</strong> Independently replaceable components extend the useful life of your bed.</li></ul><p><strong>Built to Last. Designed to Adapt. Made to Be Used.</strong></p>",
+            "accordion_page": "",
+            "padding_bottom": 10
+          }
+        },
+        "divider_RXGtRH": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 10
+          }
+        },
+        "product_accordion_jdC7Yd": {
+          "type": "product_accordion",
+          "settings": {
+            "accordion_heading": "Why Fused Core™",
+            "heading_style": "font-heading",
+            "accordion_text": "<p>A better bed starts at the core. Even waterproof fabrics can allow moisture to penetrate through traditionally sewn seams.</p><p>Our Fused Core™ mattress encases 4 inches of orthopedic foam in a heavy-duty waterproof shell with heat-welded seams, protecting the foam from spills, accidents and moisture.</p><h4><strong>No sewn seams. No soaked foam. Just cleaner, longer-lasting comfort.</strong></h4>",
+            "accordion_page": "",
+            "padding_bottom": 10
+          }
+        },
+        "divider_3Kfh3t": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 10
+          }
+        },
+        "product_accordion_zfmPG7": {
+          "type": "product_accordion",
+          "settings": {
+            "accordion_heading": "Materials & Specifications",
+            "heading_style": "font-heading",
+            "accordion_text": "<ul><li><strong>Outer Cover:</strong> Three-layer performance fabric with a waterproof membrane and reinforced backing.</li><li><strong>Eco-Tough:</strong> Durable, textured fabric engineered for everyday wear.</li><li><strong>Microsuede:</strong> Soft, premium microsuede reinforced with our durable Eco-Tough fabric backing.</li><li><strong>Odor Protection:</strong> Built-in Polygiene® StayFresh technology.</li><li><strong>Water Repellency:</strong> C0 durable water-repellent finish.</li><li><strong>Comfort Layer:</strong> Removable, water-resistant quilted cushioning for added surface comfort.</li><li><strong>Fused Core™ Mattress:</strong> 4-inch orthopedic foam encased in heavy-duty waterproof fabric with heat-welded seams.</li><li><strong>Bolster:</strong> Four-sided supportive foam construction encased in a protective non-woven liner with a removable Eco-Tough cover.</li><li><strong>Non-Skid Bottom:</strong> Helps keep the bed securely in place.</li><li><strong>Construction:</strong> Removable zippered bed and bolster covers with independently replaceable components.</li><li><strong>Care:</strong> Machine wash bed and bolster covers cold and air dry. Wipe mattress clean. Do not machine wash foam inserts.</li></ul><p></p><p>&nbsp; &nbsp; &nbsp;<a href=\"https://blacklabbrands.com/pages/materials\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/materials\">Learn More</a></p>",
+            "accordion_page": "",
+            "padding_bottom": 10
+          }
+        },
+        "divider_JiJEh3": {
+          "type": "divider",
+          "settings": {
+            "show_line": true,
+            "padding_bottom": 10
+          }
+        },
+        "product_accordion_wnamVe": {
+          "type": "product_accordion",
+          "settings": {
+            "accordion_heading": "Warranty & Ownership Benefits",
+            "heading_style": "font-heading",
+            "accordion_text": "<p>Built to last. Backed by Black Lab.</p><p><strong>10-Year Mattress Quality Guarantee</strong><br/>Long-lasting orthopedic support, backed by our 10-year guarantee against excessive flattening.</p><p><strong>30-Day Manufacturer’s Warranty</strong><br/>Protection against defects in materials and workmanship.</p><p><strong>Renew for Life™</strong><br/>BLACK LIST members save 20% on eligible replacement components. Replace only what you need, not the entire bed.</p><p><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\">View Full Warranty & Program Terms</a></p>",
+            "accordion_page": "",
+            "padding_bottom": 10
+          }
+        },
+        "custom_code_3WJn8E": {
+          "type": "custom_code",
+          "settings": {
+            "custom_code": "<div class=\"bl-reviews\" aria-label=\"Customer testimonials\">\n  <style>\n    .bl-reviews {\n      /* Change colors and sizing here */\n      --star-color: #b7aa76;\n      --name-color: #171717;\n      --review-color: #333333;\n      --arrow-color: #171717;\n      --background-color: #F4F4F4;\n      --text-size: 14px;\n\n      position: relative;\n      width: 100%;\n      padding: 18px 0;\n      background: var(--background-color);\n      box-sizing: border-box;\n    }\n\n    .bl-reviews *,\n    .bl-reviews *::before,\n    .bl-reviews *::after {\n      box-sizing: border-box;\n    }\n\n    .bl-reviews__track {\n      display: flex;\n      overflow-x: auto;\n      scroll-snap-type: x mandatory;\n      scrollbar-width: none;\n      margin: 0 34px;\n      -webkit-overflow-scrolling: touch;\n    }\n\n    .bl-reviews__track::-webkit-scrollbar {\n      display: none;\n    }\n\n    .bl-reviews__slide {\n      flex: 0 0 100%;\n      min-width: 0;\n      scroll-snap-align: start;\n      scroll-snap-stop: always;\n      padding: 0 6px;\n    }\n\n    .bl-reviews__heading {\n      display: flex;\n      align-items: center;\n      flex-wrap: wrap;\n      gap: 8px;\n      margin-bottom: 6px;\n    }\n\n    .bl-reviews__stars {\n      color: var(--star-color);\n      font-size: 19px;\n      line-height: 1;\n      letter-spacing: 1px;\n      white-space: nowrap;\n    }\n\n    .bl-reviews__name {\n      color: var(--name-color);\n      font-family: inherit;\n      font-size: var(--text-size);\n      font-weight: 700;\n      line-height: 1.4;\n    }\n\n    .bl-reviews__copy {\n      color: var(--review-color);\n      font-family: inherit;\n      font-size: var(--text-size);\n      line-height: 1.55;\n      overflow-wrap: anywhere;\n    }\n\n    .bl-reviews__copy p {\n      margin: 0 0 10px;\n    }\n\n    .bl-reviews__copy p:last-child {\n      margin-bottom: 0;\n    }\n\n    .bl-reviews__arrow {\n      position: absolute;\n      top: 50%;\n      transform: translateY(-50%);\n      display: grid;\n      place-items: center;\n      width: 32px;\n      height: 44px;\n      padding: 0;\n      border: 0;\n      border-radius: 0;\n      background: transparent;\n      color: var(--arrow-color);\n      cursor: pointer;\n      appearance: none;\n      z-index: 1;\n    }\n\n    .bl-reviews__arrow--previous { left: 0; }\n    .bl-reviews__arrow--next { right: 0; }\n\n    .bl-reviews__arrow svg {\n      width: 18px;\n      height: 18px;\n      fill: none;\n      stroke: currentColor;\n      stroke-width: 2;\n      pointer-events: none;\n    }\n\n    .bl-reviews__arrow:focus-visible,\n    .bl-reviews__track:focus-visible {\n      outline: 2px solid var(--arrow-color);\n      outline-offset: 2px;\n    }\n\n    .bl-reviews__status {\n      position: absolute;\n      width: 1px;\n      height: 1px;\n      padding: 0;\n      margin: -1px;\n      overflow: hidden;\n      clip-path: inset(50%);\n      white-space: nowrap;\n      border: 0;\n    }\n  </style>\n\n  <button\n    class=\"bl-reviews__arrow bl-reviews__arrow--previous\"\n    type=\"button\"\n    aria-label=\"Previous review\"\n    onclick=\"this.parentElement.blReviewMove(-1)\"\n  >\n    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n      <path d=\"m15 5-7 7 7 7\"></path>\n    </svg>\n  </button>\n\n  <div\n    class=\"bl-reviews__track\"\n    tabindex=\"0\"\n    role=\"region\"\n    aria-roledescription=\"carousel\"\n    aria-label=\"Reviews. Swipe or use the arrow keys to browse.\"\n  >\n    <!-- REVIEW 1: Replace the sample name and copy -->\n    <div class=\"bl-reviews__slide\" role=\"group\"\n         aria-roledescription=\"slide\" aria-label=\"1 of 3\">\n      <div class=\"bl-reviews__heading\">\n        <span class=\"bl-reviews__stars\" role=\"img\"\n              aria-label=\"5 out of 5 stars\">★★★★★</span>\n        <span class=\"bl-reviews__name\">Sarah M.</span>\n      </div>\n      <div class=\"bl-reviews__copy\">\n        <p><b>Worth the investment.</b></p>\n        <p>“Not cheap, but you can immediately tell where the money went. Easily the nicest dog bed we've owned.”</p>\n      </div>\n    </div>\n\n    <!-- REVIEW 2 -->\n    <div class=\"bl-reviews__slide\" role=\"group\"\n         aria-roledescription=\"slide\" aria-label=\"2 of 3\">\n      <div class=\"bl-reviews__heading\">\n        <span class=\"bl-reviews__stars\" role=\"img\"\n              aria-label=\"5 out of 5 stars\">★★★★★</span>\n        <span class=\"bl-reviews__name\">Jennifer R.</span>\n      </div>\n      <div class=\"bl-reviews__copy\">\n        <p><strong>Finally, a bed that's easy to keep clean.</strong></p>\n        <p>“Love that I can wash the cover without worrying about what's soaking into the mattress underneath.”</p>\n      </div>\n    </div>\n\n    <!-- REVIEW 3 -->\n    <div class=\"bl-reviews__slide\" role=\"group\"\n         aria-roledescription=\"slide\" aria-label=\"3 of 3\">\n      <div class=\"bl-reviews__heading\">\n        <span class=\"bl-reviews__stars\" role=\"img\"\n              aria-label=\"5 out of 5 stars\">★★★★★</span>\n        <span class=\"bl-reviews__name\">Michael T.</span>\n      </div>\n      <div class=\"bl-reviews__copy\">\n        <p><strong>So much smarter than other beds.</strong></p>\n        <p>“Being able to replace components instead of throwing away the entire bed just makes sense.”</p>\n      </div>\n    </div>\n\n  <button\n    class=\"bl-reviews__arrow bl-reviews__arrow--next\"\n    type=\"button\"\n    aria-label=\"Next review\"\n    onclick=\"this.parentElement.blReviewMove(1)\"\n  >\n    <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\">\n      <path d=\"m9 5 7 7-7 7\"></path>\n    </svg>\n  </button>\n\n  <span class=\"bl-reviews__status\" aria-live=\"polite\"></span>\n\n  <script>\n    (function () {\n      function initializeReviews() {\n        document.querySelectorAll('.bl-reviews').forEach(function (root) {\n          if (root.dataset.ready === 'true') return;\n          root.dataset.ready = 'true';\n\n          var track = root.querySelector('.bl-reviews__track');\n          var slides = track.querySelectorAll('.bl-reviews__slide');\n          var status = root.querySelector('.bl-reviews__status');\n          var timer;\n\n          function currentIndex() {\n            var trackLeft = track.getBoundingClientRect().left;\n            var closest = 0;\n            var distance = Infinity;\n\n            slides.forEach(function (slide, index) {\n              var gap = Math.abs(\n                slide.getBoundingClientRect().left - trackLeft\n              );\n              if (gap < distance) {\n                distance = gap;\n                closest = index;\n              }\n            });\n\n            return closest;\n          }\n\n          root.blReviewMove = function (direction) {\n            var next = (\n              currentIndex() + direction + slides.length\n            ) % slides.length;\n\n            var offset =\n              slides[next].getBoundingClientRect().left -\n              slides[0].getBoundingClientRect().left;\n\n            track.scrollTo({\n              left: offset,\n              behavior: window.matchMedia(\n                '(prefers-reduced-motion: reduce)'\n              ).matches ? 'auto' : 'smooth'\n            });\n          };\n\n          track.addEventListener('keydown', function (event) {\n            if (event.key === 'ArrowRight' ||\n                event.key === 'ArrowLeft') {\n              event.preventDefault();\n              root.blReviewMove(event.key === 'ArrowRight' ? 1 : -1);\n            }\n          });\n\n          track.addEventListener('scroll', function () {\n            clearTimeout(timer);\n            timer = setTimeout(function () {\n              status.textContent =\n                'Review ' + (currentIndex() + 1) +\n                ' of ' + slides.length;\n            }, 150);\n          });\n\n          slides.forEach(function (slide, index) {\n            slide.setAttribute(\n              'aria-label', (index + 1) + ' of ' + slides.length\n            );\n          });\n\n          root.querySelectorAll('.bl-reviews__arrow')\n            .forEach(function (button) {\n              button.hidden = slides.length < 2;\n            });\n        });\n      }\n\n      initializeReviews();\n\n      if (!window.blReviewsEditorListener) {\n        document.addEventListener(\n          'shopify:section:load', initializeReviews\n        );\n        window.blReviewsEditorListener = true;\n      }\n    })();\n  </script>\n</div>",
+            "padding_bottom": 20
+          }
+        },
+        "divider_4gi4Ch": {
+          "type": "divider",
+          "settings": {
+            "show_line": false,
+            "padding_bottom": 20
+          }
+        },
+        "text_9dfHid": {
+          "type": "text",
+          "settings": {
+            "title": "<h2><strong>Built to Last. Designed to Adapt.</strong></h2><p>Made to Be Used.</p>",
+            "text_alignment": "center",
+            "padding_bottom": 20
+          }
+        },
         "product_accordion_3PUQKP": {
           "type": "product_accordion",
+          "disabled": true,
           "settings": {
             "accordion_heading": "Why a Fused Core™ ? ",
             "heading_style": "font-heading",
@@ -154,6 +425,7 @@
         },
         "product_accordion_hXhFtH": {
           "type": "product_accordion",
+          "disabled": true,
           "settings": {
             "accordion_heading": "Specs",
             "heading_style": "font-heading",
@@ -164,6 +436,7 @@
         },
         "product_accordion_9VtrcM": {
           "type": "product_accordion",
+          "disabled": true,
           "settings": {
             "accordion_heading": "Size",
             "heading_style": "font-heading",
@@ -174,6 +447,7 @@
         },
         "product_accordion_QdVqFx": {
           "type": "product_accordion",
+          "disabled": true,
           "settings": {
             "accordion_heading": "Care",
             "heading_style": "font-heading",
@@ -248,6 +522,7 @@
         },
         "upsell": {
           "type": "upsell",
+          "disabled": true,
           "settings": {
             "product_list": [
               "fused-core™-headrest-pillow",
@@ -277,7 +552,31 @@
         "reelup_shoppable_videos_reels_reelup_stories_e6nmX9",
         "text_WYgjzn",
         "description",
+        "text_r7JbWc",
+        "icon_Dak744",
+        "icon_94aMbm",
+        "icon_pgx9cL",
+        "icon_UPM8XF",
+        "text_43dFG9",
         "divider_tng6Wx",
+        "icon_PfDRDK",
+        "icon_Yid9zC",
+        "icon_VMWyRN",
+        "icon_EPyegz",
+        "icon_cNVwwY",
+        "icon_76YNjW",
+        "product_accordion_7c84nT",
+        "divider_qA4wcg",
+        "product_accordion_Xx443d",
+        "divider_RXGtRH",
+        "product_accordion_jdC7Yd",
+        "divider_3Kfh3t",
+        "product_accordion_zfmPG7",
+        "divider_JiJEh3",
+        "product_accordion_wnamVe",
+        "custom_code_3WJn8E",
+        "divider_4gi4Ch",
+        "text_9dfHid",
         "product_accordion_3PUQKP",
         "product_accordion_hXhFtH",
         "product_accordion_9VtrcM",
@@ -305,7 +604,7 @@
         "bg_color": "",
         "width": "wrapper",
         "padding_top": 30,
-        "padding_bottom": 60
+        "padding_bottom": 0
       }
     },
     "section_icons_row_Pw39Bb": {
@@ -352,6 +651,7 @@
         "text_Jz9q9h",
         "text_ryB6UF"
       ],
+      "disabled": true,
       "settings": {
         "alignment": "center",
         "columns": 4,
@@ -382,24 +682,90 @@
         "padding_bottom": 60
       }
     },
-    "1717599109039da9b7": {
-      "type": "apps",
-      "disabled": true,
-      "settings": {
-        "bg_color": "",
-        "width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
     "934a25a2-b3fc-4116-bf0d-6c292a2561de": {
       "type": "section-divider",
       "settings": {
         "show_line": true,
         "width": "wrapper",
-        "padding_top": 50,
+        "padding_top": 10,
         "padding_bottom": 20,
         "bg_color": ""
+      }
+    },
+    "section_text_gANPkg": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_YjhNfM": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_7xpXLE": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>BUILT FOR THIS</strong></p>",
+            "size": 150,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_QpYaGX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We built the Signature line to push the limits of what a dog bed can be. Exceptional comfort, uncompromising protection, and the freedom to adapt. A smarter investment in their everyday comfort.</p>",
+            "size": 100
+          }
+        },
+        "subheading_GyTjy4": {
+          "type": "subheading",
+          "settings": {
+            "text": "<h4>Replace less. Adapt as life changes. Keep their favorite spot.</h4>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "text_PVh8zA": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Built to Last. Designed to Adapt. Made to Be Used.</p>",
+            "size": 100
+          }
+        },
+        "button_iynGcg": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_YjhNfM",
+        "heading_7xpXLE",
+        "text_QpYaGX",
+        "subheading_GyTjy4",
+        "text_PVh8zA",
+        "button_iynGcg"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": true,
+        "text_color": "text-dark",
+        "width": "wrapper--narrow",
+        "padding_top": 40,
+        "padding_bottom": 20
       }
     },
     "17186286294c4f0ab8": {
@@ -522,6 +888,7 @@
         "column_7zhCwa",
         "column_rigzTC"
       ],
+      "disabled": true,
       "custom_css": [
         "p {text-align: left;}",
         "svg {display: none;}"
@@ -537,138 +904,12 @@
         "padding_bottom": 16
       }
     },
-    "812de66c-1ea1-431c-a48a-d7b9a49247b9": {
-      "type": "section-promotion-row",
-      "blocks": {
-        "template--18963859636539__812de66c-1ea1-431c-a48a-d7b9a49247b9-column-1": {
-          "type": "column",
-          "settings": {
-            "subheading": "",
-            "subheading_size": 80,
-            "heading": "<h6>TOUGHER.</h6>",
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#ffffff",
-            "heading_size": 140,
-            "description": "We use custom materials and durable construction, sustainably designed with premium recycled textiles that outperform non-recycled versions.",
-            "description_size": 85,
-            "disclaimer": "",
-            "disclaimer_size": 75,
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small",
-            "bg_color": "",
-            "gradient_background": "",
-            "text_color": "",
-            "overlay_opacity": 10
-          }
-        },
-        "88deaebf-5eea-47a9-84b7-686a79c002ea": {
-          "type": "column",
-          "settings": {
-            "subheading": "",
-            "subheading_size": 80,
-            "heading": "<h6>GREENER.</h6>",
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#ffffff",
-            "heading_size": 140,
-            "description": "Reflects our dedication to sustainability— not only through the use of recycled materials, but also by creating products designed to last longer and be replaced less often.",
-            "description_size": 85,
-            "disclaimer": "",
-            "disclaimer_size": 75,
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small",
-            "bg_color": "",
-            "gradient_background": "",
-            "text_color": "",
-            "overlay_opacity": 10
-          }
-        },
-        "845e046a-98c6-4171-8884-ee332a591041": {
-          "type": "column",
-          "settings": {
-            "subheading": "",
-            "subheading_size": 80,
-            "heading": "<h6>CLEANER.</h6>",
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#ffffff",
-            "heading_size": 140,
-            "description": "Refers to our all-natural, antibacterial StayFresh™ technology, which keeps your dog’s bed cleaner between washes by fighting odors and bacteria.",
-            "description_size": 85,
-            "disclaimer": "",
-            "disclaimer_size": 75,
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small",
-            "bg_color": "",
-            "gradient_background": "",
-            "text_color": "",
-            "overlay_opacity": 10
-          }
-        },
-        "template--18963859636539__812de66c-1ea1-431c-a48a-d7b9a49247b9-column-2": {
-          "type": "column",
-          "settings": {
-            "subheading": "",
-            "subheading_size": 80,
-            "heading": "<h6>FUSED CORE™ MATTRESS</h6>",
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#ffffff",
-            "heading_size": 140,
-            "description": "Crafted for active dogs, this robust, one-of-a-kind, 100% waterproof orthopedic mattress is built to last, withstands scratching, digging, and moisture.",
-            "description_size": 85,
-            "disclaimer": "",
-            "disclaimer_size": 75,
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--solid",
-            "button_size": "btn--small",
-            "bg_color": "",
-            "gradient_background": "",
-            "text_color": "",
-            "overlay_opacity": 10
-          }
-        }
-      },
-      "block_order": [
-        "template--18963859636539__812de66c-1ea1-431c-a48a-d7b9a49247b9-column-1",
-        "88deaebf-5eea-47a9-84b7-686a79c002ea",
-        "845e046a-98c6-4171-8884-ee332a591041",
-        "template--18963859636539__812de66c-1ea1-431c-a48a-d7b9a49247b9-column-2"
-      ],
-      "disabled": true,
-      "custom_css": [
-        "p {text-align: left;}",
-        "svg {display: none;}"
-      ],
-      "settings": {
-        "layout": "none",
-        "height": "200",
-        "bg_color": "",
-        "block_style": "default",
-        "enable_slider_mobile": true,
-        "width": "wrapper--full-padded",
-        "padding_top": 14,
-        "padding_bottom": 60
-      }
-    },
     "section_video_Jc3cYT": {
       "type": "section-video",
       "settings": {
-        "video_height": "six-fifty-height",
+        "video_height": "four-fifty-height",
         "text_position": "middle-center",
-        "video_link_bg": "https://cdn.shopify.com/videos/c/o/v/bb438cd5d29f45539351994bbddaea6e.mp4",
+        "video_link_bg": "https://cdn.shopify.com/videos/c/o/v/27987671c5d44be787a27dca87cf9fce.mp4",
         "video_link": "",
         "image": "shopify://shop_images/Beast_2.png",
         "overlay_opacity": 10,
@@ -677,13 +918,97 @@
         "heading_highlight_type": "italics",
         "highlight_color": "#d43747",
         "highlight_text_color": "#000000",
-        "text": "100% Waterproof. Unmatched Durability & Comfort",
+        "text": "",
         "heading_size": 100,
         "button_text": "",
         "button_link": "",
         "button_color": "btn--white",
         "button_style": "btn--solid-border",
         "button_size": "btn--small"
+      }
+    },
+    "section_accordions_E9drEA": {
+      "type": "section-accordions",
+      "blocks": {
+        "text_YWWJnN": {
+          "type": "text",
+          "settings": {
+            "title": "Why invest in a Black Lab bed?",
+            "text": "<p>Our Signature beds are designed for lasting comfort, easier maintenance and long-term ownership. Independently replaceable components mean you can replace what you need rather than the entire bed.</p>"
+          }
+        },
+        "text_UXMVMT": {
+          "type": "text",
+          "settings": {
+            "title": "Are Black Lab beds chew-proof?",
+            "text": "<p>Our beds are engineered for exceptional everyday durability, but no dog bed is indestructible. We recommend supervision for persistent chewers.</p>"
+          }
+        },
+        "text_apVYHd": {
+          "type": "text",
+          "settings": {
+            "title": "Can I upgrade my bed later?",
+            "text": "<p>Absolutely. Add compatible pillows, bolsters or interchangeable covers whenever you're ready.</p>"
+          }
+        },
+        "text_axLPyz": {
+          "type": "text",
+          "settings": {
+            "title": "Are Signature beds crate-friendly?",
+            "text": "<p>Yes. Measure the interior of your crate and compare it with the overall dimensions of your chosen bed configuration.</p>"
+          }
+        },
+        "text_zFgwHE": {
+          "type": "text",
+          "settings": {
+            "title": "Is the mattress really waterproof?",
+            "text": "<p></p><p>Yes. Our Fused Core™ mattress features a waterproof shell with heat-welded seams that protect the orthopedic foam from moisture.</p>"
+          }
+        },
+        "text_HC7aEz": {
+          "type": "text",
+          "settings": {
+            "title": "How easy is it to keep clean?",
+            "text": "<p>Machine wash the removable cover and wipe down the waterproof mattress. Built-in StayFresh technology helps control odors between washes.</p>"
+          }
+        },
+        "text_c3mXQt": {
+          "type": "text",
+          "settings": {
+            "title": "What if my cover wears out?",
+            "text": "<p>Simply replace the cover. BLACK LIST members receive 20% off eligible replacement components through Renew for Life™.</p>"
+          }
+        },
+        "text_tUtzft": {
+          "type": "text",
+          "settings": {
+            "title": "Are orthopedic beds only for older dogs?",
+            "text": "<p>No. Supportive orthopedic foam provides a comfortable resting surface for dogs of all ages.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YWWJnN",
+        "text_UXMVMT",
+        "text_apVYHd",
+        "text_axLPyz",
+        "text_zFgwHE",
+        "text_HC7aEz",
+        "text_c3mXQt",
+        "text_tUtzft"
+      ],
+      "settings": {
+        "layout": "two-columns",
+        "show_accordion_divider": false,
+        "title": "Good to Know.",
+        "subheading": "",
+        "text": "",
+        "tabs_bg_color": "#fafafa",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
       }
     },
     "section_custom_html_DDGbpe": {
@@ -717,47 +1042,61 @@
         "padding_bottom": 60
       }
     },
-    "section_text_kh3m6K": {
-      "type": "section-text",
+    "section_tab_collections_7MbfQ6": {
+      "type": "section-tab-collections",
       "blocks": {
-        "heading_A7DiEc": {
-          "type": "heading",
+        "collection_6KTTBW": {
+          "type": "collection",
           "settings": {
-            "text": "<p>PIONEERING INNOVATION</p>",
-            "size": 75,
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#000000"
+            "title": "ADD-ONS",
+            "tab_collection": "fused-core™-add-ons",
+            "number_of_products": 6,
+            "show_image": false,
+            "overlay_opacity": 10,
+            "heading": "",
+            "text_color": "text-light",
+            "button_text": "View All",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
           }
         },
-        "subheading_Cbczpy": {
-          "type": "subheading",
+        "collection_hharJB": {
+          "type": "collection",
           "settings": {
-            "text": "<p>CREATED WITHOUT COMPROMISE </p>",
-            "size": 100,
-            "margin_bottom": 16
+            "title": "SIGNATURE BEDS",
+            "tab_collection": "core-dog-beds",
+            "number_of_products": 6,
+            "show_image": false,
+            "overlay_opacity": 10,
+            "heading": "",
+            "text_color": "text-light",
+            "button_text": "View All",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
           }
         }
       },
       "block_order": [
-        "heading_A7DiEc",
-        "subheading_Cbczpy"
+        "collection_6KTTBW",
+        "collection_hharJB"
       ],
+      "name": "Tab collections",
       "settings": {
-        "show_spacer_lines": true,
-        "text_position": "center",
+        "image_aspect_ratio": 1.3,
+        "text_alignment": "text-center",
+        "title": "Make It Their Own.",
+        "text": "Start with the bed they need today. Make it even better whenever you're ready.",
+        "tab_heading_size": 125,
+        "show_buttons": true,
+        "collection_button_text": "Shop Now",
+        "collection_button_color": "btn--black",
+        "collection_button_style": "btn--solid",
+        "collection_button_size": "btn--small",
         "bg_color_secondary": false,
-        "text_color": "text-dark",
-        "width": "wrapper--narrow",
-        "padding_top": 10,
-        "padding_bottom": 10
-      }
-    },
-    "1683228471332ba1cf": {
-      "type": "apps",
-      "disabled": true,
-      "settings": {
-        "bg_color": "",
         "width": "wrapper",
         "padding_top": 60,
         "padding_bottom": 60
@@ -775,136 +1114,40 @@
         "padding_bottom": 60
       }
     },
-    "section_image_with_text_Pwa73x": {
-      "type": "section-image-with-text",
-      "disabled": true,
-      "settings": {
-        "section_height": "six-fifty-height",
-        "layout": "inline",
-        "image_location": "left",
-        "image_width": "narrow",
-        "image": "shopify://shop_images/beastlayerstext.webp",
-        "subheading": "",
-        "title": "<p>UltraTough. Waterproof.</p>",
-        "heading_highlight_type": "circle",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "heading_size": 100,
-        "content": "<p>Introducing our Fused Core™ Mattress, the first of its kind. Single-piece construction, this ultra-durable marvel offers unmatched orthopedic support for your pup. Unlike traditional mattresses, it's heavy-duty fabric and fused seams are designed to withstand water, slobber, drool, accidents, and more. Keeping all moisture away from the foam inside. Worry-free comfort guaranteed. Included pillow top mattress cover ads cloud-like comfort.</p>",
-        "text_alignment": "left",
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--black",
-        "button_style": "btn--solid",
-        "button_size": "btn--small",
-        "video_link": "",
-        "text_color": "text-dark",
-        "bg_color": "",
-        "gradient": "",
-        "section_width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
-    "section_image_with_text_yqJKiA": {
-      "type": "section-image-with-text",
-      "settings": {
-        "section_height": "six-fifty-height",
-        "layout": "inline",
-        "image_location": "right",
-        "image_width": "narrow",
-        "image": "shopify://shop_images/stayfresh_2.png",
-        "subheading": "",
-        "title": "<p>Stays Fresher. Guaranteed.</p>",
-        "heading_highlight_type": "circle",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "heading_size": 100,
-        "content": "<p>Our all-natural StayFresh™ technology actively fights bacteria causing odors. Keeping your pups bed cleaner between washes and your home more hygienic. This bluesign® certified eco-tech is guaranteed for the life of the bed.</p>",
-        "text_alignment": "left",
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--black",
-        "button_style": "btn--solid",
-        "button_size": "btn--small",
-        "video_link": "",
-        "text_color": "text-dark",
-        "bg_color": "",
-        "gradient": "",
-        "section_width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
-    "section_image_with_text_4Q3zAm": {
-      "type": "section-image-with-text",
-      "settings": {
-        "section_height": "six-fifty-height",
-        "layout": "inline",
-        "image_location": "left",
-        "image_width": "narrow",
-        "image": "shopify://shop_images/golden_bolster.png",
-        "subheading": "",
-        "title": "<p>Diggably Durable™</p>",
-        "heading_highlight_type": "circle",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "heading_size": 100,
-        "content": "<p>Our custom engineered fabric is designed for a pups life. Tough than nails, waterproof, soft to the touch, and it fights bacteria and odors with all-natural StayFresh™. Designed with a hidden water resistant zipper for easy maintenance and washing.</p>",
-        "text_alignment": "left",
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--black",
-        "button_style": "btn--solid",
-        "button_size": "btn--small",
-        "video_link": "",
-        "text_color": "text-dark",
-        "bg_color": "",
-        "gradient": "",
-        "section_width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
-    "7eee41c8-903d-437f-a2f6-d33ba39f7db6": {
+    "section_text_z76nEy": {
       "type": "section-text",
       "blocks": {
-        "a71ed9be-fc3b-4e2f-b9ec-1557289e4e23": {
+        "heading_ChkxUH": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>MADE TO BE USED. PUT TO THE TEST.</strong></p>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#d43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_gWPjgM": {
           "type": "text",
           "settings": {
-            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+            "text": "<p>From everyday life to extreme conditions, see what Black Lab is made of.</p>",
             "size": 100
           }
         }
       },
       "block_order": [
-        "a71ed9be-fc3b-4e2f-b9ec-1557289e4e23"
+        "heading_ChkxUH",
+        "text_gWPjgM"
       ],
-      "disabled": true,
+      "name": "Text",
       "settings": {
-        "show_spacer_lines": true,
+        "show_spacer_lines": false,
         "text_position": "center",
         "bg_color_secondary": false,
         "text_color": "text-dark",
         "width": "wrapper--narrow",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
-    "section_image_xgq36t": {
-      "type": "section-image",
-      "disabled": true,
-      "settings": {
-        "image": "shopify://shop_images/BEAST_INFO_bf5507c6-79ea-4a04-a822-340853e01026.png",
-        "height": "original-height",
-        "enable_mobile_height": false,
-        "mobile_height": "original-height-mobile",
-        "enable_stretch": true,
-        "image_position": "center",
-        "bg_color_secondary": false,
-        "width": "wrapper--full-padded",
-        "padding_top": 10,
-        "padding_bottom": 20
+        "padding_top": 30,
+        "padding_bottom": 0
       }
     },
     "testimonials": {
@@ -1020,40 +1263,23 @@
         "padding_bottom": 60
       }
     },
-    "7920b484-04a8-4a03-b011-ae299931e593": {
-      "type": "section-divider",
+    "1798314957530746ae": {
+      "type": "apps",
+      "blocks": {
+        "reelup_shoppable_videos_reels_reelup_playlist_XVwP7J": {
+          "type": "shopify://apps/reelup-shoppable-videos-reels/blocks/reelup_playlist/a8ec9e4d-d192-44f7-9c23-595f9ee7dd5b",
+          "settings": {
+            "playlist_id": "rl_pl_17016"
+          }
+        }
+      },
+      "block_order": [
+        "reelup_shoppable_videos_reels_reelup_playlist_XVwP7J"
+      ],
       "settings": {
-        "show_line": true,
+        "bg_color": "",
         "width": "wrapper",
-        "padding_top": 50,
-        "padding_bottom": 50,
-        "bg_color": ""
-      }
-    },
-    "fae30a91-d50a-4bcd-aff2-24e6353dd9be": {
-      "type": "section-collection",
-      "settings": {
-        "collection": "best-sellers",
-        "products_layout": "carousel",
-        "number_of_products": 6,
-        "products_per_row_on_desktop": 4,
-        "columns_mobile": "2",
-        "text_alignment": "text-left",
-        "title": "<p>More Products</p>",
-        "heading_highlight_type": "circle",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "heading_size": 100,
-        "text": "",
-        "text_size": 100,
-        "button_text": "Shop Now",
-        "button_color": "btn--black",
-        "button_style": "btn--text",
-        "button_size": "btn--large",
-        "bg_color_secondary": false,
-        "enable_slider_mobile": true,
-        "width": "wrapper--full-padded",
-        "padding_top": 60,
+        "padding_top": 0,
         "padding_bottom": 60
       }
     },
@@ -1208,6 +1434,7 @@
         "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-2",
         "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-3"
       ],
+      "disabled": true,
       "settings": {
         "height": "four-fifty-height",
         "enable_mobile_height": false,
@@ -1254,25 +1481,19 @@
     "main",
     "section_icons_row_Pw39Bb",
     "section_custom_html_ewaUYq",
-    "1717599109039da9b7",
     "934a25a2-b3fc-4116-bf0d-6c292a2561de",
+    "section_text_gANPkg",
     "17186286294c4f0ab8",
     "section_promotion_row_FB9FQY",
-    "812de66c-1ea1-431c-a48a-d7b9a49247b9",
     "section_video_Jc3cYT",
+    "section_accordions_E9drEA",
     "section_custom_html_DDGbpe",
     "171346387931e300bd",
-    "section_text_kh3m6K",
-    "1683228471332ba1cf",
+    "section_tab_collections_7MbfQ6",
     "related",
-    "section_image_with_text_Pwa73x",
-    "section_image_with_text_yqJKiA",
-    "section_image_with_text_4Q3zAm",
-    "7eee41c8-903d-437f-a2f6-d33ba39f7db6",
-    "section_image_xgq36t",
+    "section_text_z76nEy",
     "testimonials",
-    "7920b484-04a8-4a03-b011-ae299931e593",
-    "fae30a91-d50a-4bcd-aff2-24e6353dd9be",
+    "1798314957530746ae",
     "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2",
     "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1",
     "blocks_XBtqTe"
