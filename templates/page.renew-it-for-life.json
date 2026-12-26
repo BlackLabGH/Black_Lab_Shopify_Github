@@ -242,6 +242,7 @@
         },
         "button_9MJyPd": {
           "type": "button",
+          "disabled": true,
           "settings": {
             "button_text": "EXPLORE THE BLACK LIST",
             "button_link": "",
