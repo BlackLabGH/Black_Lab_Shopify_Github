@@ -34,9 +34,9 @@
           "type": "heading",
           "settings": {
             "text": "<p><strong>Built to Last. Designed to Be Renewed.</strong></p>",
-            "size": 120,
+            "size": 100,
             "heading_highlight_type": "italics",
-            "highlight_color": "#D43747",
+            "highlight_color": "#d43747",
             "highlight_text_color": "#000"
           }
         },
@@ -91,9 +91,9 @@
           "type": "heading",
           "settings": {
             "text": "<p><strong>Replace the Part. Not the Bed.</strong></p>",
-            "size": 120,
+            "size": 100,
             "heading_highlight_type": "italics",
-            "highlight_color": "#D43747",
+            "highlight_color": "#d43747",
             "highlight_text_color": "#000"
           }
         },
@@ -130,7 +130,7 @@
             "text": "<p><strong>A New Life for Every Layer.</strong></p>",
             "size": 100,
             "heading_highlight_type": "italics",
-            "highlight_color": "#D43747",
+            "highlight_color": "#d43747",
             "highlight_text_color": "#000"
           }
         }
@@ -227,9 +227,9 @@
           "type": "heading",
           "settings": {
             "text": "<p>Because loyalty should be rewarded.</p>",
-            "size": 120,
+            "size": 100,
             "heading_highlight_type": "italics",
-            "highlight_color": "#D43747",
+            "highlight_color": "#d43747",
             "highlight_text_color": "#000"
           }
         },
@@ -278,7 +278,7 @@
             "text": "<p><strong>Renewing Is Simple.</strong></p>",
             "size": 100,
             "heading_highlight_type": "italics",
-            "highlight_color": "#D43747",
+            "highlight_color": "#d43747",
             "highlight_text_color": "#000"
           }
         },
@@ -320,9 +320,9 @@
           "type": "heading",
           "settings": {
             "text": "<p><strong>Made for Life. Not the Landfill.</strong></p>",
-            "size": 120,
+            "size": 100,
             "heading_highlight_type": "italics",
-            "highlight_color": "#D43747",
+            "highlight_color": "#d43747",
             "highlight_text_color": "#000"
           }
         },
