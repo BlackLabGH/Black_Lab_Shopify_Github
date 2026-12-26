@@ -1672,41 +1672,6 @@
         "text_color": "text-light"
       }
     },
-    "section_text_8fpHxP": {
-      "type": "section-text",
-      "blocks": {
-        "subheading_k48CwY": {
-          "type": "subheading",
-          "settings": {
-            "text": "<p><em>Membership and program terms apply.</em></p>",
-            "size": 100,
-            "margin_bottom": 16
-          }
-        },
-        "text_KrUCeF": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
-            "size": 100
-          }
-        }
-      },
-      "block_order": [
-        "subheading_k48CwY",
-        "text_KrUCeF"
-      ],
-      "name": "Text",
-      "settings": {
-        "show_spacer_lines": true,
-        "text_position": "left",
-        "bg_color_secondary": false,
-        "text_color": "text-dark",
-        "width": "wrapper--full-padded",
-        "padding_top": 0,
-        "padding_bottom": 30
-      }
-    },
     "section_tab_collections_3Wba3i": {
       "type": "section-tab-collections",
       "blocks": {
@@ -1839,6 +1804,41 @@
         "width": "wrapper",
         "padding_top": 60,
         "padding_bottom": 10
+      }
+    },
+    "section_text_8fpHxP": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_k48CwY": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p><em>Membership and program terms apply.</em></p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "text_KrUCeF": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_k48CwY",
+        "text_KrUCeF"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper",
+        "padding_top": 0,
+        "padding_bottom": 30
       }
     }
   },
