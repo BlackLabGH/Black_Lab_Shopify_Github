@@ -1,0 +1,110 @@
+{% doc %}
+  @prompt
+    a adjustable dicider line, color length, thickness padding and a toggle for width
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-divider-{{ ai_gen_id }} {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding-top: {{ block.settings.padding_top }}px;
+    padding-bottom: {{ block.settings.padding_bottom }}px;
+  }
+
+  .ai-divider-{{ ai_gen_id }}__line {
+    display: block;
+    width: {{ block.settings.line_width }}%;
+    height: {{ block.settings.thickness }}px;
+    margin: 0 auto;
+    border: 0;
+    background-color: {{ block.settings.line_color }};
+  }
+
+  @media screen and (min-width: 750px) {
+    .ai-divider-{{ ai_gen_id }} {
+      width: {% if block.settings.full_width %}100%{% else %}{{ block.settings.desktop_width_percent }}%{% endif %};
+    }
+  }
+{% endstyle %}
+
+<div class="ai-divider-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  <hr class="ai-divider-{{ ai_gen_id }}__line" aria-hidden="true">
+</div>
+
+{% schema %}
+{
+  "name": "Adjustable divider",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "full_width",
+      "label": "Use full block width",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "desktop_width_percent",
+      "label": "Desktop width",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "line_width",
+      "label": "Line length",
+      "min": 10,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "thickness",
+      "label": "Thickness",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "unit": "px",
+      "default": 1
+    },
+    {
+      "type": "color",
+      "id": "line_color",
+      "label": "Line color",
+      "default": "#D3D3D3"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "default": 20
+    }
+  ],
+  "presets": [
+    {
+      "name": "Adjustable divider"
+    }
+  ],
+  "tag": null
+}
+{% endschema %}
