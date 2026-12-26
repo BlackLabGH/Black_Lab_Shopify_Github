@@ -41,7 +41,7 @@
     "heading_style": "font-body",
     "product_grid_text_size": 75,
     "products_per_row_on_desktop": 4,
-    "products_per_row_on_mobile": "1",
+    "products_per_row_on_mobile": "2",
     "image_size": "contain",
     "image_aspect_ratio": 1,
     "show_gray_bg": true,
