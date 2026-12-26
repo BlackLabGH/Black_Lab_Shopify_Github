@@ -822,9 +822,10 @@
         "text_block_pJ6L4p": {
           "type": "text_block",
           "settings": {
+            "image": "shopify://shop_images/golden_bolster.png",
             "title": "Designed to Adapt.",
             "text": "<p>Change the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
-            "button_text": "Learn More",
+            "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
             "button_style": "btn--text",
@@ -839,7 +840,7 @@
             "image": "shopify://shop_images/swap_covers.png",
             "title": "Renew for Life™",
             "text": "<p>BLACK LIST members save 15% on eligible replacement components. More years of comfort. Less waste.</p>",
-            "button_text": "Learn More",
+            "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
             "button_style": "btn--text",
@@ -854,7 +855,7 @@
             "image": "shopify://shop_images/Waterproof_orthopedic_dog_bed_being_rinsed_clean.png",
             "title": "Waterproof at the Core.",
             "text": "<p>Heat-welded seams protect the orthopedic foam from spills, accidents, and moisture.</p>",
-            "button_text": "Learn More",
+            "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
             "button_style": "btn--text",
@@ -866,9 +867,10 @@
         "text_block_wmLX7D": {
           "type": "text_block",
           "settings": {
+            "image": "shopify://shop_images/paws_on_bed_2.png",
             "title": "Tough by Design.",
             "text": "<p>Multi-layer Eco-Tough fabric engineered to withstand years of everyday use.</p>",
-            "button_text": "Learn More",
+            "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
             "button_style": "btn--text",
@@ -880,9 +882,10 @@
         "text_block_RxrFtV": {
           "type": "text_block",
           "settings": {
+            "image": "shopify://shop_images/darkcamoliving.png",
             "title": "Comfort That Lasts.",
             "text": "<p>Four inches of orthopedic foam paired with a quilted comfort layer.</p>",
-            "button_text": "Learn More",
+            "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
             "button_style": "btn--text",
@@ -894,9 +897,10 @@
         "text_block_zMVWQ3": {
           "type": "text_block",
           "settings": {
+            "image": "shopify://shop_images/beast_at_home.png",
             "title": "Fresher Between Washes.",
             "text": "<p>Built-in Polygiene® StayFresh odor protection for the life of the fabric.</p>",
-            "button_text": "Learn More",
+            "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
             "button_style": "btn--text",
@@ -908,9 +912,10 @@
         "text_block_T8aTkc": {
           "type": "text_block",
           "settings": {
+            "image": "shopify://shop_images/washing_machine.png",
             "title": "Made to Be Washed.",
             "text": "<p>Removable covers engineered to withstand repeated machine washing.</p>",
-            "button_text": "Learn More",
+            "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
             "button_style": "btn--text",
@@ -1307,6 +1312,7 @@
         "845e046a-98c6-4171-8884-ee332a591041",
         "template--18963859636539__812de66c-1ea1-431c-a48a-d7b9a49247b9-column-2"
       ],
+      "disabled": true,
       "custom_css": [
         "p {text-align: left;}",
         "svg {display: none;}"
@@ -1430,33 +1436,6 @@
         "bg_color": "",
         "testimonial_block_color": "",
         "testimonial_text_color": "text-dark",
-        "width": "wrapper--full-padded",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
-    "fae30a91-d50a-4bcd-aff2-24e6353dd9be": {
-      "type": "section-collection",
-      "settings": {
-        "collection": "best-sellers",
-        "products_layout": "carousel",
-        "number_of_products": 6,
-        "products_per_row_on_desktop": 4,
-        "columns_mobile": "2",
-        "text_alignment": "text-left",
-        "title": "<p>More Products</p>",
-        "heading_highlight_type": "circle",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "heading_size": 100,
-        "text": "",
-        "text_size": 100,
-        "button_text": "Shop Now",
-        "button_color": "btn--black",
-        "button_style": "btn--text",
-        "button_size": "btn--large",
-        "bg_color_secondary": false,
-        "enable_slider_mobile": true,
         "width": "wrapper--full-padded",
         "padding_top": 60,
         "padding_bottom": 60
@@ -1692,6 +1671,175 @@
         "mobile_layout": "layout-overlay",
         "text_color": "text-light"
       }
+    },
+    "section_text_8fpHxP": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_k48CwY": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p><em>Membership and program terms apply.</em></p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "text_KrUCeF": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_k48CwY",
+        "text_KrUCeF"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 0,
+        "padding_bottom": 30
+      }
+    },
+    "section_tab_collections_3Wba3i": {
+      "type": "section-tab-collections",
+      "blocks": {
+        "collection_9HYDbt": {
+          "type": "collection",
+          "settings": {
+            "title": "ADD-ONS",
+            "tab_collection": "fused-core™-add-ons",
+            "number_of_products": 6,
+            "show_image": false,
+            "overlay_opacity": 10,
+            "heading": "",
+            "text_color": "text-light",
+            "button_text": "View All",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        },
+        "collection_ebmYaz": {
+          "type": "collection",
+          "settings": {
+            "title": "SIGNATURE BEDS",
+            "tab_collection": "core-dog-beds",
+            "number_of_products": 6,
+            "show_image": false,
+            "overlay_opacity": 10,
+            "heading": "",
+            "text_color": "text-light",
+            "button_text": "View All",
+            "button_link": "",
+            "button_color": "btn--white",
+            "button_style": "btn--solid-border",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "collection_9HYDbt",
+        "collection_ebmYaz"
+      ],
+      "name": "Tab collections",
+      "settings": {
+        "image_aspect_ratio": 1.3,
+        "text_alignment": "text-center",
+        "title": "Make It Their Own.",
+        "text": "Start with the bed they need today. Make it even better whenever you're ready.",
+        "tab_heading_size": 125,
+        "show_buttons": true,
+        "collection_button_text": "Shop Now",
+        "collection_button_color": "btn--black",
+        "collection_button_style": "btn--solid",
+        "collection_button_size": "btn--small",
+        "bg_color_secondary": false,
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_t8VNGC": {
+      "type": "section-text",
+      "blocks": {
+        "heading_MLfcRb": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>MADE TO BE USED. PUT TO THE TEST.</strong></p>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_iGaHRL": {
+          "type": "text",
+          "settings": {
+            "text": "<p>From everyday life to extreme conditions, see what Black Lab is made of.</p>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "heading_MLfcRb",
+        "text_iGaHRL"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": false,
+        "text_position": "center",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--narrow",
+        "padding_top": 30,
+        "padding_bottom": 0
+      }
+    },
+    "1798304155970c642d": {
+      "type": "apps",
+      "blocks": {
+        "reelup_shoppable_videos_reels_reelup_playlist_6mdAFn": {
+          "type": "shopify://apps/reelup-shoppable-videos-reels/blocks/reelup_playlist/a8ec9e4d-d192-44f7-9c23-595f9ee7dd5b",
+          "settings": {
+            "playlist_id": "rl_pl_17016"
+          }
+        }
+      },
+      "block_order": [
+        "reelup_shoppable_videos_reels_reelup_playlist_6mdAFn"
+      ],
+      "settings": {
+        "bg_color": "",
+        "width": "wrapper",
+        "padding_top": 0,
+        "padding_bottom": 20
+      }
+    },
+    "section_newsletter_hkXFaR": {
+      "type": "section-newsletter",
+      "name": "Newsletter",
+      "settings": {
+        "flex_align": "align--middle-left",
+        "text_color": "text-dark",
+        "title": "JOIN THE BLACK LIST",
+        "text": "<h1><strong>Membership Has Its Benefits.</strong></h1><p>✓ Free shipping on your first order.</p><p>✓ Free shipping on future orders $75+.</p><p>✓ 15% off eligible replacement components.</p><p>✓ Early access to new products and exclusive offers.</p><p></p><h4>No fees. No points. Just member benefits.</h4><h4></h4>",
+        "extra_fields": "",
+        "button_text": "JOIN THE LIST",
+        "bg_color": "",
+        "image_height": "three-fifty-height",
+        "overlay_opacity": 10,
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 10
+      }
     }
   },
   "order": [
@@ -1712,9 +1860,13 @@
     "section_image_with_text_yqJKiA",
     "812de66c-1ea1-431c-a48a-d7b9a49247b9",
     "testimonials",
-    "fae30a91-d50a-4bcd-aff2-24e6353dd9be",
     "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2",
     "section_icons_row_Pw39Bb",
-    "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1"
+    "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1",
+    "section_tab_collections_3Wba3i",
+    "section_text_t8VNGC",
+    "1798304155970c642d",
+    "section_newsletter_hkXFaR",
+    "section_text_8fpHxP"
   ]
 }
