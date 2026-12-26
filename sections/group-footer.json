@@ -11,6 +11,24 @@
   "type": "footer",
   "name": "Footer",
   "sections": {
+    "section_newsletter_dAt8cD": {
+      "type": "section-newsletter",
+      "name": "Newsletter",
+      "settings": {
+        "flex_align": "align--middle-left",
+        "text_color": "text-light",
+        "title": "JOIN THE BLACK LIST.",
+        "text": "<p>✓ Loyalty has its benefits.</p><p>&nbsp;✓ Free shipping on your first order</p><p>&nbsp;✓ Ongoing free shipping on orders over $75</p><p>&nbsp;✓ Renew It for Life™ — 15% off eligible replacements</p><h4>&nbsp; &nbsp; No fees. No points. Just member benefits.</h4>",
+        "extra_fields": "",
+        "button_text": "JOIN THE LIST",
+        "bg_color": "#000000",
+        "image_height": "three-fifty-height",
+        "overlay_opacity": 10,
+        "width": "wrapper",
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    },
     "footer": {
       "type": "footer",
       "blocks": {
@@ -23,16 +41,6 @@
             "show_shop_name": true,
             "text": "<p><strong>Be Loyal.</strong></p>",
             "column_width": "25"
-          }
-        },
-        "580900f9-3af4-4e56-bb51-a6ad086f0e3e": {
-          "type": "link",
-          "disabled": true,
-          "settings": {
-            "alignment": "text-left",
-            "menu": "footer",
-            "title": "CURRENTLY PLAYING",
-            "column_width": "20"
           }
         },
         "footer-block-2": {
@@ -53,8 +61,18 @@
             "column_width": "20"
           }
         },
+        "link_HUxJzE": {
+          "type": "link",
+          "settings": {
+            "alignment": "text-left",
+            "menu": "footer-product-list",
+            "title": "",
+            "column_width": "20"
+          }
+        },
         "footer-block-3": {
           "type": "newsletter",
+          "disabled": true,
           "settings": {
             "alignment": "text-left",
             "title": "JOIN THE BLACK LIST",
@@ -65,9 +83,9 @@
       },
       "block_order": [
         "footer-block-0",
-        "580900f9-3af4-4e56-bb51-a6ad086f0e3e",
         "footer-block-2",
         "cfd93929-fc39-4ade-b915-d7e45fef57cf",
+        "link_HUxJzE",
         "footer-block-3"
       ],
       "settings": {
@@ -90,6 +108,7 @@
     }
   },
   "order": [
+    "section_newsletter_dAt8cD",
     "footer"
   ]
 }
