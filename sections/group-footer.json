@@ -11,6 +11,28 @@
   "type": "footer",
   "name": "Footer",
   "sections": {
+    "17983116964bec488c": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_990bb4b_hVQpVE": {
+          "type": "ai_gen_block_990bb4b",
+          "settings": {
+            "full_width": true,
+            "desktop_width_percent": 100,
+            "line_width": 90,
+            "thickness": 1,
+            "line_color": "#D3D3D3",
+            "padding_top": 20,
+            "padding_bottom": 20
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_990bb4b_hVQpVE"
+      ],
+      "settings": {}
+    },
     "section_newsletter_dAt8cD": {
       "type": "section-newsletter",
       "name": "Newsletter",
@@ -108,6 +130,7 @@
     }
   },
   "order": [
+    "17983116964bec488c",
     "section_newsletter_dAt8cD",
     "footer"
   ]

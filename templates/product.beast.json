@@ -1806,43 +1806,6 @@
         "padding_top": 60,
         "padding_bottom": 10
       }
-    },
-    "section_text_8fpHxP": {
-      "type": "section-text",
-      "blocks": {
-        "subheading_k48CwY": {
-          "type": "subheading",
-          "disabled": true,
-          "settings": {
-            "text": "<p><em>Membership and program terms apply.</em></p>",
-            "size": 100,
-            "margin_bottom": 16
-          }
-        },
-        "text_KrUCeF": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "text": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>",
-            "size": 100
-          }
-        }
-      },
-      "block_order": [
-        "subheading_k48CwY",
-        "text_KrUCeF"
-      ],
-      "disabled": true,
-      "name": "Text",
-      "settings": {
-        "show_spacer_lines": true,
-        "text_position": "left",
-        "bg_color_secondary": false,
-        "text_color": "text-dark",
-        "width": "wrapper",
-        "padding_top": 0,
-        "padding_bottom": 30
-      }
     }
   },
   "order": [
@@ -1869,7 +1832,6 @@
     "section_tab_collections_3Wba3i",
     "section_text_t8VNGC",
     "1798304155970c642d",
-    "section_newsletter_hkXFaR",
-    "section_text_8fpHxP"
+    "section_newsletter_hkXFaR"
   ]
 }
