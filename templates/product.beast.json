@@ -816,6 +816,246 @@
         "padding_bottom": 20
       }
     },
+    "section_columns_fwpU7F": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_pJ6L4p": {
+          "type": "text_block",
+          "settings": {
+            "title": "Designed to Adapt.",
+            "text": "<p>Change the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
+            "button_text": "Learn More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_63WR6d": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/swap_covers.png",
+            "title": "Renew for Life™",
+            "text": "<p>BLACK LIST members save 15% on eligible replacement components. More years of comfort. Less waste.</p>",
+            "button_text": "Learn More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_9aAigg": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/Waterproof_orthopedic_dog_bed_being_rinsed_clean.png",
+            "title": "Waterproof at the Core.",
+            "text": "<p>Heat-welded seams protect the orthopedic foam from spills, accidents, and moisture.</p>",
+            "button_text": "Learn More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_wmLX7D": {
+          "type": "text_block",
+          "settings": {
+            "title": "Tough by Design.",
+            "text": "<p>Multi-layer Eco-Tough fabric engineered to withstand years of everyday use.</p>",
+            "button_text": "Learn More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_RxrFtV": {
+          "type": "text_block",
+          "settings": {
+            "title": "Comfort That Lasts.",
+            "text": "<p>Four inches of orthopedic foam paired with a quilted comfort layer.</p>",
+            "button_text": "Learn More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_zMVWQ3": {
+          "type": "text_block",
+          "settings": {
+            "title": "Fresher Between Washes.",
+            "text": "<p>Built-in Polygiene® StayFresh odor protection for the life of the fabric.</p>",
+            "button_text": "Learn More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_T8aTkc": {
+          "type": "text_block",
+          "settings": {
+            "title": "Made to Be Washed.",
+            "text": "<p>Removable covers engineered to withstand repeated machine washing.</p>",
+            "button_text": "Learn More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_pJ6L4p",
+        "text_block_63WR6d",
+        "text_block_9aAigg",
+        "text_block_wmLX7D",
+        "text_block_RxrFtV",
+        "text_block_zMVWQ3",
+        "text_block_T8aTkc"
+      ],
+      "name": "Text columns with images",
+      "settings": {
+        "title": "",
+        "align_text": "text-left",
+        "columns": 3,
+        "show_images": true,
+        "show_borders": false,
+        "equalize_height": true,
+        "desktop_aspect_ratio": 0.8,
+        "mobile_aspect_ratio": 0.8,
+        "heading_size": 140,
+        "text_size": 100,
+        "bg_color_secondary": true,
+        "color_borders": "#000",
+        "layout_mobile": "carousel",
+        "width": "wrapper",
+        "padding_top": 30,
+        "padding_bottom": 60
+      }
+    },
+    "section_video_yRhnd6": {
+      "type": "section-video",
+      "name": "Video",
+      "settings": {
+        "video_height": "four-fifty-height",
+        "text_position": "middle-center",
+        "video_link_bg": "https://cdn.shopify.com/videos/c/o/v/27987671c5d44be787a27dca87cf9fce.mp4",
+        "video_link": "",
+        "overlay_opacity": 10,
+        "text_color": "text-light",
+        "title": "",
+        "heading_highlight_type": "italics",
+        "highlight_color": "#d43747",
+        "highlight_text_color": "#000",
+        "text": "",
+        "heading_size": 100,
+        "button_text": "",
+        "button_link": "",
+        "button_color": "btn--white",
+        "button_style": "btn--solid-border",
+        "button_size": "btn--small"
+      }
+    },
+    "section_accordions_xXbJGz": {
+      "type": "section-accordions",
+      "blocks": {
+        "text_AeWLYN": {
+          "type": "text",
+          "settings": {
+            "title": "Why invest in a Black Lab bed?",
+            "text": "<p>Our Signature beds are designed for lasting comfort, easier maintenance and long-term ownership. Independently replaceable components mean you can replace what you need rather than the entire bed.</p>"
+          }
+        },
+        "text_nM6AX3": {
+          "type": "text",
+          "settings": {
+            "title": "Are Black Lab beds chew-proof?",
+            "text": "<p>Our beds are engineered for exceptional everyday durability, but no dog bed is indestructible. We recommend supervision for persistent chewers.</p>"
+          }
+        },
+        "text_UFhk9P": {
+          "type": "text",
+          "settings": {
+            "title": "Can I upgrade my bed later?",
+            "text": "<p>Absolutely. Add compatible pillows, bolsters or interchangeable covers whenever you're ready.</p>"
+          }
+        },
+        "text_beaAAd": {
+          "type": "text",
+          "settings": {
+            "title": "Are Signature beds crate-friendly?",
+            "text": "<p>Yes. Measure the interior of your crate and compare it with the overall dimensions of your chosen bed configuration.</p>"
+          }
+        },
+        "text_8WFbgT": {
+          "type": "text",
+          "settings": {
+            "title": "Is the mattress really waterproof?",
+            "text": "<p></p><p>Yes. Our Fused Core™ mattress features a waterproof shell with heat-welded seams that protect the orthopedic foam from moisture.</p>"
+          }
+        },
+        "text_8gkCVg": {
+          "type": "text",
+          "settings": {
+            "title": "How easy is it to keep clean?",
+            "text": "<p>Machine wash the removable cover and wipe down the waterproof mattress. Built-in StayFresh technology helps control odors between washes.</p>"
+          }
+        },
+        "text_VMqbVd": {
+          "type": "text",
+          "settings": {
+            "title": "What if my cover wears out?",
+            "text": "<p>Simply replace the cover. BLACK LIST members receive 20% off eligible replacement components through Renew for Life™.</p>"
+          }
+        },
+        "text_UPaUph": {
+          "type": "text",
+          "settings": {
+            "title": "Are orthopedic beds only for older dogs?",
+            "text": "<p>No. Supportive orthopedic foam provides a comfortable resting surface for dogs of all ages.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_AeWLYN",
+        "text_nM6AX3",
+        "text_UFhk9P",
+        "text_beaAAd",
+        "text_8WFbgT",
+        "text_8gkCVg",
+        "text_VMqbVd",
+        "text_UPaUph"
+      ],
+      "settings": {
+        "layout": "two-columns",
+        "show_accordion_divider": false,
+        "title": "Good to Know.",
+        "subheading": "",
+        "text": "",
+        "tabs_bg_color": "#fafafa",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
     "section_custom_html_ewaUYq": {
       "type": "section-custom-html",
       "disabled": true,
@@ -834,29 +1074,6 @@
         "width": "wrapper",
         "padding_top": 60,
         "padding_bottom": 60
-      }
-    },
-    "section_video_Jc3cYT": {
-      "type": "section-video",
-      "settings": {
-        "video_height": "four-fifty-height",
-        "text_position": "middle-center",
-        "video_link_bg": "https://cdn.shopify.com/videos/c/o/v/27987671c5d44be787a27dca87cf9fce.mp4",
-        "video_link": "",
-        "image": "shopify://shop_images/Beast_2.png",
-        "overlay_opacity": 10,
-        "text_color": "text-light",
-        "title": "",
-        "heading_highlight_type": "italics",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "text": "",
-        "heading_size": 100,
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--white",
-        "button_style": "btn--solid-border",
-        "button_size": "btn--small"
       }
     },
     "section_custom_html_DDGbpe": {
@@ -1331,6 +1548,7 @@
         "7dd82d30-a8f4-491b-bbb6-d89d0cf89b36",
         "d8003cc7-69c7-4431-9ddc-de686894c78b"
       ],
+      "disabled": true,
       "settings": {
         "layout": "two-columns",
         "show_accordion_divider": false,
@@ -1461,6 +1679,7 @@
         "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-2",
         "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-3"
       ],
+      "disabled": true,
       "settings": {
         "height": "four-fifty-height",
         "enable_mobile_height": false,
@@ -1480,9 +1699,11 @@
     "section_icons_row_WU8nbw",
     "section_image_with_text_cyKWFM",
     "section_text_cb6k6w",
+    "section_columns_fwpU7F",
+    "section_video_yRhnd6",
+    "section_accordions_xXbJGz",
     "section_custom_html_ewaUYq",
     "1717599109039da9b7",
-    "section_video_Jc3cYT",
     "section_custom_html_DDGbpe",
     "171346387931e300bd",
     "section_text_kh3m6K",
