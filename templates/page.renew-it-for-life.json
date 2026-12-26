@@ -51,7 +51,7 @@
           "type": "button",
           "settings": {
             "button_text": "JOIN THE BLACK LIST",
-            "button_link": "#join-the-black-list",
+            "button_link": "#shopify-section-footer",
             "button_color": "btn--black",
             "button_style": "btn--solid",
             "button_size": "btn--large"
