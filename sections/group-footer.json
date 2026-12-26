@@ -40,34 +40,34 @@
             "logo_width": 50,
             "show_shop_name": true,
             "text": "<p><strong>Be Loyal.</strong></p>",
-            "column_width": "25"
+            "column_width": "20"
           }
         },
         "footer-block-2": {
           "type": "link",
           "settings": {
             "alignment": "text-left",
-            "menu": "footer-main",
-            "title": "",
-            "column_width": "20"
+            "menu": "shop",
+            "title": "Shop",
+            "column_width": "25"
           }
         },
         "cfd93929-fc39-4ade-b915-d7e45fef57cf": {
           "type": "link",
           "settings": {
             "alignment": "text-left",
-            "menu": "footer-product-list",
-            "title": "",
-            "column_width": "20"
+            "menu": "discover",
+            "title": "Discover",
+            "column_width": "25"
           }
         },
         "link_HUxJzE": {
           "type": "link",
           "settings": {
             "alignment": "text-left",
-            "menu": "footer-product-list",
-            "title": "",
-            "column_width": "20"
+            "menu": "support",
+            "title": "Support",
+            "column_width": "25"
           }
         },
         "footer-block-3": {
