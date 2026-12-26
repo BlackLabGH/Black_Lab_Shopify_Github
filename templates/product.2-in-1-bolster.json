@@ -1092,8 +1092,15 @@
         "text_axLPyz": {
           "type": "text",
           "settings": {
-            "title": "Are Signature beds crate-friendly?",
-            "text": "<p>Yes. Measure the interior of your crate and compare it with the overall dimensions of your chosen bed configuration.</p>"
+            "title": "What's included with my bed?",
+            "text": "<p>A 4-inch Fused Core™ orthopedic mattress, removable quilted comfort layer, outer cover and four-sided bolster with a removable cover.</p>"
+          }
+        },
+        "text_HC7aEz": {
+          "type": "text",
+          "settings": {
+            "title": "Is the bolster removable?",
+            "text": "<p>Yes. The entire bolster can be removed to create a flat sleeping surface, giving your dog the flexibility to stretch out or curl up.</p>"
           }
         },
         "text_zFgwHE": {
@@ -1103,11 +1110,11 @@
             "text": "<p></p><p>Yes. Our Fused Core™ mattress features a waterproof shell with heat-welded seams that protect the orthopedic foam from moisture.</p>"
           }
         },
-        "text_HC7aEz": {
+        "text_tUtzft": {
           "type": "text",
           "settings": {
             "title": "How easy is it to keep clean?",
-            "text": "<p>Machine wash the removable cover and wipe down the waterproof mattress. Built-in StayFresh technology helps control odors between washes.</p>"
+            "text": "<p>The bed and bolster covers are independently removable and machine washable. The waterproof mattress simply wipes clean.</p>"
           }
         },
         "text_c3mXQt": {
@@ -1116,13 +1123,6 @@
             "title": "What if my cover wears out?",
             "text": "<p>Simply replace the cover. BLACK LIST members receive 20% off eligible replacement components through Renew for Life™.</p>"
           }
-        },
-        "text_tUtzft": {
-          "type": "text",
-          "settings": {
-            "title": "Are orthopedic beds only for older dogs?",
-            "text": "<p>No. Supportive orthopedic foam provides a comfortable resting surface for dogs of all ages.</p>"
-          }
         }
       },
       "block_order": [
@@ -1130,10 +1130,10 @@
         "text_UXMVMT",
         "text_apVYHd",
         "text_axLPyz",
-        "text_zFgwHE",
         "text_HC7aEz",
-        "text_c3mXQt",
-        "text_tUtzft"
+        "text_zFgwHE",
+        "text_tUtzft",
+        "text_c3mXQt"
       ],
       "settings": {
         "layout": "two-columns",
