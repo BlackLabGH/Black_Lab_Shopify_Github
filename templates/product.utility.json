@@ -346,7 +346,7 @@
           "settings": {
             "accordion_heading": "Sizing & Fit",
             "heading_style": "font-heading",
-            "accordion_text": "<p>For the best fit, measure your dog while lying in their natural sleeping position, allowing an extra 4–6 inches for stretching and repositioning.</p><p><strong>Finished Bed Dimensions</strong></p><ul><li>Large: 36\" × 23\" × 5\"</li><li>X-Large: 48\" × 30\" × 5\"</li></ul><p>Consider sleeping habits rather than weight alone. Dogs who stretch out may prefer a larger bed.</p><p><strong>Between sizes? We recommend sizing up.</strong></p><h4>Designed to Grow With Their Needs</h4><p>Our modular design allows you to add a pillow, bolster, or interchangeable cover without replacing the underlying mattress. Simply select compatible components in your existing mattress size.</p>",
+            "accordion_text": "<p>For the best fit, measure your dog while lying in their natural sleeping position, allowing an extra 4–6 inches for stretching and repositioning.</p><p><strong>Finished Bed Dimensions</strong></p><ul><li>Large: 36\" × 23\" × 4\"</li><li>X-Large: 48\" × 30\" × 4\"</li></ul><p>Consider sleeping habits rather than weight alone. Dogs who stretch out may prefer a larger bed.</p><p><strong>Between sizes? We recommend sizing up.</strong></p><h4>Designed to Grow With Their Needs</h4><p>Our modular design allows you to add a pillow, bolster, or interchangeable cover without replacing the underlying mattress. Simply select compatible components in your existing mattress size.</p>",
             "accordion_page": "",
             "padding_bottom": 10
           }
@@ -997,15 +997,15 @@
         "text_UFhk9P": {
           "type": "text",
           "settings": {
-            "title": "Can I upgrade my bed later?",
-            "text": "<p>Absolutely. Add compatible pillows, bolsters or interchangeable covers whenever you're ready.</p>"
+            "title": "Can I use the Utility Bed outdoors?",
+            "text": "<p>Yes. Its waterproof construction makes it ideal for indoor and outdoor use, including patios, kennels, garages and travel.</p>"
           }
         },
         "text_beaAAd": {
           "type": "text",
           "settings": {
-            "title": "Are Signature beds crate-friendly?",
-            "text": "<p>Yes. Measure the interior of your crate and compare it with the overall dimensions of your chosen bed configuration.</p>"
+            "title": "Is the Utility Bed crate-friendly?",
+            "text": "<p>Yes. Its low-profile, rectangular design fits compatible standard-sized crates and kennels. Check your crate's interior dimensions before ordering.</p>"
           }
         },
         "text_8WFbgT": {
@@ -1025,15 +1025,15 @@
         "text_VMqbVd": {
           "type": "text",
           "settings": {
-            "title": "What if my cover wears out?",
-            "text": "<p>Simply replace the cover. BLACK LIST members receive 15% off eligible replacement components through Renew for Life™.</p>"
+            "title": "Will the mattress flatten over time?",
+            "text": "<p>Our premium 4-inch orthopedic foam is engineered to retain its shape and provide lasting support through everyday use.</p>"
           }
         },
         "text_UPaUph": {
           "type": "text",
           "settings": {
-            "title": "Are orthopedic beds only for older dogs?",
-            "text": "<p>No. Supportive orthopedic foam provides a comfortable resting surface for dogs of all ages.</p>"
+            "title": "Can I upgrade my Utility Bed later?",
+            "text": "<p>Yes. Compatible Large and XL Utility Beds can be transformed into Signature Beds by adding a quilted comfort layer, outer cover and optional pillow or bolster.</p>"
           }
         }
       },
