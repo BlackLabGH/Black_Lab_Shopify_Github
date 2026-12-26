@@ -11,10 +11,434 @@
   "sections": {
     "main": {
       "type": "main-page",
-      "settings": {}
+      "disabled": true,
+      "settings": {
+        "show_page_title": true,
+        "bg_color_secondary": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_PattPP": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_Ve7U9d": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p>RENEW IT FOR LIFE™</p>",
+            "size": 160,
+            "margin_bottom": 16
+          }
+        },
+        "heading_mUx7ix": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>Built to Last. Designed to Be Renewed.</strong></p>",
+            "size": 120,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_mk7x4B": {
+          "type": "text",
+          "settings": {
+            "text": "<p>A better dog bed shouldn't mean buying another dog bed. Replace what you need, keep what you love, and enjoy 15% off eligible replacement components as a Black List member.</p>",
+            "size": 100
+          }
+        },
+        "button_YKLeBn": {
+          "type": "button",
+          "settings": {
+            "button_text": "JOIN THE BLACK LIST",
+            "button_link": "#join-the-black-list",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--large"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_Ve7U9d",
+        "heading_mUx7ix",
+        "text_mk7x4B",
+        "button_YKLeBn"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": true,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_8HrHK6": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_ayrCmU": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>RENEW IT FOR LIFE™</p>",
+            "size": 160,
+            "margin_bottom": 16
+          }
+        },
+        "heading_rcwbYQ": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>Replace the Part. Not the Bed.</strong></p>",
+            "size": 120,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_TeWhGy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Most dog beds are designed to be replaced. Ours are designed to be renewed.</p><p>From removable covers to replaceable mattresses and bolsters, our modular designs allow you to replace individual components without starting over. Less waste. Greater value. More years of better rest.</p>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "subheading_ayrCmU",
+        "heading_rcwbYQ",
+        "text_TeWhGy"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_drDfbc": {
+      "type": "section-text",
+      "blocks": {
+        "heading_fCNhwK": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>A New Life for Every Layer.</strong></p>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        }
+      },
+      "block_order": [
+        "heading_fCNhwK"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 20,
+        "padding_bottom": 0
+      }
+    },
+    "section_icons_row_XLJ99X": {
+      "type": "section-icons-row",
+      "blocks": {
+        "text_fmmFan": {
+          "type": "text",
+          "settings": {
+            "icon_name": "none",
+            "title": "Outer Covers",
+            "text": "<p>Refresh the look or replace a well-loved cover.</p>"
+          }
+        },
+        "text_xWdNNM": {
+          "type": "text",
+          "settings": {
+            "icon_name": "none",
+            "title": "Mattresses",
+            "text": "<p>Restore the foundation of better rest.</p>"
+          }
+        },
+        "text_mgN3JD": {
+          "type": "text",
+          "settings": {
+            "icon_name": "none",
+            "title": "Comfort Layers",
+            "text": "<p>Renew the layer your dog rests on.</p>"
+          }
+        },
+        "text_dh6kDV": {
+          "type": "text",
+          "settings": {
+            "icon_name": "none",
+            "title": "Pillows & Bolsters",
+            "text": "<p>Replace individual comfort components.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_fmmFan",
+        "text_xWdNNM",
+        "text_mgN3JD",
+        "text_dh6kDV"
+      ],
+      "name": "Icons row",
+      "settings": {
+        "alignment": "left",
+        "columns": 2,
+        "icons_width": 20,
+        "heading": "",
+        "subheading": "",
+        "enable_extra_spacing": false,
+        "bg_color": "",
+        "text_color": "#333",
+        "box_color": "",
+        "button_text": "",
+        "button_link": "",
+        "button_color": "btn--black",
+        "button_style": "btn--solid",
+        "button_size": "btn--small",
+        "enable_slider_mobile": false,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_PbYrz8": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_edpGRp": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p><strong>15% Off. For Life.</strong></p>",
+            "size": 160,
+            "margin_bottom": 16
+          }
+        },
+        "heading_VhNyT6": {
+          "type": "heading",
+          "settings": {
+            "text": "<p>Because loyalty should be rewarded.</p>",
+            "size": 120,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_ibT79B": {
+          "type": "text",
+          "settings": {
+            "text": "<p>As a Black List member, you'll receive 15% off eligible replacement components through our Renew It for Life™ program. No need to wait for a sale. Just another benefit of owning a Black Lab bed.</p>",
+            "size": 100
+          }
+        },
+        "button_9MJyPd": {
+          "type": "button",
+          "settings": {
+            "button_text": "EXPLORE THE BLACK LIST",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--large"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_edpGRp",
+        "heading_VhNyT6",
+        "text_ibT79B",
+        "button_9MJyPd"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_text_NAiWBj": {
+      "type": "section-text",
+      "blocks": {
+        "heading_LAxD8g": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>Renewing Is Simple.</strong></p>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_HtDca9": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li><strong>Own a Black Lab Bed: </strong>Invest in a bed designed for long-term ownership.</li><li><strong>Join the Black List: </strong>Unlock exclusive membership benefits, including Renew It for Life™.</li><li><strong>Renew What You Need: </strong>Receive 15% off eligible replacement components when it's time to refresh your bed.</li></ul>",
+            "size": 100
+          }
+        }
+      },
+      "block_order": [
+        "heading_LAxD8g",
+        "text_HtDca9"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 20,
+        "padding_bottom": 0
+      }
+    },
+    "section_text_jTrHLC": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_ycbJK7": {
+          "type": "subheading",
+          "settings": {
+            "text": "<p>RENEW IT FOR LIFE™</p>",
+            "size": 160,
+            "margin_bottom": 16
+          }
+        },
+        "heading_jYWKRR": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>Made for Life. Not the Landfill.</strong></p>",
+            "size": 120,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_3dXwdg": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Better products shouldn't be disposable. We believe in building products worth keeping and giving you more reasons to keep them.</p><p><strong>Be Loyal.™</strong></p>",
+            "size": 100
+          }
+        },
+        "button_RgaC6c": {
+          "type": "button",
+          "settings": {
+            "button_text": "SHOP REPLACEMENT COMPONENTS",
+            "button_link": "shopify://collections/fused-core™-add-ons",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--large"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_ycbJK7",
+        "heading_jYWKRR",
+        "text_3dXwdg",
+        "button_RgaC6c"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": true,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "section_accordions_3FDw8G": {
+      "type": "section-accordions",
+      "blocks": {
+        "text_VD3mcW": {
+          "type": "text",
+          "settings": {
+            "title": "What is Renew It for Life™?",
+            "text": "<p>An exclusive Black List membership benefit that provides 15% off eligible replacement components, helping you extend the useful life of your Black Lab bed.</p>"
+          }
+        },
+        "text_qEEPyH": {
+          "type": "text",
+          "settings": {
+            "title": "Is Renew It for Life™ a warranty?",
+            "text": "<p>No. Renew It for Life™ is an ownership benefit designed for everyday wear and product renewal. Manufacturing defects are addressed separately under our warranty policy.</p>"
+          }
+        },
+        "text_yyEFgp": {
+          "type": "text",
+          "settings": {
+            "title": "What products are eligible?",
+            "text": "<p>Eligible replacement components may include covers, mattresses, comfort layers, pillows and bolsters, depending on your bed model and component availability.</p>"
+          }
+        },
+        "text_x7y9Gf": {
+          "type": "text",
+          "settings": {
+            "title": "Can I combine my 15% discount with other offers?",
+            "text": "<p>The Renew It for Life™ discount cannot be combined with other promotional discounts, but it can be used with applicable Black List free shipping benefits.</p>"
+          }
+        },
+        "text_Qt9Uth": {
+          "type": "text",
+          "settings": {
+            "title": "What if I need help finding a replacement component?",
+            "text": "<p>Contact our customer support team. We'll help you identify the right replacement for your Black Lab bed.</p>"
+          }
+        },
+        "text_BzNjPY": {
+          "type": "text",
+          "settings": {
+            "title": "Does my membership expire?",
+            "text": "<p>The Black List is designed to provide ongoing membership benefits, subject to the Black List Terms & Conditions.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_VD3mcW",
+        "text_qEEPyH",
+        "text_yyEFgp",
+        "text_x7y9Gf",
+        "text_Qt9Uth",
+        "text_BzNjPY"
+      ],
+      "name": "Tabs",
+      "settings": {
+        "layout": "two-columns",
+        "show_accordion_divider": false,
+        "title": "Frequently Asked Questions",
+        "subheading": "",
+        "text": "",
+        "tabs_bg_color": "#fafafa",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
     }
   },
   "order": [
-    "main"
+    "main",
+    "section_text_PattPP",
+    "section_text_8HrHK6",
+    "section_text_drDfbc",
+    "section_icons_row_XLJ99X",
+    "section_text_PbYrz8",
+    "section_text_NAiWBj",
+    "section_text_jTrHLC",
+    "section_accordions_3FDw8G"
   ]
 }
