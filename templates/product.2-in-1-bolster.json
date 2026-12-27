@@ -1135,6 +1135,7 @@
         "text_tUtzft",
         "text_c3mXQt"
       ],
+      "disabled": true,
       "settings": {
         "layout": "two-columns",
         "show_accordion_divider": false,
@@ -1154,6 +1155,108 @@
       "disabled": true,
       "settings": {
         "custom_code": "{% if product != blank %} \n      {% capture product_data_attribute %}data-oke-reviews-product-id=\"shopify-{{ product.id }}\"{% endcapture %} \n  {% endif %} \n  {% if shop.metafields.okendo.WidgetPreRenderBodyStyleTags != blank %}\n  {{- shop.metafields.okendo.WidgetPreRenderBodyStyleTags }}\n  {% endif %} \n  <div data-oke-widget {{ product_data_attribute }}>{{ product.metafields.okendo.ReviewsWidgetSnippet }}</div>",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2": {
+      "type": "section-accordions",
+      "blocks": {
+        "text_wFqiwW": {
+          "type": "text",
+          "settings": {
+            "title": "What makes the Signature Bolster Bed different?",
+            "text": "<p>Every layer serves a purpose. From our 100% waterproof Fused Core™ mattress to our quilted comfort layer and supportive bolsters, every component is designed to deliver lasting comfort, protection and ease of ownership.</p>"
+          }
+        },
+        "text_qfkxfy": {
+          "type": "text",
+          "settings": {
+            "title": "Is the bed completely waterproof?",
+            "text": "<p>Our Fused Core™ mattress is 100% waterproof, protecting the orthopedic foam from accidents, spills and moisture. The outer cover is water-resistant for added protection.</p>"
+          }
+        },
+        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-1": {
+          "type": "text",
+          "settings": {
+            "title": "Is the Signature Bolster Bed chew-proof?",
+            "text": "<p>Nothing is truly chew-proof. Our Eco-Tough™ fabric is engineered to withstand demanding everyday use, but no dog bed is indestructible.</p>"
+          }
+        },
+        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-2": {
+          "type": "text",
+          "settings": {
+            "title": "How do I clean the bed?",
+            "text": "<p>The removable outer cover and quilted comfort layer are machine washable. The waterproof mattress can simply be wiped clean, making everyday maintenance effortless.</p>"
+          }
+        },
+        "24b7865a-56df-4289-a210-654d6b4ed6a1": {
+          "type": "text",
+          "settings": {
+            "title": "Will the mattress flatten over time?",
+            "text": "<p>Our premium orthopedic foam is engineered to retain its shape, comfort and support through years of everyday use. We're so confident in its lasting performance that we back our mattress with a 10-year warranty.</p>"
+          }
+        },
+        "540b7e5f-f165-4634-ac0c-e121fa3cad3e": {
+          "type": "text",
+          "settings": {
+            "title": "Can I change the configuration of my bed?",
+            "text": "<p>Absolutely. Our modular design allows you to remove the bolsters, add a pillow or change the cover to suit your dog's changing needs and sleeping preferences.</p>"
+          }
+        },
+        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-3": {
+          "type": "text",
+          "settings": {
+            "title": "Will the bed develop odors over time?",
+            "text": "<p>Our StayFresh™ odor-control technology helps keep the outer cover fresher for longer, while our waterproof mattress prevents moisture from penetrating the foam.</p>"
+          }
+        },
+        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-4": {
+          "type": "text",
+          "settings": {
+            "title": "What if a component wears out or gets damaged?",
+            "text": "<p>There's no need to replace the entire bed. Our Renew it for Life™ program gives BLACK LIST members 15% off eligible replacement components, making it easier to keep the bed they love.</p>"
+          }
+        },
+        "7dd82d30-a8f4-491b-bbb6-d89d0cf89b36": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "Are Anti-Bacterial & Anti-Odor treatments safe?",
+            "text": "<p>Absolutely. The treatments we use are Bluesign® approved, meeting rigorous independent environmental and product life cycle standards. Polygiene®, a silver salt used for centuries to combat bacteria and odor, is applied in the final stages of production. Polygiene® is only active on the textile itself and does not interfere with your natural skin flora.</p>"
+          }
+        },
+        "d8003cc7-69c7-4431-9ddc-de686894c78b": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "What does Eco-Clean mean?",
+            "text": "<p>Eco-Clean embodies our brand's unwavering commitment to cleanliness, hygiene, and environmental responsibility. We are committed to using highly effective hygienic, antibacterial, and eco-conscious materials and technologies that maintain the cleanliness and freshness of our products between washes.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_wFqiwW",
+        "text_qfkxfy",
+        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-1",
+        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-2",
+        "24b7865a-56df-4289-a210-654d6b4ed6a1",
+        "540b7e5f-f165-4634-ac0c-e121fa3cad3e",
+        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-3",
+        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-4",
+        "7dd82d30-a8f4-491b-bbb6-d89d0cf89b36",
+        "d8003cc7-69c7-4431-9ddc-de686894c78b"
+      ],
+      "settings": {
+        "layout": "two-columns",
+        "show_accordion_divider": false,
+        "title": "GOOD TO KNOW.",
+        "subheading": "",
+        "text": "",
+        "tabs_bg_color": "#fafafa",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
         "width": "wrapper",
         "padding_top": 60,
         "padding_bottom": 60
@@ -1421,108 +1524,6 @@
         "padding_bottom": 60
       }
     },
-    "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2": {
-      "type": "section-accordions",
-      "blocks": {
-        "text_wFqiwW": {
-          "type": "text",
-          "settings": {
-            "title": "What makes the Signature Bolster Bed different?",
-            "text": "<p>Every layer serves a purpose. From our 100% waterproof Fused Core™ mattress to our quilted comfort layer and supportive bolsters, every component is designed to deliver lasting comfort, protection and ease of ownership.</p>"
-          }
-        },
-        "text_qfkxfy": {
-          "type": "text",
-          "settings": {
-            "title": "Is the bed completely waterproof?",
-            "text": "<p>Our Fused Core™ mattress is 100% waterproof, protecting the orthopedic foam from accidents, spills and moisture. The outer cover is water-resistant for added protection.</p>"
-          }
-        },
-        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-1": {
-          "type": "text",
-          "settings": {
-            "title": "Is the Signature Bolster Bed chew-proof?",
-            "text": "<p>Nothing is truly chew-proof. Our Eco-Tough™ fabric is engineered to withstand demanding everyday use, but no dog bed is indestructible.</p>"
-          }
-        },
-        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-2": {
-          "type": "text",
-          "settings": {
-            "title": "How do I clean the bed?",
-            "text": "<p>The removable outer cover and quilted comfort layer are machine washable. The waterproof mattress can simply be wiped clean, making everyday maintenance effortless.</p>"
-          }
-        },
-        "24b7865a-56df-4289-a210-654d6b4ed6a1": {
-          "type": "text",
-          "settings": {
-            "title": "Will the mattress flatten over time?",
-            "text": "<p>Our premium orthopedic foam is engineered to retain its shape, comfort and support through years of everyday use. We're so confident in its lasting performance that we back our mattress with a 10-year warranty.</p>"
-          }
-        },
-        "540b7e5f-f165-4634-ac0c-e121fa3cad3e": {
-          "type": "text",
-          "settings": {
-            "title": "Can I change the configuration of my bed?",
-            "text": "<p>Absolutely. Our modular design allows you to remove the bolsters, add a pillow or change the cover to suit your dog's changing needs and sleeping preferences.</p>"
-          }
-        },
-        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-3": {
-          "type": "text",
-          "settings": {
-            "title": "Will the bed develop odors over time?",
-            "text": "<p>Our StayFresh™ odor-control technology helps keep the outer cover fresher for longer, while our waterproof mattress prevents moisture from penetrating the foam.</p>"
-          }
-        },
-        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-4": {
-          "type": "text",
-          "settings": {
-            "title": "What if a component wears out or gets damaged?",
-            "text": "<p>There's no need to replace the entire bed. Our Renew it for Life™ program gives BLACK LIST members 15% off eligible replacement components, making it easier to keep the bed they love.</p>"
-          }
-        },
-        "7dd82d30-a8f4-491b-bbb6-d89d0cf89b36": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "title": "Are Anti-Bacterial & Anti-Odor treatments safe?",
-            "text": "<p>Absolutely. The treatments we use are Bluesign® approved, meeting rigorous independent environmental and product life cycle standards. Polygiene®, a silver salt used for centuries to combat bacteria and odor, is applied in the final stages of production. Polygiene® is only active on the textile itself and does not interfere with your natural skin flora.</p>"
-          }
-        },
-        "d8003cc7-69c7-4431-9ddc-de686894c78b": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "title": "What does Eco-Clean mean?",
-            "text": "<p>Eco-Clean embodies our brand's unwavering commitment to cleanliness, hygiene, and environmental responsibility. We are committed to using highly effective hygienic, antibacterial, and eco-conscious materials and technologies that maintain the cleanliness and freshness of our products between washes.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "text_wFqiwW",
-        "text_qfkxfy",
-        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-1",
-        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-2",
-        "24b7865a-56df-4289-a210-654d6b4ed6a1",
-        "540b7e5f-f165-4634-ac0c-e121fa3cad3e",
-        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-3",
-        "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-4",
-        "7dd82d30-a8f4-491b-bbb6-d89d0cf89b36",
-        "d8003cc7-69c7-4431-9ddc-de686894c78b"
-      ],
-      "settings": {
-        "layout": "two-columns",
-        "show_accordion_divider": false,
-        "title": "GOOD TO KNOW.",
-        "subheading": "",
-        "text": "",
-        "tabs_bg_color": "#fafafa",
-        "bg_color_secondary": false,
-        "text_color": "text-dark",
-        "width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
     "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1": {
       "type": "section-banner-image",
       "blocks": {
@@ -1629,13 +1630,13 @@
     "section_video_Jc3cYT",
     "section_accordions_E9drEA",
     "section_custom_html_DDGbpe",
+    "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2",
     "171346387931e300bd",
     "section_tab_collections_7MbfQ6",
     "related",
     "section_text_z76nEy",
     "testimonials",
     "1798314957530746ae",
-    "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2",
     "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1",
     "blocks_XBtqTe"
   ]
