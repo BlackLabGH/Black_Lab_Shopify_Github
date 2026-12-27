@@ -1038,12 +1038,12 @@
         "image_width": "standard",
         "image": "shopify://shop_images/cross_6_438247c9-0e37-481e-9f18-907f1ff6060e.png",
         "subheading": "Meet Fused Core™",
-        "title": "<p><strong>Protect What Matters Most.</strong></p>",
+        "title": "<p><strong>Waterproof at the Core.</strong></p>",
         "heading_highlight_type": "highlight-color",
         "highlight_color": "#caa876",
         "highlight_text_color": "#caa876",
         "heading_size": 130,
-        "content": "<p>Most dog beds leave the foam vulnerable to moisture, odors and everyday messes. Our 100% waterproof mattress protects the part you don't want to replace.</p><h4><br/><strong>Cleaner. More comfortable. Built to last.</strong></h4>",
+        "content": "<p>A 100% waterproof, heat-welded shell protects our premium orthopedic foam from moisture, accidents and everyday messes.</p><h4><br/><strong>Protect the part that matters most.</strong></h4>",
         "text_alignment": "left",
         "button_text": "Explore Fused Core™",
         "button_link": "shopify://collections/core-dog-beds",
@@ -1074,7 +1074,7 @@
         "highlight_color": "#D43747",
         "highlight_text_color": "#000",
         "heading_size": 130,
-        "content": "<p>Refresh the look. Upgrade the comfort. Replace only what you need.</p><p><strong>BLACK LIST members save 15% on eligible replacement components. For life.</strong></p>",
+        "content": "<p>Refresh the look. Upgrade the comfort. Replace only what you need.</p><h4></h4><h4><strong>BLACK LIST members save 15% on eligible replacement components. For life.</strong></h4>",
         "text_alignment": "left",
         "button_text": "Discover Renew it for Life™",
         "button_link": "shopify://pages/renew-it-for-life",
@@ -1268,7 +1268,7 @@
         "heading_haBxGT": {
           "type": "heading",
           "settings": {
-            "text": "<h2><strong>Invest in a better bed.</strong></h2><h2><strong>Replace less.</strong></h2>",
+            "text": "<p><strong>Their Bed. Your Style.</strong></p>",
             "hide_spacer_lines": false,
             "size": 130,
             "heading_highlight_type": "highlight-color",
@@ -1279,7 +1279,7 @@
         "text_LtFABq": {
           "type": "text",
           "settings": {
-            "text": "<h5>More upfront, designed to cost less over time.</h5><p>✓ Waterproof orthopedic comfort.</p><p>✓ Durable for everyday life.</p><p>✓ Fresher between washes.</p><p>✓ Removable, washable covers.</p><p>✓ Replaceable components.</p><p>✓ Upgrade, with comfort add-ons&nbsp;</p><p>&nbsp; &nbsp; when you're ready.</p><h5></h5><h5><strong>Your dog keeps their favorite spot longer.</strong></h5>",
+            "text": "",
             "size": 100
           }
         },
@@ -1326,6 +1326,7 @@
       "blocks": {
         "image_ANYPQh": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "width": "25",
             "image": "shopify://shop_images/moisture_protection.png",
@@ -1343,6 +1344,7 @@
         },
         "image_jLR3D8": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "width": "25",
             "image": "shopify://shop_images/paws_on_bed_2.png",
@@ -1360,6 +1362,7 @@
         },
         "image_3cwbNg": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "width": "25",
             "image": "shopify://shop_images/fabric_wave.png",
@@ -1377,6 +1380,7 @@
         },
         "image_p7anDD": {
           "type": "image",
+          "disabled": true,
           "settings": {
             "width": "25",
             "image": "shopify://shop_images/swap_covers.png",
@@ -1399,6 +1403,7 @@
         "image_3cwbNg",
         "image_p7anDD"
       ],
+      "disabled": true,
       "name": "Grid",
       "settings": {
         "height": "350",
@@ -1536,7 +1541,7 @@
       ],
       "name": "Testimonials",
       "settings": {
-        "title": "",
+        "title": "Loved by Dogs. Trusted by Their People.",
         "hide_spacer_lines": true,
         "stars_placement": "below_title",
         "block_star_rating": 0,
@@ -1544,11 +1549,11 @@
         "section_text": "",
         "text_size": 100,
         "text_alignment": "text-left",
-        "bg_color": "#f6f3ed",
+        "bg_color": "#F4F4F4",
         "testimonial_block_color": "",
         "testimonial_text_color": "text-dark",
         "width": "wrapper--full-padded",
-        "padding_top": 0,
+        "padding_top": 20,
         "padding_bottom": 32
       }
     },
