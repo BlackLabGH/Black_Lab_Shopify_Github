@@ -266,70 +266,6 @@
         "padding_bottom": 0
       }
     },
-    "section_image_with_text_z4NRbA": {
-      "type": "section-image-with-text",
-      "disabled": true,
-      "name": "Image with text",
-      "settings": {
-        "section_height": "three-fifty-height",
-        "layout": "inline",
-        "image_location": "left",
-        "image_width": "standard",
-        "image": "shopify://shop_images/7_637c7da9-8815-49af-87fa-10ccfbc83384.png",
-        "subheading": "Vet/shelter-grade durability",
-        "title": "<p>Trusted by Veterinarians</p>",
-        "heading_highlight_type": "circle",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "heading_size": 130,
-        "content": "<h3>Trusted by vet clinics for a reason: our waterproof, durable orthopedic Fused Core™ mattresses stay cleaner.</h3>",
-        "text_alignment": "left",
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--black",
-        "button_style": "btn--solid",
-        "button_size": "btn--small",
-        "video_link": "",
-        "text_color": "text-dark",
-        "bg_color": "#ffffff",
-        "gradient": "",
-        "section_width": "wrapper",
-        "padding_top": 30,
-        "padding_bottom": 30
-      }
-    },
-    "section_image_with_text_eQ7xYQ": {
-      "type": "section-image-with-text",
-      "disabled": true,
-      "name": "Image with text",
-      "settings": {
-        "section_height": "four-fifty-height",
-        "layout": "inline",
-        "image_location": "left",
-        "image_width": "wide",
-        "image": "shopify://shop_images/dark_camo_living.png",
-        "subheading": "Seriously Waterproof.",
-        "title": "<p>Built to Last.</p>",
-        "heading_highlight_type": "circle",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "heading_size": 110,
-        "content": "<p>Thoughtfully built with durable materials, a truly waterproof core, swappable covers and add-on features so the bed lasts a lifetime and grows with your dog.</p>",
-        "text_alignment": "left",
-        "button_text": "Shop All Dog Beds",
-        "button_link": "shopify://collections/dog-beds",
-        "button_color": "btn--black",
-        "button_style": "btn--text",
-        "button_size": "btn--small",
-        "video_link": "",
-        "text_color": "text-dark",
-        "bg_color": "#ffffff",
-        "gradient": "",
-        "section_width": "wrapper",
-        "padding_top": 20,
-        "padding_bottom": 20
-      }
-    },
     "section_icons_row_X6ibNU": {
       "type": "section-icons-row",
       "blocks": {
@@ -469,7 +405,7 @@
             "icon_name": "truck",
             "icon_image": "shopify://shop_images/Untitled_Design_9_copy.png",
             "title": "",
-            "text": "<p>Free Member Shipping.</p>"
+            "text": "<p><a href=\"https://blacklabbrands.com/pages/the-black-list\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/the-black-list\">Free Member Shipping.</a></p>"
           }
         },
         "text_HwFPDV": {
@@ -1564,8 +1500,6 @@
     "section_marquee_YkgdjP",
     "section_banner_image_Nkw8P4",
     "section_press_4zGcar",
-    "section_image_with_text_z4NRbA",
-    "section_image_with_text_eQ7xYQ",
     "section_icons_row_X6ibNU",
     "section_banner_image_TYHW4c",
     "section_icons_row_JdwDkA",
