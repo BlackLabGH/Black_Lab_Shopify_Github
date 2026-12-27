@@ -1823,6 +1823,13 @@
             "text": "<p>No, an orthopedic bed is suitable for dogs of all ages. For larger breeds and those predisposed to hip or joint concerns in their later years, offering comprehensive support from a young age can aid in preventing or postponing the onset of such issues.</p>"
           }
         },
+        "text_yURgjp": {
+          "type": "text",
+          "settings": {
+            "title": "Will the mattress flatten over time?",
+            "text": "<p>Our premium orthopedic foam is engineered to retain its shape, comfort and support through years of everyday use. We're so confident in its lasting performance that we back our mattress with a 10-year warranty.</p>"
+          }
+        },
         "text_9WeMFw": {
           "type": "text",
           "disabled": true,
@@ -1856,6 +1863,7 @@
         "text_dC8aVz",
         "text_8JBAkC",
         "text_mn6F3E",
+        "text_yURgjp",
         "text_9WeMFw",
         "text_HF94G4",
         "text_UgihVk"
