@@ -404,7 +404,7 @@
           "type": "text",
           "settings": {
             "icon_name": "none",
-            "icon_image": "shopify://shop_images/water_proof_b.png",
+            "icon_image": "shopify://shop_images/water_proof_w.png",
             "title": "",
             "text": "<p><strong>100% Waterproof Core&nbsp;</strong></p>"
           }
@@ -413,7 +413,7 @@
           "type": "text",
           "settings": {
             "icon_name": "truck",
-            "icon_image": "shopify://shop_images/renew.png",
+            "icon_image": "shopify://shop_images/renew_G_2368b5f4-6c5c-4fd8-833f-3df6d82cdf5b.png",
             "title": "",
             "text": "<p><a href=\"https://blacklabbrands.com/pages/renew-it-for-life\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/renew-it-for-life\">Renew for Life</a>™</p>"
           }
@@ -432,7 +432,7 @@
           "type": "text",
           "settings": {
             "icon_name": "truck",
-            "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
+            "icon_image": "shopify://shop_images/30_day_104cae8b-94ab-4e23-8341-e534f55867a3.png",
             "title": "",
             "text": "<p><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Built & Backed to Last.</strong></a></p>"
           }
@@ -451,7 +451,7 @@
           "type": "text",
           "settings": {
             "icon_name": "none",
-            "icon_image": "shopify://shop_images/return_shipping_b.png",
+            "icon_image": "shopify://shop_images/return_shipping_w.png",
             "title": "",
             "text": "<p><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\">30-Day Returns</a></p>"
           }
@@ -473,9 +473,9 @@
         "heading": "",
         "subheading": "",
         "enable_extra_spacing": false,
-        "bg_color": "#000000",
-        "text_color": "#ffffff",
-        "box_color": "#000000",
+        "bg_color": "#F4F4F4",
+        "text_color": "#000000",
+        "box_color": "#F4F4F4",
         "button_text": "",
         "button_link": "",
         "button_color": "btn--white",
