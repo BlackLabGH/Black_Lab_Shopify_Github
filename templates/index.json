@@ -1469,7 +1469,7 @@
       "name": "Testimonials",
       "settings": {
         "title": "Loved by Dogs. Trusted by Their People.",
-        "hide_spacer_lines": true,
+        "hide_spacer_lines": false,
         "stars_placement": "below_title",
         "block_star_rating": 0,
         "subheader": "",
