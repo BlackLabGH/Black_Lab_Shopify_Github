@@ -830,6 +830,81 @@
     "section_columns_R7G9bG": {
       "type": "section-columns",
       "blocks": {
+        "text_block_ACeidi": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/Waterproof_orthopedic_dog_bed_being_rinsed_clean.png",
+            "title": "Waterproof at the Core.",
+            "text": "<p>Our 100% waterproof Fused Core™ mattress protects the orthopedic foam from spills, accidents and moisture.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_j4wrB6": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/darkcamoliving.png",
+            "title": "Comfort That Lasts.",
+            "text": "<p>Premium orthopedic foam delivers the ideal balance of cushioning and lasting support.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_Wb6tKG": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/GS_lifestyle.png",
+            "title": "Made to Be Used.",
+            "text": "<p>Multi-layer Eco-Tough™ fabric engineered to withstand the demands of everyday life.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_HTYfH4": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/washing_machine.png",
+            "title": "Made to Be Washed.",
+            "text": "<p>Removable covers engineered to withstand repeated machine washing.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_M6qN9d": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/beast_at_home.png",
+            "title": "Fresher for Longer.",
+            "text": "<p>StayFresh™ odor-control technology helps keep their favorite spot fresher between washes.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
         "text_block_nKmG6L": {
           "type": "text_block",
           "settings": {
@@ -859,91 +934,16 @@
             "video_link_popup": "",
             "video_link_color": "text-dark"
           }
-        },
-        "text_block_ACeidi": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/Waterproof_orthopedic_dog_bed_being_rinsed_clean.png",
-            "title": "Waterproof at the Core.",
-            "text": "<p>Our 100% waterproof Fused Core™ mattress protects the orthopedic foam from spills, accidents and moisture.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_Wb6tKG": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/GS_lifestyle.png",
-            "title": "Made to Be Used.",
-            "text": "<p>Multi-layer Eco-Tough™ fabric engineered to withstand the demands of everyday life.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_j4wrB6": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/darkcamoliving.png",
-            "title": "Comfort That Lasts.",
-            "text": "<p>Premium orthopedic foam delivers the ideal balance of cushioning and lasting support.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_M6qN9d": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/beast_at_home.png",
-            "title": "Fresher for Longer.",
-            "text": "<p>StayFresh™ odor-control technology helps keep their favorite spot fresher between washes.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_HTYfH4": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/washing_machine.png",
-            "title": "Made to Be Washed.",
-            "text": "<p>Removable covers engineered to withstand repeated machine washing.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
         }
       },
       "block_order": [
-        "text_block_nKmG6L",
-        "text_block_tNYqVr",
         "text_block_ACeidi",
-        "text_block_Wb6tKG",
         "text_block_j4wrB6",
+        "text_block_Wb6tKG",
+        "text_block_HTYfH4",
         "text_block_M6qN9d",
-        "text_block_HTYfH4"
+        "text_block_nKmG6L",
+        "text_block_tNYqVr"
       ],
       "name": "Text columns with images",
       "settings": {
@@ -982,7 +982,7 @@
         "heading_size": 130,
         "content": "<p>Every layer has a purpose. Together, they deliver lasting comfort, easier cleaning, and unsurpassed waterproof protection.</p>",
         "text_alignment": "left",
-        "button_text": "Choose Your Bed",
+        "button_text": "Shop Signature Beds",
         "button_link": "shopify://collections/core-dog-beds",
         "button_color": "btn--black",
         "button_style": "btn--solid-border",
