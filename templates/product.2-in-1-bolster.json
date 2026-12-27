@@ -1427,61 +1427,62 @@
         "text_wFqiwW": {
           "type": "text",
           "settings": {
-            "title": "Is this bed chew proof?",
-            "text": "<p>This bed isn’t classified as chew-proof. It’s made with durable triple-layered fabric that stands up well against everyday wear, scratching, digging, and light chewing. However, exposed corners and fabric edges could be vulnerable to determined, aggressive or persistent chewers. If your dog tends to destroy their bedding, we suggest checking out our Chew Proof dog beds for a more robust option.</p>"
+            "title": "What makes the Signature Bolster Bed different?",
+            "text": "<p>Every layer serves a purpose. From our 100% waterproof Fused Core™ mattress to our quilted comfort layer and supportive bolsters, every component is designed to deliver lasting comfort, protection and ease of ownership.</p>"
           }
         },
         "text_qfkxfy": {
           "type": "text",
           "settings": {
-            "title": "What does your warranty cover?",
-            "text": "<p><strong>120-Day Chew Proof Replacement</strong><br/>Covers the outer bed cover for the Beast only.<br/>If your dog causes any damage to the cover within 120 days of receiving it, we’ll replace the cover once at no cost. If you’d prefer, we can also offer store credit for the cover's value instead of a replacement.</p>"
+            "title": "Is the bed completely waterproof?",
+            "text": "<p>Our Fused Core™ mattress is 100% waterproof, protecting the orthopedic foam from accidents, spills and moisture. The outer cover is water-resistant for added protection.</p>"
           }
         },
         "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-1": {
           "type": "text",
           "settings": {
-            "title": "Are your beds crate-friendly?",
-            "text": "<p>Yes, all our beds are designed to fit into most standard size metal folding crates. Our 36” beds fit 36” crates, our 42” beds fit 42” crates, and our 48” beds fit 48” crates.</p>"
+            "title": "Is the Signature Bolster Bed chew-proof?",
+            "text": "<p>Nothing is truly chew-proof. Our Eco-Tough™ fabric is engineered to withstand demanding everyday use, but no dog bed is indestructible.</p>"
           }
         },
         "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-2": {
           "type": "text",
           "settings": {
-            "title": "What size bed should I get?",
-            "text": "<p>The appropriate bed size for your dog is determined by their length, not their weight. Measure your dog from the nose tip to the tail base to find the minimum bed length needed for them to stretch comfortably. Utilize the size guide tab on the product page for additional sizing information.</p>"
+            "title": "How do I clean the bed?",
+            "text": "<p>The removable outer cover and quilted comfort layer are machine washable. The waterproof mattress can simply be wiped clean, making everyday maintenance effortless.</p>"
           }
         },
         "24b7865a-56df-4289-a210-654d6b4ed6a1": {
           "type": "text",
           "settings": {
-            "title": "What is an orthopedic bed?",
-            "text": "<p>An orthopedic bed provides comprehensive, uniform support, alleviating pressure on joints and aiding in pain relief for pets experiencing discomfort. Essential for older animals with arthritis or hip and spine issues, it's equally beneficial for younger dogs, offering crucial support to prevent potential future ailments.</p>"
+            "title": "Will the mattress flatten over time?",
+            "text": "<p>Our premium orthopedic foam is engineered to retain its shape, comfort and support through years of everyday use. We're so confident in its lasting performance that we back our mattress with a 10-year warranty.</p>"
           }
         },
         "540b7e5f-f165-4634-ac0c-e121fa3cad3e": {
           "type": "text",
           "settings": {
-            "title": "What are your orthopedic mattresses made of?",
-            "text": "<p>Our orthopedic mattresses are crafted from 4-inch-thick CertiPUR-US-certified foam produced in the USA. They are constructed without separate layers or adhesives for optimal comfort, breathability, and quality.</p>"
+            "title": "Can I change the configuration of my bed?",
+            "text": "<p>Absolutely. Our modular design allows you to remove the bolsters, add a pillow or change the cover to suit your dog's changing needs and sleeping preferences.</p>"
           }
         },
         "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-3": {
           "type": "text",
           "settings": {
-            "title": "Is an orthopedic bed only good for older dogs?",
-            "text": "<p>No, an orthopedic bed is suitable for dogs of all ages. For larger breeds and those predisposed to hip or joint concerns in their later years, offering comprehensive support from a young age can aid in preventing or postponing the onset of such issues.</p>"
+            "title": "Will the bed develop odors over time?",
+            "text": "<p>Our StayFresh™ odor-control technology helps keep the outer cover fresher for longer, while our waterproof mattress prevents moisture from penetrating the foam.</p>"
           }
         },
         "template--18963859636539__c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2-text-4": {
           "type": "text",
           "settings": {
-            "title": "What does \"BETTER THAN BALLISTIC™\" mean?",
-            "text": "<p>Other companies use materials labeled \"ballistic\" or \"rip-stop,\" which are often deemed proprietary. However, these materials tend to fall short on their claims. Oftentimes, these fabrics are non-recyclable, non-eco-friendly, and have been shown to degrade after the first wash.</p><p>Our fabrics are Better than Ballistic™ because:</p><ul><li>Made from Tougher than Nails Recycled Repreve™ Fabric</li><li>Eliminates odors</li><li>Eliminates 99.9% of bacteria</li><li>Triple layered for waterproof durability</li><li>Eco-friendly manufacturing process</li><li>Wash Less, saves money & time</li><li>Comfort, Style and sustainability for your pup</li></ul>"
+            "title": "What if a component wears out or gets damaged?",
+            "text": "<p>There's no need to replace the entire bed. Our Renew it for Life™ program gives BLACK LIST members 15% off eligible replacement components, making it easier to keep the bed they love.</p>"
           }
         },
         "7dd82d30-a8f4-491b-bbb6-d89d0cf89b36": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "title": "Are Anti-Bacterial & Anti-Odor treatments safe?",
             "text": "<p>Absolutely. The treatments we use are Bluesign® approved, meeting rigorous independent environmental and product life cycle standards. Polygiene®, a silver salt used for centuries to combat bacteria and odor, is applied in the final stages of production. Polygiene® is only active on the textile itself and does not interfere with your natural skin flora.</p>"
@@ -1489,6 +1490,7 @@
         },
         "d8003cc7-69c7-4431-9ddc-de686894c78b": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "title": "What does Eco-Clean mean?",
             "text": "<p>Eco-Clean embodies our brand's unwavering commitment to cleanliness, hygiene, and environmental responsibility. We are committed to using highly effective hygienic, antibacterial, and eco-conscious materials and technologies that maintain the cleanliness and freshness of our products between washes.</p>"
@@ -1510,7 +1512,7 @@
       "settings": {
         "layout": "two-columns",
         "show_accordion_divider": false,
-        "title": "Frequently Asked Questions",
+        "title": "GOOD TO KNOW.",
         "subheading": "",
         "text": "",
         "tabs_bg_color": "#fafafa",
