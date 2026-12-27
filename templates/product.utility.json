@@ -863,10 +863,10 @@
             "video_link_color": "text-dark"
           }
         },
-        "text_block_zMVWQ3": {
+        "text_block_9aAigg": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/cross_foam_3.png",
+            "image": "shopify://shop_images/Waterproof_orthopedic_dog_bed_being_rinsed_clean.png",
             "title": "Protected From Within.",
             "text": "<p>100% waterproof, heat-welded construction keeps moisture from compromising the foam inside.</p>",
             "button_text": "",
@@ -884,21 +884,6 @@
             "image": "shopify://shop_images/Fused_core_waterproof__wipeable_easy_to_clean.png",
             "title": "Clean in Seconds.",
             "text": "<p>Accidents, dirt and everyday messes simply wipe away. No covers to remove. No laundry required.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_9aAigg": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/Waterproof_orthopedic_dog_bed_being_rinsed_clean.png",
-            "title": "Waterproof at the Core.",
-            "text": "<p>Heat-welded seams protect the orthopedic foam from spills, accidents, and moisture.</p>",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -928,9 +913,8 @@
         "text_block_pJ6L4p",
         "text_block_RxrFtV",
         "text_block_63WR6d",
-        "text_block_zMVWQ3",
-        "text_block_wmLX7D",
         "text_block_9aAigg",
+        "text_block_wmLX7D",
         "text_block_T8aTkc"
       ],
       "name": "Text columns with images",
