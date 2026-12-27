@@ -875,6 +875,21 @@
             "video_link_color": "text-dark"
           }
         },
+        "text_block_nKmG6L": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/Unzipped_Gray_Dog_Bed_With_Pillow.png",
+            "title": "Designed to Adapt.",
+            "text": "<p>Change the look, upgrade the comfort or replace individual components. Keep the bed they love.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
         "text_block_Wb6tKG": {
           "type": "text_block",
           "settings": {
@@ -919,31 +934,16 @@
             "video_link_popup": "",
             "video_link_color": "text-dark"
           }
-        },
-        "text_block_nKmG6L": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/Unzipped_Gray_Dog_Bed_With_Pillow.png",
-            "title": "Designed to Adapt.",
-            "text": "<p>Change the look, upgrade the comfort or replace individual components. Keep the bed they love.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
         }
       },
       "block_order": [
         "text_block_j4wrB6",
         "text_block_ACeidi",
         "text_block_tNYqVr",
+        "text_block_nKmG6L",
         "text_block_Wb6tKG",
         "text_block_HTYfH4",
-        "text_block_M6qN9d",
-        "text_block_nKmG6L"
+        "text_block_M6qN9d"
       ],
       "name": "Text columns with images",
       "settings": {
