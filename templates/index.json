@@ -336,6 +336,7 @@
       "blocks": {
         "subheading_TaF6dc": {
           "type": "subheading",
+          "disabled": true,
           "settings": {
             "text": "<p><strong>One Bed. Endless Possibilities.</strong></p>",
             "size": 300
@@ -344,7 +345,7 @@
         "heading_dCLcjk": {
           "type": "heading",
           "settings": {
-            "text": "<p>The Last Dog Bed You'll Need to Buy.</p>",
+            "text": "<p><strong>A Better Kind of Dog Bed.</strong></p>",
             "hide_spacer_lines": false,
             "size": 110,
             "heading_highlight_type": "underline",
@@ -355,14 +356,14 @@
         "text_mEfJYj": {
           "type": "text",
           "settings": {
-            "text": "<h4>Waterproof at the core.&nbsp;</h4><h4>Cleaner between washes.&nbsp;</h4><h4>Built for years.</h4><p></p>",
+            "text": "<h3>Premium orthopedic comfort.&nbsp;</h3><h3>Uncompromising waterproof protection.&nbsp;</h3><h3>Designed for years of everyday life.</h3><p></p>",
             "size": 275
           }
         },
         "button_cwKNee": {
           "type": "button",
           "settings": {
-            "button_1_text": "CHOOSE YOUR PERFECT BED",
+            "button_1_text": "Shop Dog Beds",
             "button_1_link": "shopify://collections/core-dog-beds",
             "button_1_color": "btn--black",
             "button_1_style": "btn--solid",
@@ -399,13 +400,13 @@
     "section_icons_row_JdwDkA": {
       "type": "section-icons-row",
       "blocks": {
-        "text_gfcMYQ": {
+        "text_aqniCp": {
           "type": "text",
           "settings": {
-            "icon_name": "truck",
-            "icon_image": "shopify://shop_images/Untitled_Design_9_copy.png",
+            "icon_name": "none",
+            "icon_image": "shopify://shop_images/water_proof_b.png",
             "title": "",
-            "text": "<p><a href=\"https://blacklabbrands.com/pages/the-black-list\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/the-black-list\">Free Member Shipping.</a></p>"
+            "text": "<p><strong>100% Waterproof Core</strong></p>"
           }
         },
         "text_HwFPDV": {
@@ -417,30 +418,30 @@
             "text": "<p><a href=\"https://blacklabbrands.com/pages/renew-it-for-life\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/renew-it-for-life\">Renew for Life</a>™</p>"
           }
         },
-        "text_aqniCp": {
-          "type": "text",
-          "settings": {
-            "icon_name": "truck",
-            "icon_image": "shopify://shop_images/10yr.png",
-            "title": "",
-            "text": "<p><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Comfort Guaranteed.</strong></a></p>"
-          }
-        },
         "text_BdMnih": {
           "type": "text",
           "settings": {
             "icon_name": "truck",
             "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
             "title": "",
-            "text": "<p><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Quality Guaranteed.</strong></a></p>"
+            "text": "<p><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Built & Backed to Last.</strong></a></p>"
+          }
+        },
+        "text_gfcMYQ": {
+          "type": "text",
+          "settings": {
+            "icon_name": "truck",
+            "icon_image": "shopify://shop_images/Untitled_Design_9_copy.png",
+            "title": "",
+            "text": "<p><a href=\"https://blacklabbrands.com/pages/the-black-list\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/the-black-list\">Free Member Shipping.</a></p>"
           }
         }
       },
       "block_order": [
-        "text_gfcMYQ",
-        "text_HwFPDV",
         "text_aqniCp",
-        "text_BdMnih"
+        "text_HwFPDV",
+        "text_BdMnih",
+        "text_gfcMYQ"
       ],
       "name": "Icons row",
       "settings": {
@@ -593,7 +594,7 @@
         "heading_dGQmTy": {
           "type": "heading",
           "settings": {
-            "text": "<p><strong>Built to Last.&nbsp;</strong></p><p><strong>Designed to Adapt.</strong></p>",
+            "text": "<p><strong>Find Their Perfect Bed.</strong></p>",
             "size": 130,
             "heading_highlight_type": "italics",
             "highlight_color": "#d43747",
@@ -603,7 +604,7 @@
         "subheading_byEDNV": {
           "type": "subheading",
           "settings": {
-            "text": "<p><strong>Refresh the look. Upgrade the comfort. Replace only what you need.</strong></p>",
+            "text": "<p>Different ways to rest. The same uncompromising foundation.</p>",
             "size": 170,
             "margin_bottom": 16
           }
