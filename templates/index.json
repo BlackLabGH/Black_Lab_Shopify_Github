@@ -1039,7 +1039,7 @@
         "image_width": "standard",
         "image": "shopify://shop_images/cross_6_438247c9-0e37-481e-9f18-907f1ff6060e.png",
         "subheading": "Meet Fused Core™",
-        "title": "<p><strong>Water Proof Where It Matters.</strong></p>",
+        "title": "<p><strong>Protect What Matters Most.</strong></p>",
         "heading_highlight_type": "highlight-color",
         "highlight_color": "#caa876",
         "highlight_text_color": "#caa876",
@@ -1058,6 +1058,37 @@
         "section_width": "wrapper",
         "padding_top": 20,
         "padding_bottom": 20
+      }
+    },
+    "section_image_with_text_CTakDn": {
+      "type": "section-image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "section_height": "six-fifty-height",
+        "layout": "inline",
+        "image_location": "right",
+        "image_width": "standard",
+        "image": "shopify://shop_images/download.gif",
+        "subheading": "RENEW IT FOR LIFE™",
+        "title": "<p><strong>Keep the Bed. Change What You Want.</strong></p>",
+        "heading_highlight_type": "circle",
+        "highlight_color": "#D43747",
+        "highlight_text_color": "#000",
+        "heading_size": 130,
+        "content": "<p>Refresh the look. Upgrade the comfort. Replace only what you need.</p><p><strong>BLACK LIST members save 15% on eligible replacement components. For life.</strong></p>",
+        "text_alignment": "left",
+        "button_text": "Discover Renew it for Life™",
+        "button_link": "shopify://pages/renew-it-for-life",
+        "button_color": "btn--black",
+        "button_style": "btn--solid",
+        "button_size": "btn--small",
+        "video_link": "",
+        "text_color": "text-dark",
+        "bg_color": "",
+        "gradient": "",
+        "section_width": "wrapper",
+        "padding_top": 0,
+        "padding_bottom": 0
       }
     },
     "section_text_LXQFR8": {
@@ -1115,6 +1146,7 @@
         "subheading_RrDRRQ",
         "button_68tYi4"
       ],
+      "disabled": true,
       "name": "Text",
       "settings": {
         "show_spacer_lines": false,
@@ -1204,6 +1236,7 @@
         "image_W3LBci",
         "image_nqGGPN"
       ],
+      "disabled": true,
       "name": "Grid",
       "settings": {
         "height": "250",
@@ -1804,6 +1837,7 @@
     "section_image_with_text_dTkAeH",
     "section_image_with_text_UbYzef",
     "section_image_with_text_9bNRE4",
+    "section_image_with_text_CTakDn",
     "section_text_LXQFR8",
     "section_grid_DYipLD",
     "section_banner_image_qMkpBY",
