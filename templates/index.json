@@ -1499,35 +1499,6 @@
         "padding_bottom": 32
       }
     },
-    "section_collection_U4HQDb": {
-      "type": "section-collection",
-      "disabled": true,
-      "name": "Featured collection",
-      "settings": {
-        "collection": "core-dog-beds",
-        "products_layout": "grid",
-        "number_of_products": 4,
-        "products_per_row_on_desktop": 4,
-        "columns_mobile": "1",
-        "text_alignment": "text-left",
-        "title": "<p><em>Choose Your Bed</em></p>",
-        "heading_highlight_type": "highlight-color",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#caa876",
-        "heading_size": 100,
-        "text": "<h3><strong>Built to Last. Designed to Adapt.</strong></h3>",
-        "text_size": 100,
-        "button_text": "Shop Now",
-        "button_color": "btn--black",
-        "button_style": "btn--text",
-        "button_size": "btn--large",
-        "bg_color_secondary": false,
-        "enable_slider_mobile": false,
-        "width": "wrapper--full-padded",
-        "padding_top": 30,
-        "padding_bottom": 30
-      }
-    },
     "section_columns_nVKrh9": {
       "type": "section-columns",
       "blocks": {
@@ -1817,7 +1788,6 @@
     "section_banner_image_qMkpBY",
     "section_grid_D36TtF",
     "section_testimonials_NrzmqW",
-    "section_collection_U4HQDb",
     "section_columns_nVKrh9",
     "438134f4-207c-4040-aeee-388c681ebe81",
     "907ac558-c8aa-4fa4-b971-dbce2de8219b"
