@@ -1722,7 +1722,7 @@
         "text": "Start with the bed they need today. Make it even better whenever you're ready.",
         "tab_heading_size": 125,
         "show_buttons": true,
-        "collection_button_text": "Shop Now",
+        "collection_button_text": "",
         "collection_button_color": "btn--black",
         "collection_button_style": "btn--solid",
         "collection_button_size": "btn--small",
