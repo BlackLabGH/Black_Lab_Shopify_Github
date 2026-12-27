@@ -986,7 +986,7 @@
         "button_text": "Choose Your Bed",
         "button_link": "shopify://collections/core-dog-beds",
         "button_color": "btn--black",
-        "button_style": "btn--outline",
+        "button_style": "btn--solid-border",
         "button_size": "btn--small",
         "video_link": "",
         "text_color": "text-dark",
@@ -1064,7 +1064,7 @@
       "type": "section-image-with-text",
       "name": "Image with text",
       "settings": {
-        "section_height": "six-fifty-height",
+        "section_height": "three-fifty-height",
         "layout": "inline",
         "image_location": "right",
         "image_width": "standard",
