@@ -469,7 +469,7 @@
             "icon_name": "truck",
             "icon_image": "shopify://shop_images/Untitled_Design_9_copy.png",
             "title": "",
-            "text": "<p><strong>Free shipping </strong>for Black List Members I Join Free</p>"
+            "text": "<p>Free Member Shipping.</p>"
           }
         },
         "text_HwFPDV": {
@@ -478,7 +478,7 @@
             "icon_name": "truck",
             "icon_image": "shopify://shop_images/Untitled_Design_9_copy_2.png",
             "title": "",
-            "text": "<p>Renew for Life™.</p>"
+            "text": "<p>Renew for Life™</p>"
           }
         },
         "text_aqniCp": {
@@ -506,7 +506,6 @@
         "text_aqniCp",
         "text_BdMnih"
       ],
-      "disabled": true,
       "name": "Icons row",
       "settings": {
         "alignment": "inline-left",
@@ -526,75 +525,6 @@
         "enable_slider_mobile": false,
         "padding_top": 10,
         "padding_bottom": 10
-      }
-    },
-    "section_icons_row_aUHT9H": {
-      "type": "section-icons-row",
-      "blocks": {
-        "text_kGeM49": {
-          "type": "text",
-          "settings": {
-            "icon_name": "none",
-            "title": "",
-            "text": "<p><strong>Adaptable</strong></p>"
-          }
-        },
-        "text_9gGyyV": {
-          "type": "text",
-          "settings": {
-            "icon_name": "none",
-            "title": "",
-            "text": "<p><strong>Changeable</strong></p>"
-          }
-        },
-        "text_3Y9PN3": {
-          "type": "text",
-          "settings": {
-            "icon_name": "none",
-            "title": "",
-            "text": "<p><strong>Upgradeable</strong></p>"
-          }
-        },
-        "text_egQ6Vg": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "icon_name": "truck",
-            "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
-            "title": "",
-            "text": "<p><strong>1 yr warranty</strong></p>"
-          }
-        }
-      },
-      "block_order": [
-        "text_kGeM49",
-        "text_9gGyyV",
-        "text_3Y9PN3",
-        "text_egQ6Vg"
-      ],
-      "disabled": true,
-      "custom_css": [
-        "@media (max-width: 767px) {.icons-row__slider.grid--mobile {flex-wrap: nowrap; } .icons-row__slider.grid--mobile .icons-row__item.grid__item {flex: 0 0 33.333%; width: 33.333%; min-width: 0; margin: 0; } .icons-row__text {white-space: nowrap; }}"
-      ],
-      "name": "Icons row",
-      "settings": {
-        "alignment": "inline-center",
-        "columns": 4,
-        "icons_width": 20,
-        "heading": "",
-        "subheading": "",
-        "enable_extra_spacing": false,
-        "bg_color": "#000000",
-        "text_color": "#ffffff",
-        "box_color": "#000000",
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--black",
-        "button_style": "btn--solid",
-        "button_size": "btn--small",
-        "enable_slider_mobile": false,
-        "padding_top": 20,
-        "padding_bottom": 20
       }
     },
     "17972644079e9e3afd": {
@@ -1639,7 +1569,6 @@
     "section_icons_row_X6ibNU",
     "section_banner_image_TYHW4c",
     "section_icons_row_JdwDkA",
-    "section_icons_row_aUHT9H",
     "17972644079e9e3afd",
     "blocks_QWC43m",
     "section_text_APa7Ma",
