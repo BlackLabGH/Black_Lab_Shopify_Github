@@ -1157,101 +1157,27 @@
         "padding_bottom": 16
       }
     },
-    "section_grid_DYipLD": {
-      "type": "section-grid",
-      "blocks": {
-        "image_ariGMX": {
-          "type": "image",
-          "settings": {
-            "width": "25",
-            "image": "shopify://shop_images/Cowhide_Signature_Dog_Bed_1.png",
-            "overlay_opacity": 0,
-            "text_position": "bottom-left",
-            "subheading": "",
-            "title": "",
-            "text": "",
-            "button_1_text": "",
-            "button_1_link": "https://blacklabbrands.com/collections/core-dog-beds/products/the-beast-ultratough-orthopedic-dog-bed?variant=50904622268731",
-            "button_2_text": "COWHIDE",
-            "button_2_link": "https://blacklabbrands.com/collections/core-dog-beds/products/the-beast-ultratough-orthopedic-dog-bed?variant=50904622268731",
-            "text_color": "text-dark"
-          }
-        },
-        "image_E6NBJ4": {
-          "type": "image",
-          "settings": {
-            "width": "25",
-            "image": "shopify://shop_images/Sage_Signature_Dog_Bed_1.png",
-            "overlay_opacity": 0,
-            "text_position": "bottom-left",
-            "subheading": "",
-            "title": "",
-            "text": "",
-            "button_1_text": "",
-            "button_1_link": "https://blacklabbrands.com/products/the-beast-ultratough-orthopedic-dog-bed?variant=50682405126459",
-            "button_2_text": "SAGE",
-            "button_2_link": "https://blacklabbrands.com/products/the-beast-ultratough-orthopedic-dog-bed?variant=50682405126459",
-            "text_color": "text-dark"
-          }
-        },
-        "image_W3LBci": {
-          "type": "image",
-          "settings": {
-            "width": "25",
-            "image": "shopify://shop_images/Ecru_Signature_Dog_Bed_1.png",
-            "overlay_opacity": 0,
-            "text_position": "bottom-left",
-            "subheading": "",
-            "title": "",
-            "text": "",
-            "button_1_text": "",
-            "button_1_link": "https://blacklabbrands.com/products/the-beast-ultratough-orthopedic-dog-bed?variant=50469877776699",
-            "button_2_text": "ECRU",
-            "button_2_link": "https://blacklabbrands.com/products/the-beast-ultratough-orthopedic-dog-bed?variant=50469877776699",
-            "text_color": "text-dark"
-          }
-        },
-        "image_nqGGPN": {
-          "type": "image",
-          "settings": {
-            "width": "25",
-            "image": "shopify://shop_images/Slate_Gray_Microsuede_Signature_Dog_Bed_1.png",
-            "overlay_opacity": 0,
-            "text_position": "bottom-left",
-            "subheading": "",
-            "title": "",
-            "text": "",
-            "button_1_text": "",
-            "button_1_link": "https://blacklabbrands.com/collections/core-dog-beds/products/the-beast-ultratough-orthopedic-dog-bed?variant=50469877809467",
-            "button_2_text": "SLATE MICROSUEDE",
-            "button_2_link": "https://blacklabbrands.com/products/the-beast-ultratough-orthopedic-dog-bed?variant=50469877809467",
-            "text_color": "text-dark"
-          }
-        }
-      },
-      "block_order": [
-        "image_ariGMX",
-        "image_E6NBJ4",
-        "image_W3LBci",
-        "image_nqGGPN"
-      ],
-      "disabled": true,
-      "name": "Grid",
+    "section_video_864RpG": {
+      "type": "section-video",
+      "name": "Video",
       "settings": {
-        "height": "250",
+        "video_height": "four-fifty-height",
+        "text_position": "middle-center",
+        "video_link_bg": "https://cdn.shopify.com/videos/c/o/v/27987671c5d44be787a27dca87cf9fce.mp4",
+        "video_link": "",
+        "overlay_opacity": 10,
+        "text_color": "text-light",
+        "title": "",
+        "heading_highlight_type": "italics",
+        "highlight_color": "#D43747",
+        "highlight_text_color": "#000",
+        "text": "",
         "heading_size": 100,
-        "button_1_color": "btn--black",
-        "button_1_style": "btn--text",
-        "button_1_size": "btn--large",
-        "button_2_color": "btn--black",
-        "button_2_style": "btn--text",
-        "button_2_size": "btn--small",
-        "bg_color_secondary": true,
-        "enable_slider_mobile": true,
-        "width": "wrapper",
-        "add_gutter": true,
-        "padding_top": 10,
-        "padding_bottom": 10
+        "button_text": "",
+        "button_link": "",
+        "button_color": "btn--white",
+        "button_style": "btn--solid-border",
+        "button_size": "btn--small"
       }
     },
     "section_banner_image_qMkpBY": {
@@ -1306,6 +1232,7 @@
         "text_LtFABq",
         "button_7zFYeC"
       ],
+      "disabled": true,
       "name": "Banner image",
       "settings": {
         "height": "four-fifty-height",
@@ -1861,7 +1788,7 @@
     "section_image_with_text_9bNRE4",
     "section_image_with_text_CTakDn",
     "section_text_LXQFR8",
-    "section_grid_DYipLD",
+    "section_video_864RpG",
     "section_banner_image_qMkpBY",
     "section_grid_D36TtF",
     "section_testimonials_NrzmqW",
