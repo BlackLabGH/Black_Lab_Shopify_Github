@@ -1610,7 +1610,7 @@
         "mobile_aspect_ratio": 0.8,
         "heading_size": 120,
         "text_size": 100,
-        "bg_color_secondary": true,
+        "bg_color_secondary": false,
         "color_borders": "#000",
         "layout_mobile": "carousel",
         "width": "wrapper",
