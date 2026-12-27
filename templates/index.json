@@ -429,11 +429,21 @@
         },
         "text_gfcMYQ": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "icon_name": "truck",
             "icon_image": "shopify://shop_images/Untitled_Design_9_copy.png",
             "title": "",
             "text": "<p><a href=\"https://blacklabbrands.com/pages/the-black-list\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/the-black-list\">Free Member Shipping.</a></p>"
+          }
+        },
+        "text_JBA3jw": {
+          "type": "text",
+          "settings": {
+            "icon_name": "none",
+            "icon_image": "shopify://shop_images/return_shipping_b.png",
+            "title": "",
+            "text": "<p><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\">30-Day Returns</a></p>"
           }
         }
       },
@@ -441,7 +451,8 @@
         "text_aqniCp",
         "text_HwFPDV",
         "text_BdMnih",
-        "text_gfcMYQ"
+        "text_gfcMYQ",
+        "text_JBA3jw"
       ],
       "name": "Icons row",
       "settings": {
