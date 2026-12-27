@@ -822,7 +822,7 @@
         "text_position": "left",
         "bg_color_secondary": true,
         "text_color": "text-dark",
-        "width": "wrapper--full-padded",
+        "width": "wrapper",
         "padding_top": 32,
         "padding_bottom": 0
       }
