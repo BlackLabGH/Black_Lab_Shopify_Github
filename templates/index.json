@@ -420,6 +420,7 @@
         },
         "text_BdMnih": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "icon_name": "truck",
             "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
@@ -429,7 +430,6 @@
         },
         "text_gKHQgG": {
           "type": "text",
-          "disabled": true,
           "settings": {
             "icon_name": "truck",
             "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
@@ -449,7 +449,6 @@
         },
         "text_JBA3jw": {
           "type": "text",
-          "disabled": true,
           "settings": {
             "icon_name": "none",
             "icon_image": "shopify://shop_images/return_shipping_b.png",
@@ -469,7 +468,7 @@
       "name": "Icons row",
       "settings": {
         "alignment": "inline-center",
-        "columns": 3,
+        "columns": 4,
         "icons_width": 40,
         "heading": "",
         "subheading": "",
