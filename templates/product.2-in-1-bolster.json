@@ -784,7 +784,7 @@
         "text_block_mwhicm": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/golden_bolster.png",
+            "image": "shopify://shop_images/swap_covers.png",
             "title": "Designed to Adapt.",
             "text": "<p>Change the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
             "button_text": "",
@@ -799,7 +799,7 @@
         "text_block_7Bq8YR": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/swap_covers.png",
+            "image": "shopify://shop_images/Unzipped_Gray_Dog_Bed_With_Pillow.png",
             "title": "Renew for Life™",
             "text": "<p>BLACK LIST members save 15% on eligible replacement components. More years of comfort. Less waste.</p>",
             "button_text": "",
