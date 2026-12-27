@@ -356,7 +356,7 @@
         "text_mEfJYj": {
           "type": "text",
           "settings": {
-            "text": "<h4>Premium orthopedic comfort.&nbsp;</h4><h4>Uncompromising waterproof protection.&nbsp;</h4><h4>Designed for years of everyday life.</h4><p></p>",
+            "text": "<h4>Lasting orthopedic comfort.&nbsp;</h4><h4>100% waterproof at the core.&nbsp;</h4><h4>Designed for years of everyday life.</h4>",
             "size": 275
           }
         },
@@ -424,6 +424,16 @@
             "icon_name": "truck",
             "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
             "title": "",
+            "text": "<p><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Shop With Confidence</strong></a></p>"
+          }
+        },
+        "text_gKHQgG": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "icon_name": "truck",
+            "icon_image": "shopify://shop_images/Untitled_Design_9_copy_3_ba71cf2e-14b6-4cb9-888d-121552232457.png",
+            "title": "",
             "text": "<p><a href=\"https://blacklabbrands.com/pages/warranty-repairs\" target=\"_blank\" title=\"https://blacklabbrands.com/pages/warranty-repairs\"><strong>Built & Backed to Last.</strong></a></p>"
           }
         },
@@ -439,6 +449,7 @@
         },
         "text_JBA3jw": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "icon_name": "none",
             "icon_image": "shopify://shop_images/return_shipping_b.png",
@@ -451,13 +462,14 @@
         "text_aqniCp",
         "text_HwFPDV",
         "text_BdMnih",
+        "text_gKHQgG",
         "text_gfcMYQ",
         "text_JBA3jw"
       ],
       "name": "Icons row",
       "settings": {
         "alignment": "inline-center",
-        "columns": 4,
+        "columns": 3,
         "icons_width": 40,
         "heading": "",
         "subheading": "",
