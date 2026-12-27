@@ -508,7 +508,7 @@
       ],
       "name": "Icons row",
       "settings": {
-        "alignment": "inline-left",
+        "alignment": "inline-center",
         "columns": 4,
         "icons_width": 40,
         "heading": "",
