@@ -627,7 +627,7 @@
         "subheading_byEDNV": {
           "type": "subheading",
           "settings": {
-            "text": "<p>Because every dog rests differently.</p>",
+            "text": "<p>Every dog rests differently. Choose the bed that suits yours.</p>",
             "size": 170,
             "margin_bottom": 16
           }
