@@ -745,10 +745,9 @@
       "blocks": {
         "subheading_M4qERM": {
           "type": "subheading",
-          "disabled": true,
           "settings": {
-            "text": "<p>Subheading</p>",
-            "size": 100,
+            "text": "<p>The foundation of better dog beds.</p>",
+            "size": 120,
             "margin_bottom": 16
           }
         },
@@ -765,14 +764,14 @@
         "text_w6H9UK": {
           "type": "text",
           "settings": {
-            "text": "<p>We built the Signature line to push the limits of what a dog bed can be. Exceptional comfort, uncompromising protection, and the freedom to adapt. A smarter investment in their everyday comfort.</p>",
+            "text": "<p>A dog bed is only as good as the mattress inside. Our Fused Core™ mattress is the foundation of every Signature Bed, engineered to protect the orthopedic foam from moisture, everyday messes and premature deterioration. The Utility Bed delivers that same uncompromising protection and lasting comfort in its simplest form.</p>",
             "size": 100
           }
         },
         "subheading_mFePCC": {
           "type": "subheading",
           "settings": {
-            "text": "<h4>Replace less. Adapt as life changes. Keep their favorite spot.</h4>",
+            "text": "<h4><strong>Lasting support. Effortless cleaning. Nothing unnecessary.</strong></h4>",
             "size": 100,
             "margin_bottom": 16
           }
@@ -822,9 +821,24 @@
         "text_block_pJ6L4p": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/golden_bolster.png",
-            "title": "Designed to Adapt.",
-            "text": "<p>Change the look, upgrade the comfort, or replace individual components. Keep the bed they love.</p>",
+            "image": "shopify://shop_images/Outdoor_Fused_Core_Utility_Waterproof_Dog_Bed_w_Boxer.png",
+            "title": "Built for Everyday Life.",
+            "text": "<p>Premium orthopedic comfort without the complicated cleaning or maintenance of traditional dog beds.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_RxrFtV": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/Fused_Core_Utility_Waterproof_Dog_Bed_w_poodle.png",
+            "title": "Comfort That Lasts.",
+            "text": "<p>Four inches of orthopedic foam paired with a quilted comfort layer.</p>",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -837,9 +851,39 @@
         "text_block_63WR6d": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/swap_covers.png",
-            "title": "Renew for Life™",
-            "text": "<p>BLACK LIST members save 15% on eligible replacement components. More years of comfort. Less waste.</p>",
+            "image": "shopify://shop_images/moisture_protection.png",
+            "title": "Backed for 10 Years.",
+            "text": "<p>Engineered for lasting comfort and support. Backed by our 10-Year Orthopedic Mattress Guarantee.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_zMVWQ3": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/cross_foam_3.png",
+            "title": "Protected From Within.",
+            "text": "<p>100% waterproof, heat-welded construction keeps moisture from compromising the foam inside.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_wmLX7D": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/Fused_core_waterproof__wipeable_easy_to_clean.png",
+            "title": "Clean in Seconds.",
+            "text": "<p>Accidents, dirt and everyday messes simply wipe away. No covers to remove. No laundry required.</p>",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -864,57 +908,12 @@
             "video_link_color": "text-dark"
           }
         },
-        "text_block_wmLX7D": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/paws_on_bed_2.png",
-            "title": "Tough by Design.",
-            "text": "<p>Multi-layer Eco-Tough fabric engineered to withstand years of everyday use.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_RxrFtV": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/darkcamoliving.png",
-            "title": "Comfort That Lasts.",
-            "text": "<p>Four inches of orthopedic foam paired with a quilted comfort layer.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_zMVWQ3": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/beast_at_home.png",
-            "title": "Fresher Between Washes.",
-            "text": "<p>Built-in Polygiene® StayFresh odor protection for the life of the fabric.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
         "text_block_T8aTkc": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/washing_machine.png",
-            "title": "Made to Be Washed.",
-            "text": "<p>Removable covers engineered to withstand repeated machine washing.</p>",
+            "image": "shopify://shop_images/img-testimonial3.jpg",
+            "title": "Built for the Mess.",
+            "text": "<p>Accidents, muddy paws and spills stay on the surface, where they can be easily wiped away.</p>",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -927,11 +926,11 @@
       },
       "block_order": [
         "text_block_pJ6L4p",
-        "text_block_63WR6d",
-        "text_block_9aAigg",
-        "text_block_wmLX7D",
         "text_block_RxrFtV",
+        "text_block_63WR6d",
         "text_block_zMVWQ3",
+        "text_block_wmLX7D",
+        "text_block_9aAigg",
         "text_block_T8aTkc"
       ],
       "name": "Text columns with images",
