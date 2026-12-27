@@ -1797,6 +1797,90 @@
         "padding_bottom": 20
       }
     },
+    "section_accordions_REgKhd": {
+      "type": "section-accordions",
+      "blocks": {
+        "text_TQiT3G": {
+          "type": "text",
+          "settings": {
+            "title": "What makes the Signature Pillow Bed different?",
+            "text": "<p>Our Signature Pillow Bed combines lasting orthopedic support, 100% waterproof mattress protection and a movable pillow that allows your dog to customize their sleeping experience.</p>"
+          }
+        },
+        "text_bAYAJz": {
+          "type": "text",
+          "settings": {
+            "title": "Is the pillow removable?",
+            "text": "<p>Yes. The pillow can be repositioned or removed entirely, giving your dog the freedom to stretch out, curl up or rest their head wherever they prefer.</p>"
+          }
+        },
+        "text_jR9cQz": {
+          "type": "text",
+          "settings": {
+            "title": "Is the bed completely waterproof?",
+            "text": "<p>Our Fused Core™ mattress is 100% waterproof, protecting the orthopedic foam from accidents, spills and moisture. Our Eco-Tough™ outer cover provides an additional layer of water-resistant protection.</p>"
+          }
+        },
+        "text_zqb9Qj": {
+          "type": "text",
+          "settings": {
+            "title": "Is the Signature Pillow Bed chew-proof?",
+            "text": "<p>Nothing is truly chew-proof. Our Eco-Tough™ fabric is engineered to withstand demanding everyday use, but no dog bed is indestructible.</p>"
+          }
+        },
+        "text_zVhUGH": {
+          "type": "text",
+          "settings": {
+            "title": "How do I clean the bed?",
+            "text": "<p>The removable outer cover, quilted comfort layer and pillow cover are machine washable. The waterproof mattress can simply be wiped clean.</p>"
+          }
+        },
+        "text_tAXyre": {
+          "type": "text",
+          "settings": {
+            "title": "Will the mattress flatten over time?",
+            "text": "<p>Our premium orthopedic foam is engineered to retain its shape, comfort and support through years of everyday use. We're so confident in its lasting performance that we back our mattress with a 10-year warranty.</p>"
+          }
+        },
+        "text_MfLgWy": {
+          "type": "text",
+          "settings": {
+            "title": "Can I change the configuration of my bed?",
+            "text": "<p>Absolutely. Add another pillow, upgrade to bolsters or change the cover anytime. Our modular design allows the bed to adapt to your dog's changing needs and sleeping preferences.</p>"
+          }
+        },
+        "text_AziG6t": {
+          "type": "text",
+          "settings": {
+            "title": "What if a component wears out or gets damaged?",
+            "text": "<p>There's no need to replace the entire bed. Our Renew it for Life™ program gives BLACK LIST members 15% off eligible replacement components, making it easier to keep the bed they love.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_TQiT3G",
+        "text_bAYAJz",
+        "text_jR9cQz",
+        "text_zqb9Qj",
+        "text_zVhUGH",
+        "text_tAXyre",
+        "text_MfLgWy",
+        "text_AziG6t"
+      ],
+      "settings": {
+        "layout": "two-columns",
+        "show_accordion_divider": false,
+        "title": "Good to Know.",
+        "subheading": "",
+        "text": "",
+        "tabs_bg_color": "#fafafa",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
     "section_newsletter_hkXFaR": {
       "type": "section-newsletter",
       "disabled": true,
@@ -1841,6 +1925,7 @@
     "section_tab_collections_3Wba3i",
     "section_text_t8VNGC",
     "1798304155970c642d",
+    "section_accordions_REgKhd",
     "section_newsletter_hkXFaR"
   ]
 }
