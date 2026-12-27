@@ -519,7 +519,7 @@
         "box_color": "#000000",
         "button_text": "",
         "button_link": "",
-        "button_color": "btn--black",
+        "button_color": "btn--white",
         "button_style": "btn--solid",
         "button_size": "btn--small",
         "enable_slider_mobile": false,
