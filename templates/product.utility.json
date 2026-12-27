@@ -1771,6 +1771,109 @@
         "padding_bottom": 20
       }
     },
+    "section_accordions_cH9thA": {
+      "type": "section-accordions",
+      "blocks": {
+        "text_AWGaR4": {
+          "type": "text",
+          "settings": {
+            "title": "Do I need a cover?",
+            "text": "<p>No. The Utility Bed is designed to be used with or without a cover. However, if your dog is particularly tough on their bed, we recommend adding a compatible Eco-Tough™ cover for an extra layer of protection.</p>"
+          }
+        },
+        "text_pQrdY3": {
+          "type": "text",
+          "settings": {
+            "title": "Is the Utility Bed chew-proof?",
+            "text": "<p>No. No dog bed is truly chew-proof. While the Utility Bed is engineered for durability and everyday use, we recommend adding an Eco-Tough™ cover for an extra layer of protection if your dog is particularly tough on their bed.</p>"
+          }
+        },
+        "text_bG4Jeg": {
+          "type": "text",
+          "settings": {
+            "title": "How do I clean it?",
+            "text": "<p>Simply wipe it down with a damp cloth or rinse it off and allow it to air dry. The 100% waterproof mattress keeps moisture from reaching the orthopedic foam.</p>"
+          }
+        },
+        "text_LxFakY": {
+          "type": "text",
+          "settings": {
+            "title": "Can I upgrade my Utility Bed later?",
+            "text": "<p>Absolutely. Compatible sizes can be upgraded to a Signature Bed anytime by adding covers, comfort layers, pillows and bolsters.</p>"
+          }
+        },
+        "text_dC8aVz": {
+          "type": "text",
+          "settings": {
+            "title": "Can I use it outdoors?",
+            "text": "<p>Yes. The Utility Bed is ideal for indoor and outdoor use. We recommend storing it indoors when not in use to minimize prolonged exposure to the elements.</p>"
+          }
+        },
+        "text_8JBAkC": {
+          "type": "text",
+          "settings": {
+            "title": "Is it comfortable without a cover?",
+            "text": "<p>Yes. Our orthopedic foam delivers the ideal balance of cushioning and support, even without additional comfort layers.</p>"
+          }
+        },
+        "text_mn6F3E": {
+          "type": "text",
+          "settings": {
+            "title": "Is an orthopedic bed only good for older dogs?",
+            "text": "<p>No, an orthopedic bed is suitable for dogs of all ages. For larger breeds and those predisposed to hip or joint concerns in their later years, offering comprehensive support from a young age can aid in preventing or postponing the onset of such issues.</p>"
+          }
+        },
+        "text_9WeMFw": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "What does \"BETTER THAN BALLISTIC™\" mean?",
+            "text": "<p>Other companies use materials labeled \"ballistic\" or \"rip-stop,\" which are often deemed proprietary. However, these materials tend to fall short on their claims. Oftentimes, these fabrics are non-recyclable, non-eco-friendly, and have been shown to degrade after the first wash.</p><p>Our fabrics are Better than Ballistic™ because:</p><ul><li>Made from Tougher than Nails Recycled Repreve™ Fabric</li><li>Eliminates odors</li><li>Eliminates 99.9% of bacteria</li><li>Triple layered for waterproof durability</li><li>Eco-friendly manufacturing process</li><li>Wash Less, saves money & time</li><li>Comfort, Style and sustainability for your pup</li></ul>"
+          }
+        },
+        "text_HF94G4": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "Are Anti-Bacterial & Anti-Odor treatments safe?",
+            "text": "<p>Absolutely. The treatments we use are Bluesign® approved, meeting rigorous independent environmental and product life cycle standards. Polygiene®, a silver salt used for centuries to combat bacteria and odor, is applied in the final stages of production. Polygiene® is only active on the textile itself and does not interfere with your natural skin flora.</p>"
+          }
+        },
+        "text_UgihVk": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "title": "What does Eco-Clean mean?",
+            "text": "<p>Eco-Clean embodies our brand's unwavering commitment to cleanliness, hygiene, and environmental responsibility. We are committed to using highly effective hygienic, antibacterial, and eco-conscious materials and technologies that maintain the cleanliness and freshness of our products between washes.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_AWGaR4",
+        "text_pQrdY3",
+        "text_bG4Jeg",
+        "text_LxFakY",
+        "text_dC8aVz",
+        "text_8JBAkC",
+        "text_mn6F3E",
+        "text_9WeMFw",
+        "text_HF94G4",
+        "text_UgihVk"
+      ],
+      "settings": {
+        "layout": "two-columns",
+        "show_accordion_divider": false,
+        "title": "GOOD TO KNOW.",
+        "subheading": "",
+        "text": "",
+        "tabs_bg_color": "#fafafa",
+        "bg_color_secondary": false,
+        "text_color": "text-dark",
+        "width": "wrapper",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
     "section_newsletter_hkXFaR": {
       "type": "section-newsletter",
       "disabled": true,
@@ -1815,6 +1918,7 @@
     "section_tab_collections_3Wba3i",
     "section_text_t8VNGC",
     "1798304155970c642d",
+    "section_accordions_cH9thA",
     "section_newsletter_hkXFaR"
   ]
 }
