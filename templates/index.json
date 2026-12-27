@@ -1701,7 +1701,7 @@
         "subheading": "",
         "text": "",
         "tabs_bg_color": "#fafafa",
-        "bg_color_secondary": false,
+        "bg_color_secondary": true,
         "text_color": "text-dark",
         "width": "wrapper",
         "padding_top": 30,
