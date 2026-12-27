@@ -356,7 +356,7 @@
         "text_mEfJYj": {
           "type": "text",
           "settings": {
-            "text": "<h4>Lasting orthopedic comfort.&nbsp;</h4><h4>100% waterproof at the core.&nbsp;</h4><h4>Designed to adapt as life changes.</h4>",
+            "text": "<h4>Better comfort.&nbsp;</h4><h4>Better waterproof protection.</h4><h4>A better way to keep the bed they love.</h4>",
             "size": 275
           }
         },
@@ -617,7 +617,7 @@
         "heading_dGQmTy": {
           "type": "heading",
           "settings": {
-            "text": "<p><strong>Find Their Perfect Bed.</strong></p>",
+            "text": "<p><strong>Better by Design.</strong></p>",
             "size": 130,
             "heading_highlight_type": "italics",
             "highlight_color": "#d43747",
@@ -627,7 +627,7 @@
         "subheading_byEDNV": {
           "type": "subheading",
           "settings": {
-            "text": "<p>Different ways to rest. The same uncompromising foundation.</p>",
+            "text": "<p>Because every dog rests differently.</p>",
             "size": 170,
             "margin_bottom": 16
           }
@@ -664,7 +664,7 @@
       ],
       "name": "Text",
       "settings": {
-        "show_spacer_lines": false,
+        "show_spacer_lines": true,
         "text_position": "center",
         "bg_color_secondary": false,
         "text_color": "text-dark",
@@ -787,14 +787,14 @@
             "text": "<p><strong>BETTER REST. CLEANER LIVING.</strong></p>",
             "size": 100,
             "heading_highlight_type": "italics",
-            "highlight_color": "#D43747",
+            "highlight_color": "#d43747",
             "highlight_text_color": "#000"
           }
         },
         "text_Yzbnhi": {
           "type": "text",
           "settings": {
-            "text": "<p>Exceptional comfort. Uncompromising protection. The freedom to adapt.&nbsp;</p>",
+            "text": "<p><strong>Better for your dog. Better for your home. Better for the you.</strong></p>",
             "size": 100
           }
         },
@@ -822,7 +822,7 @@
         "text_position": "left",
         "bg_color_secondary": true,
         "text_color": "text-dark",
-        "width": "wrapper--full-padded",
+        "width": "wrapper",
         "padding_top": 32,
         "padding_bottom": 0
       }
@@ -830,6 +830,21 @@
     "section_columns_R7G9bG": {
       "type": "section-columns",
       "blocks": {
+        "text_block_j4wrB6": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/darkcamoliving.png",
+            "title": "Comfort That Lasts.",
+            "text": "<p>Premium orthopedic foam delivers the ideal balance of cushioning and lasting support.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
         "text_block_ACeidi": {
           "type": "text_block",
           "settings": {
@@ -845,12 +860,27 @@
             "video_link_color": "text-dark"
           }
         },
-        "text_block_j4wrB6": {
+        "text_block_tNYqVr": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/darkcamoliving.png",
-            "title": "Comfort That Lasts.",
-            "text": "<p>Premium orthopedic foam delivers the ideal balance of cushioning and lasting support.</p>",
+            "image": "shopify://shop_images/swap_covers.png",
+            "title": "Renew it for Life™",
+            "text": "<p>BLACK LIST members save 15% on eligible replacement components. More years of comfort. Less waste.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_nKmG6L": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/Unzipped_Gray_Dog_Bed_With_Pillow.png",
+            "title": "Designed to Adapt.",
+            "text": "<p>Change the look, upgrade the comfort or replace individual components. Keep the bed they love.</p>",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -904,46 +934,16 @@
             "video_link_popup": "",
             "video_link_color": "text-dark"
           }
-        },
-        "text_block_nKmG6L": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/Unzipped_Gray_Dog_Bed_With_Pillow.png",
-            "title": "Designed to Adapt.",
-            "text": "<p>Change the look, upgrade the comfort or replace individual components. Keep the bed they love.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
-        },
-        "text_block_tNYqVr": {
-          "type": "text_block",
-          "settings": {
-            "image": "shopify://shop_images/swap_covers.png",
-            "title": "Renew it for Life™",
-            "text": "<p>BLACK LIST members save 15% on eligible replacement components. More years of comfort. Less waste.</p>",
-            "button_text": "",
-            "button_link": "",
-            "button_color": "btn--black",
-            "button_style": "btn--text",
-            "button_size": "btn--small",
-            "video_link_popup": "",
-            "video_link_color": "text-dark"
-          }
         }
       },
       "block_order": [
-        "text_block_ACeidi",
         "text_block_j4wrB6",
+        "text_block_ACeidi",
+        "text_block_tNYqVr",
+        "text_block_nKmG6L",
         "text_block_Wb6tKG",
         "text_block_HTYfH4",
-        "text_block_M6qN9d",
-        "text_block_nKmG6L",
-        "text_block_tNYqVr"
+        "text_block_M6qN9d"
       ],
       "name": "Text columns with images",
       "settings": {
@@ -980,7 +980,7 @@
         "highlight_color": "#d43747",
         "highlight_text_color": "#000",
         "heading_size": 130,
-        "content": "<p>Every layer has a purpose. Together, they deliver lasting comfort, easier cleaning, and unsurpassed waterproof protection.</p>",
+        "content": "<p>Every layer has a purpose. Together, they deliver lasting comfort,&nbsp;</p><p>easier cleaning, and unsurpassed waterproof protection.</p><h4></h4>",
         "text_alignment": "left",
         "button_text": "Shop Signature Beds",
         "button_link": "shopify://collections/core-dog-beds",
@@ -1043,10 +1043,10 @@
         "highlight_color": "#caa876",
         "highlight_text_color": "#caa876",
         "heading_size": 130,
-        "content": "<p>A 100% waterproof, heat-welded shell protects our premium orthopedic foam from moisture, accidents and everyday messes.</p><h4><br/><strong>Protect the part that matters most.</strong></h4>",
+        "content": "<p>Protect the part that matters most.<strong> </strong>A 100% waterproof, heat-welded cover protects our premium orthopedic foam from moisture, accidents and everyday messes.</p><h4></h4><h4><strong>No sewn seams.&nbsp;</strong></h4><h4><strong>No soaked foam.&nbsp;</strong></h4><h4><strong>Just cleaner, longer-lasting comfort.</strong></h4>",
         "text_alignment": "left",
         "button_text": "Explore Fused Core™",
-        "button_link": "shopify://products/orthopedic-mattress",
+        "button_link": "shopify://collections/core-dog-beds",
         "button_color": "btn--white",
         "button_style": "btn--outline",
         "button_size": "btn--small",
@@ -1071,10 +1071,10 @@
         "subheading": "RENEW IT FOR LIFE™",
         "title": "<p><strong>Keep the Bed. Change What You Want.</strong></p>",
         "heading_highlight_type": "circle",
-        "highlight_color": "#D43747",
+        "highlight_color": "#d43747",
         "highlight_text_color": "#000",
         "heading_size": 130,
-        "content": "<p>Refresh the look. Upgrade the comfort. Replace only what you need.</p><h4></h4><h4><strong>BLACK LIST members save 15% on eligible replacement components. For life.</strong></h4>",
+        "content": "<p>Refresh the look. Upgrade the comfort. Replace only what you need.</p><h4></h4><h4><strong>BLACK LIST members save 15%&nbsp;on&nbsp;</strong></h4><h4><strong>eligible replacement components&nbsp;for life.</strong></h4>",
         "text_alignment": "left",
         "button_text": "Discover Renew it for Life™",
         "button_link": "shopify://pages/renew-it-for-life",
@@ -1087,7 +1087,7 @@
         "gradient": "",
         "section_width": "wrapper",
         "padding_top": 0,
-        "padding_bottom": 0
+        "padding_bottom": 20
       }
     },
     "section_text_LXQFR8": {
@@ -1169,7 +1169,7 @@
         "text_color": "text-light",
         "title": "",
         "heading_highlight_type": "italics",
-        "highlight_color": "#D43747",
+        "highlight_color": "#d43747",
         "highlight_text_color": "#000",
         "text": "",
         "heading_size": 100,
@@ -1476,7 +1476,7 @@
         "section_text": "",
         "text_size": 100,
         "text_alignment": "text-left",
-        "bg_color": "#F4F4F4",
+        "bg_color": "#f4f4f4",
         "testimonial_block_color": "",
         "testimonial_text_color": "text-dark",
         "width": "wrapper--full-padded",
@@ -1696,7 +1696,7 @@
       ],
       "settings": {
         "layout": "two-columns",
-        "show_accordion_divider": false,
+        "show_accordion_divider": true,
         "title": "GOOD TO KNOW.",
         "subheading": "",
         "text": "",
