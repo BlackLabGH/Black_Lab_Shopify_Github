@@ -356,7 +356,7 @@
         "text_mEfJYj": {
           "type": "text",
           "settings": {
-            "text": "<h4>Lasting orthopedic comfort.&nbsp;</h4><h4>100% waterproof at the core.&nbsp;</h4><h4>Designed to adapt as life changes.</h4>",
+            "text": "<h4>Better comfort.&nbsp;</h4><h4>Unsurpassed waterproof protection.&nbsp;</h4><h4>A better way to own a dog bed.</h4>",
             "size": 275
           }
         },
@@ -787,7 +787,7 @@
             "text": "<p><strong>BETTER REST. CLEANER LIVING.</strong></p>",
             "size": 100,
             "heading_highlight_type": "italics",
-            "highlight_color": "#D43747",
+            "highlight_color": "#d43747",
             "highlight_text_color": "#000"
           }
         },
@@ -1071,7 +1071,7 @@
         "subheading": "RENEW IT FOR LIFE™",
         "title": "<p><strong>Keep the Bed. Change What You Want.</strong></p>",
         "heading_highlight_type": "circle",
-        "highlight_color": "#D43747",
+        "highlight_color": "#d43747",
         "highlight_text_color": "#000",
         "heading_size": 130,
         "content": "<p>Refresh the look. Upgrade the comfort. Replace only what you need.</p><h4></h4><h4><strong>BLACK LIST members save 15% on eligible replacement components. For life.</strong></h4>",
@@ -1169,7 +1169,7 @@
         "text_color": "text-light",
         "title": "",
         "heading_highlight_type": "italics",
-        "highlight_color": "#D43747",
+        "highlight_color": "#d43747",
         "highlight_text_color": "#000",
         "text": "",
         "heading_size": 100,
@@ -1476,7 +1476,7 @@
         "section_text": "",
         "text_size": 100,
         "text_alignment": "text-left",
-        "bg_color": "#F4F4F4",
+        "bg_color": "#f4f4f4",
         "testimonial_block_color": "",
         "testimonial_text_color": "text-dark",
         "width": "wrapper--full-padded",
