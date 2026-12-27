@@ -1534,9 +1534,9 @@
         "text_block_jPDD93": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/swap_covers.png",
+            "image": "shopify://shop_images/dog_beds_home_1.png",
             "title": "Home",
-            "text": "<p>BLACK LIST members save 15% on eligible replacement components. More years of comfort. Less waste.</p>",
+            "text": "",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -1549,9 +1549,9 @@
         "text_block_KPDw93": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/download.gif",
+            "image": "shopify://shop_images/oliveversa.png",
             "title": "Crate & Kennel",
-            "text": "<p>Change the look, upgrade the comfort or replace individual components. Keep the bed they love.</p>",
+            "text": "",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -1566,7 +1566,7 @@
           "settings": {
             "image": "shopify://shop_images/Outdoor_Fused_Core_Utility_Waterproof_Dog_Bed_w_Boxer.png",
             "title": "Travel",
-            "text": "<p>Multi-layer Eco-Tough™ fabric engineered to withstand the demands of everyday life.</p>",
+            "text": "",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
@@ -1581,7 +1581,7 @@
           "settings": {
             "image": "shopify://shop_images/moisture_protection.png",
             "title": "Outdoors",
-            "text": "<p>Our 100% waterproof Fused Core™ mattress protects the orthopedic foam from spills, accidents and moisture.</p>",
+            "text": "",
             "button_text": "",
             "button_link": "",
             "button_color": "btn--black",
