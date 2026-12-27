@@ -596,6 +596,7 @@
       "blocks": {
         "subheading_ihN9Mf": {
           "type": "subheading",
+          "disabled": true,
           "settings": {
             "text": "<p>Keep the bed. Change what you want.</p>",
             "size": 125,
@@ -749,12 +750,208 @@
         "button_2_color": "btn--black",
         "button_2_style": "btn--text",
         "button_2_size": "btn--small",
-        "bg_color_secondary": true,
+        "bg_color_secondary": false,
         "enable_slider_mobile": true,
         "width": "wrapper",
         "add_gutter": true,
         "padding_top": 10,
         "padding_bottom": 10
+      }
+    },
+    "section_text_EaP6Mf": {
+      "type": "section-text",
+      "blocks": {
+        "subheading_8REft8": {
+          "type": "subheading",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Subheading</p>",
+            "size": 100,
+            "margin_bottom": 16
+          }
+        },
+        "heading_mQGaB6": {
+          "type": "heading",
+          "settings": {
+            "text": "<p><strong>BETTER REST. CLEANER LIVING.</strong></p>",
+            "size": 100,
+            "heading_highlight_type": "italics",
+            "highlight_color": "#D43747",
+            "highlight_text_color": "#000"
+          }
+        },
+        "text_Yzbnhi": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Exceptional comfort. Uncompromising protection. The freedom to adapt. Our Signature beds are designed around life with dogs.</p><p><strong>Better by design. Better for life.</strong></p>",
+            "size": 100
+          }
+        },
+        "button_Da4z4U": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_text": "Read More",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--solid",
+            "button_size": "btn--small"
+          }
+        }
+      },
+      "block_order": [
+        "subheading_8REft8",
+        "heading_mQGaB6",
+        "text_Yzbnhi",
+        "button_Da4z4U"
+      ],
+      "name": "Text",
+      "settings": {
+        "show_spacer_lines": true,
+        "text_position": "left",
+        "bg_color_secondary": true,
+        "text_color": "text-dark",
+        "width": "wrapper--full-padded",
+        "padding_top": 32,
+        "padding_bottom": 0
+      }
+    },
+    "section_columns_R7G9bG": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_nKmG6L": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/download.gif",
+            "title": "Designed to Adapt.",
+            "text": "<p>Change the look, upgrade the comfort or replace individual components. Keep the bed they love.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_tNYqVr": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/swap_covers.png",
+            "title": "Renew it for Life™",
+            "text": "<p>BLACK LIST members save 15% on eligible replacement components. More years of comfort. Less waste.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_ACeidi": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/Waterproof_orthopedic_dog_bed_being_rinsed_clean.png",
+            "title": "Waterproof at the Core.",
+            "text": "<p>Our 100% waterproof Fused Core™ mattress protects the orthopedic foam from spills, accidents and moisture.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_Wb6tKG": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/GS_lifestyle.png",
+            "title": "Made to Be Used.",
+            "text": "<p>Multi-layer Eco-Tough™ fabric engineered to withstand the demands of everyday life.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_j4wrB6": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/darkcamoliving.png",
+            "title": "Comfort That Lasts.",
+            "text": "<p>Premium orthopedic foam delivers the ideal balance of cushioning and lasting support.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_M6qN9d": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/beast_at_home.png",
+            "title": "Fresher for Longer.",
+            "text": "<p>StayFresh™ odor-control technology helps keep their favorite spot fresher between washes.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_HTYfH4": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/washing_machine.png",
+            "title": "Made to Be Washed.",
+            "text": "<p>Removable covers engineered to withstand repeated machine washing.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_nKmG6L",
+        "text_block_tNYqVr",
+        "text_block_ACeidi",
+        "text_block_Wb6tKG",
+        "text_block_j4wrB6",
+        "text_block_M6qN9d",
+        "text_block_HTYfH4"
+      ],
+      "name": "Text columns with images",
+      "settings": {
+        "title": "",
+        "align_text": "text-left",
+        "columns": 3,
+        "show_images": true,
+        "show_borders": false,
+        "equalize_height": true,
+        "desktop_aspect_ratio": 0.8,
+        "mobile_aspect_ratio": 0.8,
+        "heading_size": 120,
+        "text_size": 100,
+        "bg_color_secondary": true,
+        "color_borders": "#000",
+        "layout_mobile": "carousel",
+        "width": "wrapper",
+        "padding_top": 28,
+        "padding_bottom": 60
       }
     },
     "section_image_with_text_dTkAeH": {
@@ -790,6 +987,7 @@
     },
     "section_image_with_text_UbYzef": {
       "type": "section-image-with-text",
+      "disabled": true,
       "name": "Image with text",
       "settings": {
         "section_height": "three-fifty-height",
@@ -855,17 +1053,16 @@
       "blocks": {
         "subheading_UXfnxy": {
           "type": "subheading",
-          "disabled": true,
           "settings": {
-            "text": "<p><strong>FIND YOUR PERFECT SETUP</strong></p>",
-            "size": 100,
+            "text": "<p><strong>RENEW IT FOR LIFE</strong>™</p>",
+            "size": 145,
             "margin_bottom": 16
           }
         },
         "heading_Y6ihUF": {
           "type": "heading",
           "settings": {
-            "text": "<p>Colors Are Here!</p>",
+            "text": "<p><strong>Keep the Bed. Change What You Want.</strong></p>",
             "size": 130,
             "heading_highlight_type": "italics",
             "highlight_color": "#d43747",
@@ -875,7 +1072,7 @@
         "subheading_qDQQUf": {
           "type": "subheading",
           "settings": {
-            "text": "<p>Signature bed covers...now available in limited run colors and fabrics.</p>",
+            "text": "<p>Refresh the look. Upgrade the comfort. Replace only what you need. Our Signature beds are designed to adapt to your dog and your life.</p>",
             "size": 170,
             "margin_bottom": 16
           }
@@ -883,8 +1080,8 @@
         "button_68tYi4": {
           "type": "button",
           "settings": {
-            "button_text": "Shop All Colors",
-            "button_link": "shopify://products/the-beast-ultratough-orthopedic-dog-bed",
+            "button_text": "Discover Renew it for Life™",
+            "button_link": "https://blacklabbrands.com/pages/renew-it-for-life",
             "button_color": "btn--black",
             "button_style": "btn--outline",
             "button_size": "btn--small"
@@ -1304,6 +1501,7 @@
     },
     "section_collection_U4HQDb": {
       "type": "section-collection",
+      "disabled": true,
       "name": "Featured collection",
       "settings": {
         "collection": "core-dog-beds",
@@ -1328,6 +1526,96 @@
         "width": "wrapper--full-padded",
         "padding_top": 30,
         "padding_bottom": 30
+      }
+    },
+    "section_columns_nVKrh9": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_jPDD93": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/swap_covers.png",
+            "title": "Home",
+            "text": "<p>BLACK LIST members save 15% on eligible replacement components. More years of comfort. Less waste.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_KPDw93": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/download.gif",
+            "title": "Crate & Kennel",
+            "text": "<p>Change the look, upgrade the comfort or replace individual components. Keep the bed they love.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_EGNpmj": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/Outdoor_Fused_Core_Utility_Waterproof_Dog_Bed_w_Boxer.png",
+            "title": "Travel",
+            "text": "<p>Multi-layer Eco-Tough™ fabric engineered to withstand the demands of everyday life.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
+        "text_block_hH8AK6": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/moisture_protection.png",
+            "title": "Outdoors",
+            "text": "<p>Our 100% waterproof Fused Core™ mattress protects the orthopedic foam from spills, accidents and moisture.</p>",
+            "button_text": "",
+            "button_link": "",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_jPDD93",
+        "text_block_KPDw93",
+        "text_block_EGNpmj",
+        "text_block_hH8AK6"
+      ],
+      "name": "Text columns with images",
+      "settings": {
+        "title": "Wherever Life Takes Them.",
+        "align_text": "text-left",
+        "columns": 3,
+        "show_images": true,
+        "show_borders": false,
+        "equalize_height": true,
+        "desktop_aspect_ratio": 0.8,
+        "mobile_aspect_ratio": 0.8,
+        "heading_size": 120,
+        "text_size": 100,
+        "bg_color_secondary": true,
+        "color_borders": "#000",
+        "layout_mobile": "carousel",
+        "width": "wrapper",
+        "padding_top": 28,
+        "padding_bottom": 60
       }
     },
     "438134f4-207c-4040-aeee-388c681ebe81": {
@@ -1519,6 +1807,8 @@
     "blocks_QWC43m",
     "section_text_APa7Ma",
     "section_grid_8xAd6m",
+    "section_text_EaP6Mf",
+    "section_columns_R7G9bG",
     "section_image_with_text_dTkAeH",
     "section_image_with_text_UbYzef",
     "section_image_with_text_9bNRE4",
@@ -1528,6 +1818,7 @@
     "section_grid_D36TtF",
     "section_testimonials_NrzmqW",
     "section_collection_U4HQDb",
+    "section_columns_nVKrh9",
     "438134f4-207c-4040-aeee-388c681ebe81",
     "907ac558-c8aa-4fa4-b971-dbce2de8219b"
   ]
