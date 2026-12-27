@@ -1578,7 +1578,7 @@
             "title": "",
             "text": "",
             "button_text": "Crate & Kennel",
-            "button_link": "shopify://collections/waterproof-fused-core-beds",
+            "button_link": "shopify://collections/crate-friendly-dog-beds",
             "button_color": "btn--black",
             "button_style": "btn--text",
             "button_size": "btn--small",
@@ -1589,11 +1589,11 @@
         "text_block_EGNpmj": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/Outdoor_Fused_Core_Utility_Waterproof_Dog_Bed_w_Boxer.png",
+            "image": "shopify://shop_images/travel_hero_mobile.png",
             "title": "",
             "text": "",
             "button_text": "Travel",
-            "button_link": "shopify://collections/waterproof-fused-core-beds",
+            "button_link": "shopify://collections/travel",
             "button_color": "btn--black",
             "button_style": "btn--text",
             "button_size": "btn--small",
@@ -1604,11 +1604,11 @@
         "text_block_hH8AK6": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/moisture_protection.png",
+            "image": "shopify://shop_images/Yellow_Lab_Round_Den_Dog_Bed.png",
             "title": "",
             "text": "",
-            "button_text": "Outdoors",
-            "button_link": "shopify://collections/waterproof-fused-core-beds",
+            "button_text": "Den",
+            "button_link": "shopify://products/quilted-den-bed",
             "button_color": "btn--black",
             "button_style": "btn--text",
             "button_size": "btn--small",
@@ -1650,42 +1650,42 @@
           "type": "text",
           "settings": {
             "title": "What makes Black Lab beds different?",
-            "text": "<p>Every Black Lab bed is built around our proprietary Fused Core™ waterproof mattress. Unlike traditional dog beds that allow moisture to reach the foam, Fused Core™ helps protect the support layer at the heart of the bed.</p>"
+            "text": "<p>Our beds are thoughtfully engineered for comfort, cleanliness and durability. Our Signature line combines premium orthopedic support, a 100% waterproof Fused Core™ mattress and interchangeable components.</p>"
           }
         },
         "a0caa884-78b9-4c93-8dd0-bd128fdd0b5a": {
           "type": "text",
           "settings": {
-            "title": "What is Fused Core™?",
-            "text": "<p>Fused Core™ is our fully sealed waterproof orthopedic mattress. Heat-welded seams help keep moisture out while solid orthopedic foam provides lasting support. It's the foundation inside every Black Lab bed.</p>"
+            "title": "Are your dog beds waterproof?",
+            "text": "<p>Our Signature and Utility beds feature a 100% waterproof Fused Core™ mattress that protects the orthopedic foam from moisture. Waterproof protection varies across our other products.</p>"
           }
         },
         "d0119444-627f-4d85-9111-cd7d76003876": {
           "type": "text",
           "settings": {
-            "title": "Are Black Lab beds waterproof?",
-            "text": "<p>Yes. Every bed built around our Fused Core™ mattress is waterproof at its core. The removable outer covers are water-resistant and designed for everyday life, while the mattress itself helps protect against accidents, spills, and wet dogs.</p>"
+            "title": "How do I clean my dog bed?",
+            "text": "<p>Signature beds feature removable, machine-washable outer covers and a waterproof mattress that wipes clean. Follow the product-specific care instructions.</p>"
           }
         },
         "ae1938a7-621f-4a2e-b911-8e3594f633be": {
           "type": "text",
           "settings": {
-            "title": "How do I clean my bed?",
-            "text": "<p>The removable outer covers can be machine washed. The Fused Core™ mattress can be wiped clean, hosed off, or sanitized as needed.</p>"
+            "title": "Can I upgrade my bed later?",
+            "text": "<p>Yes. Compatible Signature and Utility beds can be refreshed or upgraded with covers, comfort layers, pillows and bolsters.</p>"
           }
         },
         "e764f4dd-2796-45cf-8754-e858b36833fb": {
           "type": "text",
           "settings": {
-            "title": "What is StayFresh™?",
-            "text": "<p>StayFresh™ is our odor-fighting technology built into the outer covers. It helps combat odor-causing bacteria and continues working wash after wash.</p>"
+            "title": "What is Renew it for Life™?",
+            "text": "<p>BLACK LIST members receive 15% off eligible replacement components, subject to program terms.</p>"
           }
         },
         "75851bb3-b3b7-4711-827d-3cffc85147b4": {
           "type": "text",
           "settings": {
-            "title": "Will the bed help with odors?",
-            "text": "<p>A cleaner cover and a protected mattress work together to help reduce the buildup of odors over time. Because moisture stays out of the mattress, odors have fewer places to hide.</p>"
+            "title": "What warranties do you offer?",
+            "text": "<p>We stand behind our products with product-specific warranties. Visit our warranty page for coverage details.</p>"
           }
         },
         "16364919-7349-4ec5-898c-cac0d9f3d303": {
@@ -1705,12 +1705,13 @@
         "text_kUPK4G": {
           "type": "text",
           "settings": {
-            "title": "Are the covers removable?",
-            "text": "<p>Yes. Signature, Signature Pillow, and Signature Bolster beds feature removable covers designed for easy cleaning.</p>"
+            "title": "What is your return policy?",
+            "text": "<p>We offer 30-day returns on eligible purchases, subject to our return policy.</p>"
           }
         },
         "text_8pdigq": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "title": "How long should a Black Lab bed last?",
             "text": "<p>Black Lab beds are designed for years of daily use. By protecting the foam from moisture and contamination, Fused Core™ helps preserve the part of the bed that matters most.</p>"
@@ -1725,6 +1726,7 @@
         },
         "text_tterUr": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "title": "What if my dog is hard on beds?",
             "text": "<p>Black Lab beds are designed for durability and everyday life. While no fabric bed is indestructible, our materials and construction are chosen to withstand years of use by active dogs and repeated washing.</p>"
