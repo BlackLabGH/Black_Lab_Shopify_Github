@@ -1605,6 +1605,21 @@
             "video_link_color": "text-dark"
           }
         },
+        "text_block_DDMpTn": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/moisture_protection.png",
+            "title": "",
+            "text": "",
+            "button_text": "Outdoors",
+            "button_link": "shopify://products/orthopedic-mattress",
+            "button_color": "btn--black",
+            "button_style": "btn--text",
+            "button_size": "btn--small",
+            "video_link_popup": "",
+            "video_link_color": "text-dark"
+          }
+        },
         "text_block_hH8AK6": {
           "type": "text_block",
           "settings": {
@@ -1625,6 +1640,7 @@
         "text_block_jPDD93",
         "text_block_KPDw93",
         "text_block_EGNpmj",
+        "text_block_DDMpTn",
         "text_block_hH8AK6"
       ],
       "name": "Text columns with images",
