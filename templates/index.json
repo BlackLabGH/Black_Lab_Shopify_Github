@@ -664,7 +664,7 @@
       ],
       "name": "Text",
       "settings": {
-        "show_spacer_lines": false,
+        "show_spacer_lines": true,
         "text_position": "center",
         "bg_color_secondary": false,
         "text_color": "text-dark",
@@ -1043,7 +1043,7 @@
         "highlight_color": "#caa876",
         "highlight_text_color": "#caa876",
         "heading_size": 130,
-        "content": "<p>A 100% waterproof, heat-welded shell protects our premium orthopedic foam from moisture, accidents and everyday messes.</p><h4><br/><strong>Protect the part that matters most.</strong></h4>",
+        "content": "<p>A 100% waterproof, heat-welded cover protects our premium orthopedic foam from moisture, accidents and everyday messes.</p><h4><br/><strong>Protect the part that matters most.</strong></h4>",
         "text_alignment": "left",
         "button_text": "Explore Fused Core™",
         "button_link": "shopify://collections/core-dog-beds",
@@ -1087,7 +1087,7 @@
         "gradient": "",
         "section_width": "wrapper",
         "padding_top": 0,
-        "padding_bottom": 0
+        "padding_bottom": 20
       }
     },
     "section_text_LXQFR8": {
@@ -1696,7 +1696,7 @@
       ],
       "settings": {
         "layout": "two-columns",
-        "show_accordion_divider": false,
+        "show_accordion_divider": true,
         "title": "GOOD TO KNOW.",
         "subheading": "",
         "text": "",
