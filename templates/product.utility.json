@@ -939,12 +939,11 @@
     },
     "section_video_yRhnd6": {
       "type": "section-video",
-      "disabled": true,
       "name": "Video",
       "settings": {
         "video_height": "four-fifty-height",
         "text_position": "middle-center",
-        "video_link_bg": "https://cdn.shopify.com/videos/c/o/v/e572ab8c7b784e15a22849d25fd2ac0b.mov",
+        "video_link_bg": "https://cdn.shopify.com/videos/c/o/v/1184f6d54d1545689c27c0c2c4976f80.mp4",
         "video_link": "",
         "overlay_opacity": 10,
         "text_color": "text-light",
