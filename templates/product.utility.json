@@ -939,6 +939,54 @@
     },
     "section_video_yRhnd6": {
       "type": "section-video",
+      "disabled": true,
+      "name": "Video",
+      "settings": {
+        "video_height": "four-fifty-height",
+        "text_position": "middle-center",
+        "video_link_bg": "https://cdn.shopify.com/videos/c/o/v/e572ab8c7b784e15a22849d25fd2ac0b.mov",
+        "video_link": "",
+        "overlay_opacity": 10,
+        "text_color": "text-light",
+        "title": "",
+        "heading_highlight_type": "italics",
+        "highlight_color": "#d43747",
+        "highlight_text_color": "#000",
+        "text": "",
+        "heading_size": 100,
+        "button_text": "",
+        "button_link": "",
+        "button_color": "btn--white",
+        "button_style": "btn--solid-border",
+        "button_size": "btn--small"
+      }
+    },
+    "section_video_zry8GW": {
+      "type": "section-video",
+      "name": "Video",
+      "settings": {
+        "video_height": "four-fifty-height",
+        "text_position": "middle-center",
+        "video_link_bg": "https://cdn.shopify.com/videos/c/o/v/27987671c5d44be787a27dca87cf9fce.mp4",
+        "video_link": "",
+        "overlay_opacity": 10,
+        "text_color": "text-light",
+        "title": "",
+        "heading_highlight_type": "italics",
+        "highlight_color": "#d43747",
+        "highlight_text_color": "#000",
+        "text": "",
+        "heading_size": 100,
+        "button_text": "",
+        "button_link": "",
+        "button_color": "btn--white",
+        "button_style": "btn--solid-border",
+        "button_size": "btn--small"
+      }
+    },
+    "section_video_ByVnrP": {
+      "type": "section-video",
+      "disabled": true,
       "name": "Video",
       "settings": {
         "video_height": "four-fifty-height",
@@ -1207,53 +1255,6 @@
         "padding_bottom": 16
       }
     },
-    "section_text_kh3m6K": {
-      "type": "section-text",
-      "blocks": {
-        "heading_A7DiEc": {
-          "type": "heading",
-          "settings": {
-            "text": "<p>PIONEERING INNOVATION</p>",
-            "size": 75,
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#000000"
-          }
-        },
-        "subheading_Cbczpy": {
-          "type": "subheading",
-          "settings": {
-            "text": "<p>CREATED WITHOUT COMPROMISE </p>",
-            "size": 100,
-            "margin_bottom": 16
-          }
-        }
-      },
-      "block_order": [
-        "heading_A7DiEc",
-        "subheading_Cbczpy"
-      ],
-      "disabled": true,
-      "settings": {
-        "show_spacer_lines": true,
-        "text_position": "center",
-        "bg_color_secondary": false,
-        "text_color": "text-dark",
-        "width": "wrapper--narrow",
-        "padding_top": 10,
-        "padding_bottom": 10
-      }
-    },
-    "1683228471332ba1cf": {
-      "type": "apps",
-      "disabled": true,
-      "settings": {
-        "bg_color": "",
-        "width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
     "related": {
       "type": "related-products",
       "disabled": true,
@@ -1262,37 +1263,6 @@
         "product_recommendations_heading": "You May Also Like",
         "bg_color": "",
         "width": "wrapper",
-        "padding_top": 60,
-        "padding_bottom": 60
-      }
-    },
-    "section_image_with_text_yqJKiA": {
-      "type": "section-image-with-text",
-      "disabled": true,
-      "settings": {
-        "section_height": "six-fifty-height",
-        "layout": "inline",
-        "image_location": "right",
-        "image_width": "standard",
-        "image": "shopify://shop_images/stayfresh_2.png",
-        "subheading": "",
-        "title": "<p>Stays Fresher. Guaranteed.</p>",
-        "heading_highlight_type": "circle",
-        "highlight_color": "#d43747",
-        "highlight_text_color": "#000000",
-        "heading_size": 100,
-        "content": "<p>Our all-natural StayFresh™ technology actively fights bacteria causing odors. Keeping your pups bed cleaner between washes and your home more hygienic. This bluesign® certified eco-tech is guaranteed for the life of the bed.</p>",
-        "text_alignment": "left",
-        "button_text": "",
-        "button_link": "",
-        "button_color": "btn--black",
-        "button_style": "btn--solid",
-        "button_size": "btn--small",
-        "video_link": "",
-        "text_color": "text-dark",
-        "bg_color": "",
-        "gradient": "",
-        "section_width": "wrapper",
         "padding_top": 60,
         "padding_bottom": 60
       }
@@ -1702,71 +1672,6 @@
         "padding_bottom": 20
       }
     },
-    "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1": {
-      "type": "section-banner-image",
-      "blocks": {
-        "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-0": {
-          "type": "subheading",
-          "settings": {
-            "text": "<p>Black Lab Brands</p>",
-            "size": 145
-          }
-        },
-        "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-1": {
-          "type": "heading",
-          "settings": {
-            "text": "<p>Dog. Years Ahead.™</p>",
-            "hide_spacer_lines": false,
-            "size": 135,
-            "heading_highlight_type": "italics",
-            "highlight_color": "#d43747",
-            "highlight_text_color": "#000000"
-          }
-        },
-        "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-2": {
-          "type": "text",
-          "settings": {
-            "text": "<p>We create sustainable essentials for you and your pup that are built to perform. Simple, timeless designs built around premium materials.</p><p></p><p></p>",
-            "size": 70
-          }
-        },
-        "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-3": {
-          "type": "button",
-          "disabled": true,
-          "settings": {
-            "button_1_text": "Shop All",
-            "button_1_link": "shopify://collections/all",
-            "button_1_color": "btn--white",
-            "button_1_style": "btn--solid-border",
-            "button_1_size": "btn--small",
-            "button_2_text": "",
-            "button_2_link": "",
-            "button_2_color": "btn--black",
-            "button_2_style": "btn--solid",
-            "button_2_size": "btn--small"
-          }
-        }
-      },
-      "block_order": [
-        "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-0",
-        "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-1",
-        "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-2",
-        "template--18963859636539__29c8d759-a7c3-472e-8ff4-97aa69b9f4a1-1683754066a22ffe97-3"
-      ],
-      "disabled": true,
-      "settings": {
-        "height": "four-fifty-height",
-        "enable_mobile_height": false,
-        "mobile_height": "four-fifty-height-mobile",
-        "image": "shopify://shop_images/001_5670_1.jpg",
-        "overlay_opacity": 35,
-        "enable_zoom_animation": true,
-        "text_width": "normal",
-        "text_position": "left",
-        "mobile_layout": "layout-overlay",
-        "text_color": "text-light"
-      }
-    },
     "section_tab_collections_3Wba3i": {
       "type": "section-tab-collections",
       "blocks": {
@@ -1910,21 +1815,19 @@
     "section_text_cb6k6w",
     "section_columns_fwpU7F",
     "section_video_yRhnd6",
+    "section_video_zry8GW",
+    "section_video_ByVnrP",
     "section_accordions_cH9thA",
     "section_accordions_xXbJGz",
     "section_custom_html_ewaUYq",
     "1717599109039da9b7",
     "section_custom_html_DDGbpe",
     "171346387931e300bd",
-    "section_text_kh3m6K",
-    "1683228471332ba1cf",
     "related",
-    "section_image_with_text_yqJKiA",
     "812de66c-1ea1-431c-a48a-d7b9a49247b9",
     "testimonials",
     "c0b4cec3-1b31-4f77-a6ff-8b13cd8d2bc2",
     "section_icons_row_Pw39Bb",
-    "29c8d759-a7c3-472e-8ff4-97aa69b9f4a1",
     "section_tab_collections_3Wba3i",
     "section_text_t8VNGC",
     "1798304155970c642d",
