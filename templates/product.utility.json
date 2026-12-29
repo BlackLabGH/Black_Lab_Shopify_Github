@@ -960,6 +960,17 @@
         "button_size": "btn--small"
       }
     },
+    "section_divider_rVcBYd": {
+      "type": "section-divider",
+      "name": "Divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper",
+        "padding_top": 20,
+        "padding_bottom": 18,
+        "bg_color": ""
+      }
+    },
     "section_video_zry8GW": {
       "type": "section-video",
       "name": "Video",
@@ -981,6 +992,17 @@
         "button_color": "btn--white",
         "button_style": "btn--solid-border",
         "button_size": "btn--small"
+      }
+    },
+    "section_divider_Dmeb8H": {
+      "type": "section-divider",
+      "name": "Divider",
+      "settings": {
+        "show_line": true,
+        "width": "wrapper",
+        "padding_top": 20,
+        "padding_bottom": 20,
+        "bg_color": ""
       }
     },
     "section_video_ByVnrP": {
@@ -1813,7 +1835,9 @@
     "section_text_cb6k6w",
     "section_columns_fwpU7F",
     "section_video_yRhnd6",
+    "section_divider_rVcBYd",
     "section_video_zry8GW",
+    "section_divider_Dmeb8H",
     "section_video_ByVnrP",
     "section_accordions_cH9thA",
     "section_accordions_xXbJGz",
